@@ -1,0 +1,2739 @@
+[
+  {
+    "word": "realistic",
+    "phonetic": "/,riə'lɪstɪk/",
+    "definition": "adj. 现实主义的；现实的；逼真的",
+    "example": "Is this a realistic target? (这个目标能够实现吗？)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "abstract",
+    "phonetic": "/'æbstrækt/",
+    "definition": "adj. 抽象的；深奥的；n. 摘要",
+    "example": "By the age of seven, children are capable of thinking in abstract terms . (儿童到了七岁就具有抽象思维的能力。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "sculpture",
+    "phonetic": "/'skʌlptʃɚ/",
+    "definition": "n. 雕塑",
+    "example": "...stone sculptures of figures and animals. (…人物及动物石雕。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "sculptor",
+    "phonetic": "/'skʌlptɚ/",
+    "definition": "n. 雕刻家；雕塑家",
+    "example": "He can make a good sculptor. (他能成为一名优秀的雕刻家。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "gallery",
+    "phonetic": "/'gæləri/",
+    "definition": "n. 美术陈列室；画廊",
+    "example": "an exhibition of African art at the Hayward Gallery (海沃德美术馆的非洲艺术展览)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "faith",
+    "phonetic": "/feθ/",
+    "definition": "n. 信任；信心；信念",
+    "example": "People have lost faith in the government. (人们已失去了对政府的信心。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "faithfully",
+    "phonetic": "/'feθfəli/",
+    "definition": "adv. 忠实地",
+    "example": "He had served the family faithfully for 40 years. (他已忠心耿耿地为这家人服务了40年。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "consequently",
+    "phonetic": "/'kɑnsəkwɛntli/",
+    "definition": "adv. 所以；因而",
+    "example": "Most computer users have never received any formal keyboard training. Consequently, their keyboard skills are inefficient. (大多数的电脑使用者都没有经过正规的键盘操作训练，因此他们的键盘技巧不够熟练。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "aim",
+    "phonetic": "/em/",
+    "definition": "n. 目标；目的；v. 瞄准；（向某方向）努力",
+    "example": "The main aim of the course is to improve your writing. (这一课程的主要目的是提高写作能力。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "conventional",
+    "phonetic": "/kən'vɛnʃənl/",
+    "definition": "adj. 常规的；传统的；因循守旧的",
+    "example": "Internet connections through conventional phone lines are fairly slow. (通过传统的电话线来连接因特网速度很慢。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "typical",
+    "phonetic": "/'tɪpɪkl/",
+    "definition": "adj. 典型的；有代表性的",
+    "example": "typical British weather (典型的英国天气)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "evident",
+    "phonetic": "/'ɛvɪdənt/",
+    "definition": "adj. 明显的；明白的",
+    "example": "Bob ate his lunch with evident enjoyment. (显然鲍勃吃午饭吃得津津有味。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Giotto di Bondone",
+    "phonetic": "",
+    "definition": "乔托（意大利画家、雕刻家、建筑师）",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "renaissance",
+    "phonetic": "/ˈrenəsɑ:ns; ˌrɛnəˈsɑns/",
+    "definition": "n. 新生；复兴；复活",
+    "example": "...the Renaissance masterpieces in London's galleries. (…伦敦美术馆里文艺复兴时期的杰作。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "the Renaissance",
+    "phonetic": "",
+    "definition": "文艺复兴（时期）",
+    "example": "The tradition of these decentralized city-states that were the heart of the Renaissance. (这些城邦国家自治的传统,确实是文艺复兴的核心所在)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "adopt",
+    "phonetic": "/ə'dɑpt/",
+    "definition": "v. 收养；采用；采纳",
+    "example": "Sally was adopted when she was four. (莎莉四岁时被人收养。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "humanistic",
+    "phonetic": "/,hjʊmən'ɪstɪk/",
+    "definition": "adj. 人道主义的",
+    "example": "Religious values can often differ greatly from humanistic morals. (宗教价值观常常和人文主义道德观相去甚远。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "possess",
+    "phonetic": "/pə'zɛs/",
+    "definition": "v. 拥有；具有；支配",
+    "example": "Different workers possess different skills. (不同的工人拥有不同技能。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "possession",
+    "phonetic": "/pə'zɛʃən/",
+    "definition": "n. （尤作复数）所有；财产",
+    "example": "He had sold all his possessions and left the country. (他变卖所有财产后离境了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "superb",
+    "phonetic": "/suːˈpɜːrb/",
+    "definition": "adj. 卓越的；杰出的；极好的",
+    "example": "The food was superb. (食物好吃极了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "perspective",
+    "phonetic": "/pɚ'spɛktɪv/",
+    "definition": "n. 观点；透视画法；透视图",
+    "example": "The novel is written from a child’s perspective. (这部小说是以一个孩子的视角写的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "technique",
+    "phonetic": "/tɛk'nik/",
+    "definition": "n. 技术；方法；技能",
+    "example": "He’s a great player, with brilliant technique. (他是个伟大的球员，球技十分精湛。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Masaccio",
+    "phonetic": "/mɑ:'sɑ:ttʃɔ:/",
+    "definition": "马萨乔（意大利画家）",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "coincidence",
+    "phonetic": "/ko'ɪnsɪdəns/",
+    "definition": "n. 巧合（的事）",
+    "example": "Mr. Berry said the timing was a coincidence and that his decision was unrelated to Mr. Roman's departure. (贝里先生说时间的安排是个巧合，而且他的决策与罗曼先生的离去毫无关系。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "by coincidence",
+    "phonetic": "",
+    "definition": "巧合地",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "masterpiece",
+    "phonetic": "/'mæstəpis/",
+    "definition": "n. 杰作；名著",
+    "example": "Mary Shelley was just 18 when she wrote the horror masterpiece ‘Frankenstein’. (玛丽•雪莱创作《科学怪人》这部恐怖小说名作的时候年仅18岁。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "impressionism",
+    "phonetic": "/ɪm'prɛʃən,ɪzəm/",
+    "definition": "n. 印象主义；印象派",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "impressionist",
+    "phonetic": "/ɪm'prɛʃənɪst/",
+    "definition": "adj. 印象派的；n. 印象派艺术家",
+    "example": "impressionist painters (印象派画家)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "post-impressionist",
+    "phonetic": "/'pəustim'preʃənist/",
+    "definition": "adj. 后印象派的；n. 后印象派艺术家",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "a great deal",
+    "phonetic": "",
+    "definition": "大量",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "shadow",
+    "phonetic": "/'ʃædo/",
+    "definition": "n. 影子；阴影",
+    "example": "the long dark shadow of an old oak tree (一棵老橡树长长的影子)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "ridiculous",
+    "phonetic": "/rɪ'dɪkjələs/",
+    "definition": "adj. 荒谬的；可笑的",
+    "example": "That’s a ridiculous idea! (那主意很荒唐！)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "controversial",
+    "phonetic": "/,kɑntrə'vɝʃl/",
+    "definition": "adj. 争论的；争议的",
+    "example": "the controversial issue of welfare reform (福利改革这一有争议的话题)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "attempt",
+    "phonetic": "/ə'tɛmpt/",
+    "definition": "n. 尝试，试图；v. 尝试，试图",
+    "example": "All attempts to control inflation have failed. (控制通货膨胀的所有努力都失败了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "on the other hand",
+    "phonetic": "",
+    "definition": "(可是)另一方面",
+    "example": "I’d like to eat out, but on the other hand I should be trying to save money. (我想出去吃饭，但另一方面我又该省钱。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "predict",
+    "phonetic": "/prɪ'dɪkt/",
+    "definition": "v. 预言；预告；预测",
+    "example": "Sales were five percent lower than predicted. (销售额比预期低5%。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "landscape",
+    "phonetic": "/ˈlændskep/",
+    "definition": "n. 风景；景色",
+    "example": "the beauty of the New England landscape (新英格兰风光之美)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "specific",
+    "phonetic": "/spɪ'sɪfɪk/",
+    "definition": "adj. 特定的；确切的",
+    "example": "games suitable for specific age groups (适合特定年龄组的游戏)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "figure",
+    "phonetic": "/'fɪɡjɚ/",
+    "definition": "n. 数字；画像；身材",
+    "example": "Government figures underestimate the problem. (政府的数据对这一问题反映不足。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "clay",
+    "phonetic": "/kle/",
+    "definition": "n. 黏土",
+    "example": "...the heavy clay soils of Georgia. (…佐治亚州厚重的黏土的土壤。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "critic",
+    "phonetic": "/'krɪtɪk/",
+    "definition": "n. 评论家；批评者",
+    "example": "Mather was a film critic for many years. (马瑟做过多年的电影评论家。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "bronze",
+    "phonetic": "/brɑnz/",
+    "definition": "n. 青铜",
+    "example": "a bell cast in bronze (青铜浇铸的一口钟)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "marble",
+    "phonetic": "/'mɑrbl/",
+    "definition": "n. 大理石",
+    "example": "The columns were of white marble. (柱子是白色的大理石。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Mona Lisa",
+    "phonetic": "",
+    "definition": "蒙娜•丽莎（达•芬奇所作的一幅著名肖像画）",
+    "example": "Almost everyone knows the painting, Mona Lisa, but not everyone knows of its bizarre history. (每个人都知道蒙娜·丽莎这幅画，可是并非人人了解她的离奇的历史。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Leonardo da Vinci",
+    "phonetic": "",
+    "definition": "列奥纳多•达•芬奇（意大利著名画家）",
+    "example": "Two previously unseen paintings by Leonardo da Vinci have gone on public display for the first time in Italy. (绘画大师莱昂纳多·达芬奇的两幅未曾露面的作品近日在意大利首次公开展出。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "carve",
+    "phonetic": "/kɑrv/",
+    "definition": "v. 雕刻；刻记",
+    "example": "carved wooden chairs (木雕椅子)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "delicate",
+    "phonetic": "/ˈdɛlɪkɪt/",
+    "definition": "adj. 脆弱的；容易生病的；精致的",
+    "example": "delicate hand-cut glass (易碎的手工刻花玻璃)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Michelangelo",
+    "phonetic": "/ˌmaɪkəlˈændʒəˌlo/",
+    "definition": "米开朗基罗（意大利文艺复兴雕刻家、画家、建筑师和诗人）",
+    "example": "It took Michelangelo 4 years to paint the ceiling. He painted it while lying on his back. (米开朗基罗在天花板上作画花了4年时间, 且是用仰卧的姿势进行的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "canvas",
+    "phonetic": "/'kænvəs/",
+    "definition": "n. 帆布；画布",
+    "example": "a canvas bag (帆布包)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Picasso",
+    "phonetic": "/pi'kæsəu/",
+    "definition": "毕加索（西班牙画家）",
+    "example": "The painter modeled his style after that of Picasso. (这位画家模仿毕加索的绘画风格。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "café",
+    "phonetic": "/kə'fɛi/",
+    "definition": "n. 咖啡馆；小餐馆",
+    "example": "...an Italian street café. (…一家意大利街边小餐馆。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "allergic",
+    "phonetic": "/ə'lɝdʒɪk/",
+    "definition": "adj. 过敏性的；对……过敏的",
+    "example": "an allergic reaction to nuts (对坚果的过敏性反应)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "effectively",
+    "phonetic": "/ɪ'fɛktɪvli/",
+    "definition": "adv. 有效地",
+    "example": "Children have to learn to communicate effectively. (小孩子应该学会有效地沟通。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "exhibition",
+    "phonetic": "/ˌɛksəˈbɪʃən/",
+    "definition": "n. 展览；陈列；展览会",
+    "example": "...an exhibition of expressionist art. (…一场印象主义艺术展览会。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "aggressive",
+    "phonetic": "/ə'ɡrɛsɪv/",
+    "definition": "adj. 敢作敢为的；侵略的；好斗的",
+    "example": "Jim’s voice became aggressive. (吉姆的声音凶了起来。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "scholar",
+    "phonetic": "/'skɑlɚ/",
+    "definition": "n. 学者",
+    "example": "the great Dutch scholar Erasmus (荷兰的大学问家伊拉斯谟)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "flesh",
+    "phonetic": "/flɛʃ/",
+    "definition": "n. 肉",
+    "example": "a freshwater fish with firm white flesh (一种肉色雪白、肉质紧实的淡水鱼)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "in the flesh",
+    "phonetic": "",
+    "definition": "本人",
+    "example": "He looked much shorter in the flesh than on television. (他本人看上去要比在电视上矮得多。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Matisse",
+    "phonetic": "/mə'ti:s/",
+    "definition": "马蒂斯（法国画家）",
+    "example": "His paintings have outstanding style of Matisse. (他的绘画具有明显的马蒂斯的绘画风格。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "geometry",
+    "phonetic": "/dʒɪ'ɑmətri/",
+    "definition": "n. 几何学",
+    "example": "...the very ordered way in which mathematics and geometry describe nature. (…数学和几何学描述自然的条理性。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "bunch",
+    "phonetic": "/bʌntʃ/",
+    "definition": "n. 束；串",
+    "example": "He had left a huge bunch of flowers in her hotel room. (他在她的宾馆房间里留了一大束花。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Manhattan",
+    "phonetic": "/mæn'hæt(ə)n/",
+    "definition": "n. 曼哈顿岛；曼哈顿区（纽约市中心）",
+    "example": "The desired effect is to place bookmarks on a map of Manhattan, one bookmark per property with apartment listings. (预期的效果是在曼哈顿区的地图上放置书签，公寓列表的每处房产对应一个书签。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "avenue",
+    "phonetic": "/'ævənu/",
+    "definition": "n. 道路；大街；林荫道",
+    "example": "Fifth Avenue (第五大街)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "preference",
+    "phonetic": "/'prɛfrəns/",
+    "definition": "n. 喜爱；偏爱",
+    "example": "Do you have a colour preference ? (你有什么颜色上的偏好吗？)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Guggenheim  Museum",
+    "phonetic": "",
+    "definition": "古根海姆博物馆",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "display",
+    "phonetic": "/dɪ'sple/",
+    "definition": "v. 展示；陈列",
+    "example": "shop windows displaying the latest fashions (展示最新时装的商店橱窗)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "appeal",
+    "phonetic": "/ə'pil/",
+    "definition": "n. 呼吁；v. 吸引；呼吁；恳请，恳求",
+    "example": "The girl’s family have made a public appeal for help to try and catch her killer. (那名遇害女孩的家人吁请公众协助捉拿凶手。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "appeal to",
+    "phonetic": "",
+    "definition": "（对某人）有吸引力；（使某人）感兴趣",
+    "example": "The programme appeals to young children. (这个节目受小孩子喜欢。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "fragile",
+    "phonetic": "/'frædʒəl/",
+    "definition": "adj. 精细的；易碎的；脆弱的",
+    "example": "Be careful with that vase – it’s very fragile. (小心那只花瓶——很容易打碎的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "circular",
+    "phonetic": "/'sɝkjəlɚ/",
+    "definition": "adj. 圆(形)的,环形的；循环的；环行的",
+    "example": "a circular table (圆桌)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "metropolitan",
+    "phonetic": "/,mɛtrə'pɑlɪtən/",
+    "definition": "adj. 主要都市的；大城市的",
+    "example": "a metropolitan area of South Australia (南澳大利亚的一个都市区)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "reputation",
+    "phonetic": "/,rɛpju'teʃən/",
+    "definition": "n. 名声；名誉",
+    "example": "Alice Munro has a reputation for being a very depressing writer. (艾丽斯•门罗有文风抑郁的名声。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "civilization",
+    "phonetic": "/,sɪvələ'zeʃən/",
+    "definition": "n. 文明；文化；文明社会",
+    "example": "modern American civilization (现代美国文明)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Egypt",
+    "phonetic": "/'idʒɪpt/",
+    "definition": "n. 埃及（东北非国家）",
+    "example": "They caravaned through Egypt. (他们结队在埃及坐大篷车旅行。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Egyptian",
+    "phonetic": "/ɪ'dʒɪpʃ(ə)n/",
+    "definition": "adj. 埃及的；埃及人的",
+    "example": "...the Egyptian pharaoh. (...古埃及法老。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "visual",
+    "phonetic": "/'vɪʒʊəl/",
+    "definition": "adj. 视觉的；看得见的",
+    "example": "Artists translate their ideas into visual images. (画家把自己的思想转换成视觉画面。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "fragrant",
+    "phonetic": "/'fregrənt/",
+    "definition": "adj. 香的",
+    "example": "fragrant flowers (芳香的花朵)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Monet",
+    "phonetic": "",
+    "definition": "莫奈（法国画家）",
+    "example": "Monet described his attempts to observe and capture the colors in nature thus: “I’m chasing the merest sliver of color. (莫奈如此描述自己观察和捕捉大自然中的色彩的尝试：“我追逐最最细微的色彩。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Whitney",
+    "phonetic": "/'hwɪtni/",
+    "definition": "惠特尼",
+    "example": "That may be extreme, but Ms. Whitney argues that the boom years are not coming back anytime soon. (这也许有点极端，但是惠特尼女士还是坚持繁荣的年代还没有到来的观点。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Madison",
+    "phonetic": "/'mædisən/",
+    "definition": "n. 麦迪逊",
+    "example": "On Monday morning Jemmy sauntered on the road of Madison Square. (星期一的上午杰米还在麦迪逊广场的马路上闲逛。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "contemporary",
+    "phonetic": "/kən'tɛmpərɛri/",
+    "definition": "adj. 当代的；同时代的",
+    "example": "She writes a lot of contemporary music for people like Whitney Houston. (她为惠特尼·休斯敦等人创作大量当代音乐作品。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "permanent",
+    "phonetic": "/'pɝmənənt/",
+    "definition": "adj. 永久的；持久的",
+    "example": "He gave up a permanent job in order to freelance. (他放弃了固定工作，为的是当一名自由职业者。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "district",
+    "phonetic": "/'dɪstrɪkt/",
+    "definition": "n. 区；区域；行政区",
+    "example": "a house in a pleasant suburban district (地处宜人郊区的一幢房屋)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "committee",
+    "phonetic": "/kə'mɪti/",
+    "definition": "n. 委员会",
+    "example": "a committee meeting (委员会会议)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "signature",
+    "phonetic": "/'sɪgnətʃɚ/",
+    "definition": "n. 署名；签字",
+    "example": "Her signature is totally illegible (= cannot be read ) . (她的签字完全无法辨认。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "poetry",
+    "phonetic": "/'poətri/",
+    "definition": "n. 诗（总称）；诗意",
+    "example": "He reads a lot of poetry. (他大量阅读诗歌。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "tick",
+    "phonetic": "/tɪk/",
+    "definition": "v. 给……标记号",
+    "example": "Tick the description that best fits you. (给最符合你的描述打钩。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "rhyme",
+    "phonetic": "/raɪm/",
+    "definition": "n. 押韵短诗；〔押韵的〕儿歌，童谣；v. (使)押韵",
+    "example": "a collection of traditional rhymes with illustrations (带插图的经典童谣集)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "convey",
+    "phonetic": "/kən've/",
+    "definition": "v. 传达，传递",
+    "example": "All this information can be conveyed in a simple diagram. (所有这些信息可以通过一张简单的图表来表示。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "emotion",
+    "phonetic": "/ɪ'moʃən/",
+    "definition": "n. 情感；情结；感情",
+    "example": "Her voice was full of emotion. (她的声音充满了激情。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "nursery",
+    "phonetic": "/'nɝsəri/",
+    "definition": "n. 托儿所",
+    "example": "She puts her baby in this nursery and then goes back to work. (她把孩子送到这家托儿所然后回去上班。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "nursery rhyme",
+    "phonetic": "",
+    "definition": "童谣",
+    "example": "This is a well-known nursery rhyme. (这是一支大家都很熟悉的童谣。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "concrete",
+    "phonetic": "/'kɑŋkrit/",
+    "definition": "adj. 具体的",
+    "example": "What does that mean in concrete terms ? (具体来说那到底是什么意思？)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "repetition",
+    "phonetic": "/'rɛpə'tɪʃən/",
+    "definition": "n. 重复；反复",
+    "example": "Children used to learn by repetition. (过去小孩子是通过背诵来学习的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "contradictory",
+    "phonetic": "/,kɑntrə'dɪktəri/",
+    "definition": "adj. 引起矛盾的",
+    "example": "Customs officials have made a series of contradictory statements about the equipment. (海关官员们对于这种设备做出了一系列相互矛盾的陈述。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "hush",
+    "phonetic": "/hʌʃ/",
+    "definition": "v. （使某人）安静下来",
+    "example": "Ella asked them to hush their voices. (埃拉叫他们别作声。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "mockingbird",
+    "phonetic": "/'mɑkɪŋbɝd/",
+    "definition": "n. 嘲鸫（一种鸟，能模仿其他鸟的叫声）",
+    "example": "A mockingbird is a kind of gray songbird. (知更鸟是一种灰白色的会唱歌的鸟。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "diamond",
+    "phonetic": "/'daɪəmənd/",
+    "definition": "n. 钻石；菱形",
+    "example": "a diamond engagement ring (订婚钻戒)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "brass",
+    "phonetic": "/bræs/",
+    "definition": "n. 黄铜；黄铜器",
+    "example": "an old brass bedstead (老式黄铜床架)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "billy-goat",
+    "phonetic": "",
+    "definition": "n. 公山羊",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "flexible",
+    "phonetic": "/'flɛksəbl/",
+    "definition": "adj. 灵活的；可弯曲的",
+    "example": "We can be flexible about your starting date. (你具体从哪天开始，我们可以灵活一点。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "pattern",
+    "phonetic": "/'pætɚn/",
+    "definition": "n. 模式；式样；图案",
+    "example": "Weather patterns have changed in recent years. (气候模式近年已经发生了变化。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "squire",
+    "phonetic": "/'skwaɪr/",
+    "definition": "n. 乡绅",
+    "example": "Ruth Hilton, an orphaned seamstress, is seduced and then abandoned by Henry Bellingham, a young squire. (露丝·希尔顿是个孤独的裁缝，她被年轻乡绅亨利·贝宁汉引诱后又被放弃。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "cottage",
+    "phonetic": "/'kɑtɪdʒ/",
+    "definition": "n. 村舍；小屋",
+    "example": "a country cottage (乡间小屋)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "coffin",
+    "phonetic": "/'kɔfɪn/",
+    "definition": "n. 棺材",
+    "example": "When I die, I just need an ordinary coffin. (如果我死了，我只需要一个普通棺材。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "sparrow",
+    "phonetic": "/'spæro/",
+    "definition": "n. 麻雀",
+    "example": "The myrtle, dove, sparrow, and swan are sacred to her. (桃金娘，鸽子，麻雀和天鹅是她的圣物。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "kitten",
+    "phonetic": "/'kɪtn/",
+    "definition": "n. 小猫",
+    "example": "She nursed her kitten all evening. (整个晚上她一直抱着她的小猫咪。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "take it easy",
+    "phonetic": "",
+    "definition": "轻松；不紧张；从容",
+    "example": "Just take it easy and tell us what happened. (别急，告诉我们发生了什么事。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "run out of",
+    "phonetic": "",
+    "definition": "用完",
+    "example": "We're running out of time. (我们没时间了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "cinquain",
+    "phonetic": "/sɪŋ'ken/",
+    "definition": "n. 五行诗",
+    "example": "Another simple form of poem that students can easily write is the cinquain, a poem made up of five lines. (另外一种学生容易写的简体诗是由五行组成的，叫做五行诗。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "be made up of",
+    "phonetic": "",
+    "definition": "由……构成",
+    "example": "This is because objects may be made up of other objects. (这是因为对象可能是由其他对象构成的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "tease",
+    "phonetic": "/tiz/",
+    "definition": "v. 取笑；招惹；戏弄",
+    "example": "Don’t get upset. I was only teasing . (别生气，我只是在逗你玩。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "salty",
+    "phonetic": "/'sɔlti/",
+    "definition": "adj. 含盐的；咸的",
+    "example": "a slightly salty taste (一丁点咸味)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "droop",
+    "phonetic": "/drup/",
+    "definition": "v. 低垂；凋萎；萎靡",
+    "example": "The plant needs some water – it’s starting to droop. (这株植物需要浇些水——它开始打蔫了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "dread",
+    "phonetic": "/drɛd/",
+    "definition": "v. 害怕；畏惧",
+    "example": "I’ve got an interview tomorrow and I’m dreading it. (明天我要去面试，我正担心呢。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "endless",
+    "phonetic": "/ˈɛndlɪs/",
+    "definition": "adj. 无穷的；无止境的",
+    "example": "an endless stream of visitors (川流不息的游客)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "haiku",
+    "phonetic": "/'haiku:/",
+    "definition": "n. 俳句",
+    "example": "Haiku is a kind of Japanese poetry. (俳句是日本的一种诗歌。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "syllable",
+    "phonetic": "/'sɪləbl/",
+    "definition": "n. 音节",
+    "example": "The accent falls on the third syllable. (重音落在第三个音节上。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "minimum",
+    "phonetic": "/'mɪnɪməm/",
+    "definition": "n. 最低限度；最少量;最小数",
+    "example": "At a minimum, we must recruit two new teachers. (我们最起码应该招两名新教师。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "translation",
+    "phonetic": "/træns'leʃən/",
+    "definition": "n. 翻译；译文",
+    "example": "She read the letter and gave us a rough translation (= she did not translate everything exactly ) . (她看了信，给我们大概翻译了一下。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "branch",
+    "phonetic": "/bræntʃ/",
+    "definition": "n. 枝条；分支;分部;支流；部门",
+    "example": "After the storm, the ground was littered with twigs and branches. (暴风雨过后，满地都是大大小小的树枝。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "melt",
+    "phonetic": "/mɛlt/",
+    "definition": "v. （使）融化；（使）熔化",
+    "example": "It was warmer now, and the snow was beginning to melt. (现在天气暖和了，雪开始融化。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "brimful",
+    "phonetic": "/'brim'ful/",
+    "definition": "adj. 盈满的；满到边际的",
+    "example": "a glass brimful of red wine (斟满红葡萄酒的杯子)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "in particular",
+    "phonetic": "",
+    "definition": "尤其；特别",
+    "example": "It was a good concert - I enjoyed the last song in particular. (那是一场不错的音乐会——我尤其喜欢最后那首歌。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "eventually",
+    "phonetic": "/ɪ'vɛntʃuəli/",
+    "definition": "adv. 最后；终于",
+    "example": "He eventually escaped and made his way back to England. (他终于逃脱并返回英格兰。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "await",
+    "phonetic": "/ə'wet/",
+    "definition": "v. 等候；期待",
+    "example": "Several men are awaiting trial for robbery. (几个人因抢劫正在候审。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "transform",
+    "phonetic": "/træns'fɔrm/",
+    "definition": "v. 改变,改造",
+    "example": "Increased population has transformed the landscape. (人口的增加使景观发生了变化。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "revolve",
+    "phonetic": "/rɪ'vɔlv/",
+    "definition": "v. （使）旋转",
+    "example": "The wheel began to revolve. (轮子开始旋转。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "utter",
+    "phonetic": "/'ʌtɚ/",
+    "definition": "v. 说；讲；发出（声音）",
+    "example": "‘You fool!’ she uttered in disgust. (“你这个傻瓜！”她厌恶地说道。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "sorrow",
+    "phonetic": "/sɑro/",
+    "definition": "n. 悲伤；悲痛；懊悔",
+    "example": "the family’s joys and sorrows (这家人的喜与悲)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "bare",
+    "phonetic": "/bɛr/",
+    "definition": "adj. 赤裸的；空的；v. 露出,暴露",
+    "example": "a ragged child with bare feet (一个衣衫褴褛、光着脚的小孩)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "librarian",
+    "phonetic": "/laɪ'brɛrɪən/",
+    "definition": "n. 图书馆馆长；图书馆管理员",
+    "example": "The new librarian is a friend of mine. (这位新来的图书管理员是我的朋友。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "forever",
+    "phonetic": "/fɚ'ɛvɚ/",
+    "definition": "adv. 永远",
+    "example": "I wanted that moment to last forever . (我希望那一刻成为永远。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "stem",
+    "phonetic": "/stɛm/",
+    "definition": "n. 茎；干",
+    "example": "He stooped down, cut the stem for her with his knife and handed her the flower. (他弯下腰，用刀替她割下花茎，然后把花递给她。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "cement",
+    "phonetic": "/sə'mɛnt/",
+    "definition": "n. 水泥",
+    "example": "a bag of cement (一袋水泥)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "section",
+    "phonetic": "/'sɛkʃən/",
+    "definition": "n. 部分",
+    "example": "The plane’s tail section was found in a cornfield. (飞机的尾部在玉米田里找到了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "appropriate",
+    "phonetic": "/əˈproprɪət;(for v.) əˈproprɪet/",
+    "definition": "adj. 适当的；正当的",
+    "example": "The timing of the announcement was particularly appropriate . (通告发布的时机很合适。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "exchange",
+    "phonetic": "/ɪks'tʃendʒ/",
+    "definition": "n. 交换，交流；v. 交换，交流",
+    "example": "Four of my cassettes for your Madonna CD is a fair exchange. (我用四盒磁带换你的麦当娜激光唱片很公平。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "diploma",
+    "phonetic": "/dɪ'plomə/",
+    "definition": "n. 毕业文凭；学位证书",
+    "example": "I’m hoping to get my teaching diploma this year. (我希望今年能拿到教师证书。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "sponsor",
+    "phonetic": "/'spɑnsɚ/",
+    "definition": "n. 赞助人；主办者；倡议者；v. 赞助，资助",
+    "example": "Race officials announced a handful of new sponsors on Tuesday. (比赛官员们星期二公布了几位新赞助人。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "blank",
+    "phonetic": "/blæŋk/",
+    "definition": "n. 空白；adj. 空白的",
+    "example": "When you’ve filled in the blanks , hand the form back to me. (你填好表格以后把它交还给我。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "compass",
+    "phonetic": "/'kʌmpəs/",
+    "definition": "n. 指南针；罗盘",
+    "example": "a map and compass (地图和指南针)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "bride",
+    "phonetic": "/braɪd/",
+    "definition": "n. 新娘",
+    "example": "Guests toasted the bride and groom with champagne. (客人们以香槟为新娘新郎敬酒。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "bridegroom",
+    "phonetic": "/'braɪdɡrum/",
+    "definition": "n. 新郎",
+    "example": "Take me for thy bridegroom, for I love thee. (让我作你的新郎吧。 因为我爱你。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "championship",
+    "phonetic": "/'tʃæmpɪənʃɪp/",
+    "definition": "n. 锦标赛，冠军赛",
+    "example": "the women’s figure skating championships (女子花样滑冰锦标赛)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "rhythmic",
+    "phonetic": "/'riðmik, 'riθ-/",
+    "definition": "adj. 有节奏的；有规律的",
+    "example": "the rhythmic thud of the bass drum (低音鼓有节奏的咚咚声)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "darkness",
+    "phonetic": "/'dɑrknəs/",
+    "definition": "n. 黑暗；漆黑",
+    "example": "the long hours of darkness during winter (冬季漫长的黑夜)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "warmth",
+    "phonetic": "/wɔrmθ/",
+    "definition": "n. 暖和；温暖",
+    "example": "She went further into the room, drawn by the warmth of the fire. (她被火的温暖吸引着，走进了房间。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "try out",
+    "phonetic": "",
+    "definition": "测试；试验",
+    "example": "I wanted to try the boat out next weekend. (我想下个周末去试一下这艘船。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "scholarship",
+    "phonetic": "/'skɑlɚʃɪp/",
+    "definition": "n. 奖学金",
+    "example": "She won a scholarship to Iowa State University. (她获得了艾奥瓦州立大学的奖学金。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "pianist",
+    "phonetic": "/'pɪənɪst/",
+    "definition": "n. 钢琴家；钢琴演奏者",
+    "example": "She was an accomplished pianist, a superb swimmer, and a gifted artist. (她曾是一位很有造诣的钢琴家、一流的游泳健将和天才艺术家。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "violinist",
+    "phonetic": "/,vaɪə'lɪnɪst/",
+    "definition": "n. 小提琴演奏者",
+    "example": "Rose's father was a talented violinist. (罗斯的父亲是一位天才的小提琴手。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "let out",
+    "phonetic": "",
+    "definition": "发出",
+    "example": "When she saw him, she let out a cry of horror. (看到他时，她发出了惊恐的叫声。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "load",
+    "phonetic": "/lod/",
+    "definition": "n. 负担；负荷物（尤指沉重的）",
+    "example": "The lorry hadshed its load(= the load had fallen off ). (卡车上的货掉下来了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "cigarette",
+    "phonetic": "/ˌsɪɡəˈrɛt, ˈsɪɡəˌrɛt/",
+    "definition": "n. 香烟；纸烟",
+    "example": "a packet of cigarettes (一包香烟)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "alcohol",
+    "phonetic": "/'ælkəhɔl/",
+    "definition": "n. 酒；酒精",
+    "example": "I don’t drink alcohol anymore. (我不再喝酒了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "alcoholic",
+    "phonetic": "/,ælkə'hɔlɪk/",
+    "definition": "adj. 酒精的",
+    "example": "alcoholic drinks (酒精饮料)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "abuse",
+    "phonetic": "/ə'bjus/",
+    "definition": "v. 虐待；滥用；n. 虐待；滥用",
+    "example": "She was sexually abused as a child. (她小时候遭到过性虐待。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "fitness",
+    "phonetic": "/ˈfɪtnɪs/",
+    "definition": "n. 健康",
+    "example": "an exercise programme to improve your fitness (增进健康的锻炼计划)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "sexual",
+    "phonetic": "/sɛkʃʊəl/",
+    "definition": "adj. 性的；性别的",
+    "example": "a disease passed on by sexual contact (由性接触传染的疾病)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "stress",
+    "phonetic": "/strɛs/",
+    "definition": "n. 压力；重音",
+    "example": "Your headaches are due to stress. (你的头痛是压力造成的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "stressful",
+    "phonetic": "/'strɛsfl/",
+    "definition": "adj. 产生压力的；紧张的",
+    "example": "Moving to a new house is a very stressful experience. (搬新家是件很劳心的事。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "obesity",
+    "phonetic": "/o'bisəti/",
+    "definition": "n. （过度）肥胖；肥胖症",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "adolescent",
+    "phonetic": "/,ædə'lɛsnt/",
+    "definition": "n. 青少年；adj. 青春期的",
+    "example": "Young adolescents are happiest with small groups of close friends. (年轻的青春期少年们和一小圈亲近的朋友在一起时最高兴。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "adolescence",
+    "phonetic": "/,ædə'lɛsns/",
+    "definition": "n. 青春期",
+    "example": "Some young people suddenly become self-conscious and tongue-tied in early adolescence. (一些年青人在青春期早期突然变得害羞结舌。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "ban",
+    "phonetic": "/bæn/",
+    "definition": "v. 取缔,查禁,禁止；n. 禁止,禁令",
+    "example": "Smoking is banned in the building. (大楼内禁止吸烟。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "due",
+    "phonetic": "/du/",
+    "definition": "adj. 预定的；欠款的",
+    "example": "His new book is due to be published next year. (他的新书预计明年出版。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "due to",
+    "phonetic": "",
+    "definition": "由于……",
+    "example": "The court of inquiry ruled that the crash was due to pilot error. (调查法庭裁定飞机失事是由驾驶员的失误造成的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "tough",
+    "phonetic": "/tʌf/",
+    "definition": "adj. 困难的",
+    "example": "It was a tough race. (比赛打得很艰难。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "addicted",
+    "phonetic": "/ə'dɪktɪd/",
+    "definition": "adj. 入了迷的；上了瘾的",
+    "example": "Many of the women are addicted to heroin and cocaine. (这些妇女中的很多吸食海洛因和可卡因成瘾。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "addicted to",
+    "phonetic": "",
+    "definition": "对……有瘾",
+    "example": "Many of the women are addicted to heroin and cocaine. (这些妇女中的很多吸食海洛因和可卡因成瘾。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "nicotine",
+    "phonetic": "/'nɪkətɪn/",
+    "definition": "n. 尼古丁",
+    "example": "Nicotine produces a feeling of well-being in the smoker. (尼古丁能让吸烟者产生一种愉悦的感觉。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "accustom",
+    "phonetic": "/ə'kʌstəm/",
+    "definition": "v. 使习惯于",
+    "example": "She tried to accustom herself to the tight bandages. (她尝试着使自己习惯那些紧绷的绷带。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "accustomed",
+    "phonetic": "/ə'kʌstəmd/",
+    "definition": "adj. 惯常的；习惯了的",
+    "example": "The pans were in their accustomed places. (那些锅在老地方。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "accustomed to",
+    "phonetic": "",
+    "definition": "习惯于……",
+    "example": "I am accustomed to a spare diet. (我习惯于简单的饮食。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "withdrawal",
+    "phonetic": "/wɪð'drɔəl/",
+    "definition": "n. 撤退；收回；戒毒（或脱瘾）过程",
+    "example": "large-scale troop withdrawals (大规模撤军)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "bad-tempered",
+    "phonetic": "/'bæd,tempəd/",
+    "definition": "adj. 脾气暴躁的；易怒的",
+    "example": "When his headaches developed, Nick became bad-tempered and even violent. (尼克的头疼起来时，他变得焦躁易怒，甚至暴躁。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "automatic",
+    "phonetic": "/'ɔtə'mætɪk/",
+    "definition": "adj. 自动的",
+    "example": "an automatic weapon (自动武器)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "automatically",
+    "phonetic": "/ɔːtə'mætɪklɪ/",
+    "definition": "adv. 自动地；无意识地",
+    "example": "Join now and you will automatically receive 50% off your first purchase. (现在加入，立即享受首次购物五折优惠。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "mental",
+    "phonetic": "/'mɛntl/",
+    "definition": "adj. 精神的",
+    "example": "The centre provides help for people suffering from mental illness . (该中心对精神病患者提供帮助。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "mentally",
+    "phonetic": "/'mɛntli/",
+    "definition": "adv. 精神上；智力上",
+    "example": "The person is able mentally and physically to comply with the order. (这个人从精神上和身体上都是能够遵守这一秩序的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "quit",
+    "phonetic": "/kwɪt/",
+    "definition": "v. 离开；停止（做某事）",
+    "example": "He quit his job after an argument with a colleague. (他和一个同事争吵后就辞职了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "effect",
+    "phonetic": "/ɪ'fɛkt/",
+    "definition": "n. 影响；结果",
+    "example": "the long-term effects of the drug (这种毒品的长期影响)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "lung",
+    "phonetic": "/lʌŋ/",
+    "definition": "n. 肺",
+    "example": "Smoking can cause lung cancer. (吸烟会引起肺癌。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "pregnant",
+    "phonetic": "/'prɛɡnənt/",
+    "definition": "adj. 怀孕的",
+    "example": "care for pregnant women (孕妇保健)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "abnormal",
+    "phonetic": "/æbˈnɔːrml/",
+    "definition": "adj. 异常的",
+    "example": "abnormal behaviour (反常行为)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "breathless",
+    "phonetic": "/'brɛθləs/",
+    "definition": "adj. 气喘吁吁的",
+    "example": "The long climb left Jan feeling breathless. (攀爬了那么长时间，简感到喘不过气来。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "unfit",
+    "phonetic": "/ʌn'fɪt/",
+    "definition": "adj. 不健康的；不合适的；不合格的",
+    "example": "She never gets any exercise – she must be really unfit. (她从不锻炼——身体一定很不好。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "strengthen",
+    "phonetic": "/'strɛŋθn/",
+    "definition": "v. 加强；巩固；使坚强",
+    "example": "Our friendship has steadily strengthened over the years. (我们的友谊逐年加深。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "resolve",
+    "phonetic": "/rɪ'zɑlv/",
+    "definition": "n. 决心",
+    "example": "Recent events strengthened her resolve to find out the truth. (最近发生的事件坚定了她找出真相的决心。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "decide on",
+    "phonetic": "",
+    "definition": "对……作出决定",
+    "example": "Denikin held a staff meeting to decide on the next strategic objective. (德尼金召开了员工大会为下一步的战略目标作出决定。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "packet",
+    "phonetic": "/'pækɪt/",
+    "definition": "n. 小包；小盒",
+    "example": "a packet of cigarettes (一包香烟)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "feel like",
+    "phonetic": "",
+    "definition": "想要（做）……",
+    "example": "Use it to remind yourself of why you want to stop, whenever you feel like smoking. (每当你想要吸烟的时候就用这张小纸片提醒你自己为什么不能吸。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "feel like doing",
+    "phonetic": "",
+    "definition": "想要（做）……",
+    "example": "Use it to remind yourself of why you want to stop, whenever you feel like smoking. (每当你想要吸烟的时候就用这张小纸片提醒你自己为什么不能吸。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "relaxation",
+    "phonetic": "/'rilæk'seʃən/",
+    "definition": "n. 放松，松弛",
+    "example": "I play the piano for relaxation. (我弹钢琴自娱。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "desperate",
+    "phonetic": "/'dɛspərət/",
+    "definition": "adj. 绝望的，拼命的",
+    "example": "I had no money left and was desperate. (我身无分文，已经走投无路了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "chemist",
+    "phonetic": "/'kɛmɪst/",
+    "definition": "n. 化学家；药剂师",
+    "example": "She worked as a research chemist. (她是一名化学研究员。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "gum",
+    "phonetic": "/ɡʌm/",
+    "definition": "n. 树胶",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "chewing gum",
+    "phonetic": "",
+    "definition": "口香糖",
+    "example": "To sweeten your oral cavity,you can have a piece of chewing gum. (吃口香糖可以清洁口腔、去除异味。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "disappointed",
+    "phonetic": "/'dɪsə'pɔɪntɪd/",
+    "definition": "adj. 失望的；沮丧的",
+    "example": "Dad seemed more disappointed than angry. (与其说爸爸生气，倒不如说他失望。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "weaken",
+    "phonetic": "/'wikən/",
+    "definition": "v. (使)变弱；削弱；减弱",
+    "example": "Over the last two years the president’s position has weakened. (过去两年来，总统的地位被削弱了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "ashamed",
+    "phonetic": "/ə'ʃemd/",
+    "definition": "adj. 感到惭愧或羞耻的",
+    "example": "Everyone cries sometimes – it’s nothing to be ashamed of. (每个人都会有哭的时候——没什么好难为情的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "comprehension",
+    "phonetic": "/,kɑmprɪ'hɛnʃən/",
+    "definition": "n. 理解（力）",
+    "example": "Why you let her talk you into doing such a foolish thing is beyond my comprehension (= impossible for me to understand ) . (你怎么会被她说服去做这种蠢事，我实在是无法理解。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "in spite of",
+    "phonetic": "",
+    "definition": "不顾；不管",
+    "example": "We went out in spite of the rain. (尽管下着雨，我们还是出去了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "take risks",
+    "phonetic": "",
+    "definition": "冒险",
+    "example": "That's why a lot of us like the idea of living on the edge: It's in our DNA to take risks. (这就是为什么我们许多人有喜欢过惊险刺激的生活这种想法：冒险就在人的DNA中。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "take a risk",
+    "phonetic": "",
+    "definition": "冒险",
+    "example": "Isn’t he taking a bit of a risk in coming here? (他来这儿不是有点冒险吗？)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "get into",
+    "phonetic": "",
+    "definition": "陷入；染上（坏习惯）",
+    "example": "I won’t get into what happens if I have coupons. (如果我有优惠券，我不会陷入所发生的事中。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "etc",
+    "phonetic": "/ɪt'sɛtərə, ɛt-/",
+    "definition": "adv. 诸如此类的事物；等等；et cetera的缩写",
+    "example": "To this class of substance belong mica, porcelain, quartz, glass, wood, etc. (属于这类物质的有云母、瓷器、石英、玻璃、木材等等。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "appendix",
+    "phonetic": "/ə'pɛndɪks/",
+    "definition": "n. 附录；附件",
+    "example": "See Appendix 2.6. (见附录2.6。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "illegal",
+    "phonetic": "/ɪ'ligl/",
+    "definition": "adj. 不合法的；违法的",
+    "example": "illegal drugs (违禁药品)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "pill",
+    "phonetic": "/pɪl/",
+    "definition": "n. 药丸；药片",
+    "example": "He has to take pills to control his blood pressure. (他必须服药控制血压。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "robbery",
+    "phonetic": "/'rɑbəri/",
+    "definition": "n. 抢劫；盗窃",
+    "example": "Police are investigating a series of bank robberies in South Wales. (警方正在调查发生在南威尔士的连环银行抢劫案。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "slippery",
+    "phonetic": "/'slɪpəri/",
+    "definition": "adj. 滑的",
+    "example": "In places, the path can be wet and slippery. (路上有些地方可能又湿又滑。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "HIV",
+    "phonetic": "/,eitʃai'vi:/",
+    "definition": "人体免疫缺损病毒（艾滋病病毒）；（Human Immunodeficiency Virus）的缩写",
+    "example": "HIV positive/negative (=having or not having HIV in your body) (艾滋病病毒检测呈阳性的/阴性的)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "AIDS",
+    "phonetic": "/edz/",
+    "definition": "艾滋病（后天免疫缺损综合症）；（Acquired Immune Deficiency Syndrome）的缩写",
+    "example": "...people suffering from AIDS. (…患有艾滋病的人们。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "at risk",
+    "phonetic": "",
+    "definition": "处境危险；遭受危险",
+    "example": "That would mean putting other children at risk. (那将意味着让其他孩子遭受威胁。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "SARS",
+    "phonetic": "/sa:z/",
+    "definition": "v. 非典型性肺炎；（Severe Acute Respiratory Syndromes）的缩写",
+    "example": "I know it is importnt to learn how to study after I met with SARS. (在我经历了非典型肺炎后，我知道学会怎样学习是非常重要的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "immune",
+    "phonetic": "/ɪ'mjʊn/",
+    "definition": "adj. 有免疫力的",
+    "example": "Once we’ve had the disease, we’re immune for life. (我们一旦得过这种病，就获得了终身免疫力。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "survival",
+    "phonetic": "/sɚ'vaɪvl/",
+    "definition": "n. 幸存",
+    "example": "The doctors gave him a one in ten chance of survival . (医生说他有十分之一的生存希望。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "sex",
+    "phonetic": "/sɛks/",
+    "definition": "n. 性别",
+    "example": "Put your name and sex at the top of the form. (在表格的上端填上你的姓名和性别。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "fluid",
+    "phonetic": "/'fluɪd/",
+    "definition": "n. 液体；流体",
+    "example": "He is not allowed solid food yet, only fluids. (他还不能吃固体食物，只能进流食。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "inject",
+    "phonetic": "/ɪn'dʒɛkt/",
+    "definition": "v. 注射",
+    "example": "His son was injected with strong drugs. (他的儿子被注射了强效的药。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "injection",
+    "phonetic": "/ɪn'dʒɛkʃən/",
+    "definition": "n. 注射",
+    "example": "The nurse gave me a tetanus injection. (护士给我打了破伤风预防针。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "needle",
+    "phonetic": "/'nidl/",
+    "definition": "n. 针；（注射器的）针头",
+    "example": "She carried hypodermic needles and syringes in her bag. (她包里带着皮下注射针和针筒。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "spill",
+    "phonetic": "/spɪl/",
+    "definition": "v. 使溢出；使洒落",
+    "example": "Katie almost spilled her milk. (凯蒂差点把牛奶洒出来。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "male",
+    "phonetic": "/mel/",
+    "definition": "adj. 男性的；雄性的；n. 雄性",
+    "example": "a deep male voice (低沉的男声)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "female",
+    "phonetic": "/'fimel/",
+    "definition": "adj. 女性的；雌性的；n. 雌性",
+    "example": "female voters (女性选民)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "condom",
+    "phonetic": "/'kɑndəm/",
+    "definition": "n. 避孕套",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "homosexual",
+    "phonetic": "/,homə'sɛkʃuəl/",
+    "definition": "n. 同性恋；adj. 同性恋的",
+    "example": "The judge said that discrimination against homosexuals is deplorable. (法官说歧视同性恋的行为应该受到谴责。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "prejudice",
+    "phonetic": "/'prɛdʒədɪs/",
+    "definition": "n. 偏见；成见",
+    "example": "Women still face prejudice in the workplace. (女性在职场中仍然面临歧视。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "judgement",
+    "phonetic": "/'dʒʌdʒmənt/",
+    "definition": "n. 判断，决定",
+    "example": "He trusted in his judgement. (他相信他的判断。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "disco",
+    "phonetic": "/'dɪsko/",
+    "definition": "n. 迪斯科舞会；迪斯科舞厅",
+    "example": "the school disco (学校的迪斯科舞会)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "abortion",
+    "phonetic": "/ə'bɔrʃən/",
+    "definition": "n. 流产",
+    "example": "She decided to have an abortion . (她决定做人工流产。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "cigar",
+    "phonetic": "/sɪ'ɡɑr/",
+    "definition": "n. 雪茄烟",
+    "example": "He was smoking a big cigar. (他在抽一只大雪茄。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "embarrassed",
+    "phonetic": "/ɪm'bærəst/",
+    "definition": "adj. 难堪的，尴尬的",
+    "example": "Lori gets embarrassed if we ask her to sing. (我们要是请洛丽唱歌，她就会难为情。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "awkward",
+    "phonetic": "/'ɔkwɚd/",
+    "definition": "adj. 令人尴尬的，使人难堪的",
+    "example": "I hoped he would stop asking awkward questions . (我希望他不要再问令人难堪的问题。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "consume",
+    "phonetic": "/kənˈsum/",
+    "definition": "v. 消耗；消费；吃；喝",
+    "example": "Only 27% of the paper we consume is recycled. (我们消耗的纸张只有 27% 得到回收利用。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "renewable",
+    "phonetic": "/rɪ'nuəbl/",
+    "definition": "adj. 能再生的；可更新的",
+    "example": "renewable energy such as solar power (太阳能等可再生能源)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "greenhouse",
+    "phonetic": "/'ɡrinhaʊs/",
+    "definition": "n. 温室；花房",
+    "example": "Our greenhouse is nothing compared with yours. (我们这个温室比起你们那个简直是小巫见大巫。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Fahrenheit",
+    "phonetic": "/'færən'haɪt/",
+    "definition": "adj. 华氏的；n. 华氏温度",
+    "example": "By mid-morning, the temperature was already above 100 degrees Fahrenheit. (到上午10点左右，气温已超过华氏100度了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "come about",
+    "phonetic": "",
+    "definition": "发生；造成",
+    "example": "The peace agreement came about through intense pressure by the international community. (该和平协议是在国际社会的强大压力下产生的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Sophie",
+    "phonetic": "/'səufi/",
+    "definition": "索菲（女名）",
+    "example": "Sophie: Look! Who is that guy on the stage? (索菲：看那边，舞台上的那个人是谁啊？)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Armstrong",
+    "phonetic": "/'ɑ:mstrɔŋ/",
+    "definition": "阿姆斯特朗（姓）",
+    "example": "\"One small step for man, \" Neil Armstrong said. (“个人一小步”，尼尔.阿姆斯特朗说道。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "graph",
+    "phonetic": "/ɡræf/",
+    "definition": "n. 图表；坐标图；曲线图",
+    "example": "Martin showed me a graph of their recent sales. (马丁给我看了他们最近销售情况的图表。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "random",
+    "phonetic": "/'rændəm/",
+    "definition": "adj. 随意的，任意的，随机的",
+    "example": "The company has introduced random drug testing of its employees. (公司已实行对雇员的随机毒品测试。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "phenomenon",
+    "phonetic": "/fə'nɑmɪnən/",
+    "definition": "n. 现象",
+    "example": "Homelessness is not a new phenomenon . (无家可归已不是什么新现象。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "subscribe",
+    "phonetic": "/səb'skraɪb/",
+    "definition": "v. (to)订阅，订购",
+    "example": "You can subscribe to the magazine for as little as 32 a year. (一年只需 32 美元就可以订阅这份杂志。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "subscribe to",
+    "phonetic": "",
+    "definition": "同意；赞成；订购",
+    "example": "I have never subscribed to the view that schooldays are the happiest days of your life. (我从未赞同过这样的看法，以为学生时代是一生中最快乐的日子。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "fossil",
+    "phonetic": "/'fɑsl/",
+    "definition": "n. 化石",
+    "example": "fossils of early reptiles (早期爬行动物的化石)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "fuel",
+    "phonetic": "/'fjuəl/",
+    "definition": "n. 燃料",
+    "example": "Coal is one of the cheapest fuels. (煤是最廉价的燃料之一。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "byproduct",
+    "phonetic": "/'baɪ,prɑdəkt/",
+    "definition": "n. 副产品",
+    "example": "The raw material for the tyre is a byproduct of oil refining. (这种轮胎的原料是汽油提炼的副产品。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Janice",
+    "phonetic": "/'dʒænis/",
+    "definition": "贾尼丝（女名）",
+    "example": "Janice: It's been three years! (贾尼斯：三年了！)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Foster",
+    "phonetic": "/'fɔstɚ/",
+    "definition": "福斯特（姓或男名）",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "methane",
+    "phonetic": "/'mɛθen/",
+    "definition": "n. 甲烷；沼气",
+    "example": "Methane is one of the principal gases contributing to the greenhouse effect. (甲烷是造成温室效应的主要气体之一。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Celsius",
+    "phonetic": "/'sɛlsɪəs/",
+    "definition": "adj. (温度)摄氏的",
+    "example": "Highest temperatures 11° Celsius, that's 52° Fahrenheit. (最高温度11摄氏度，即52华氏度。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "quantity",
+    "phonetic": "/'kwɑntəti/",
+    "definition": "n. 量；数量",
+    "example": "Your work has improved in quantity and quality this term. (这学期你的作业在完成数量和质量上都有提高。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "quantities of",
+    "phonetic": "",
+    "definition": "大量的",
+    "example": "They captured more than ten thousand prisoners and large quantities of arms in that campaign. (他们在那次战役中俘获了一万多战俘和大量武器。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "tend",
+    "phonetic": "/tɛnd/",
+    "definition": "v. 趋向；易于；照顾；护理",
+    "example": "People tend to need less sleep as they get older. (随着年龄的增长，人需要的睡眠通常会减少。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "go up",
+    "phonetic": "",
+    "definition": "上升；增长；升起",
+    "example": "Interest rates went up. (利率上涨了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Charles Keeling",
+    "phonetic": "",
+    "definition": "查尔斯•基林",
+    "example": "It was Charles Keeling who measured the carbon dioxide content in the atmosphere between 1957 and 1997. (是查尔斯。奎林把1957-1997年期间大气层中二氧化碳的含量作了精确的统计。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "measurement",
+    "phonetic": "/'mɛʒɚmənt/",
+    "definition": "n. 尺寸；衡量；测量",
+    "example": "What’s your waist measurement? (你腰围是多少？)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "per",
+    "phonetic": "/pɚ/",
+    "definition": "prep. 每；每一",
+    "example": "How much does it cost per kilo? (每公斤多少钱？)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "data",
+    "phonetic": "/'detə/",
+    "definition": "n. 资料；数据",
+    "example": "The research involves collecting data from two random samples. (该项研究需要从两个随机样本里收集资料。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "result in",
+    "phonetic": "",
+    "definition": "导致",
+    "example": "The unsatisfiedness of the workmen resulted in a strike. (工人的不满引起了一场罢工。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "trend",
+    "phonetic": "/trɛnd/",
+    "definition": "n. 趋势；倾向；走向",
+    "example": "The current trend is towards more part-time employment. (当前的趋势是雇用更多的兼职人员。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "catastrophe",
+    "phonetic": "/kə'tæstrəfi/",
+    "definition": "n. 大灾难；浩劫",
+    "example": "From all points of view, war would be a catastrophe. (从各个方面来看，战争都会是一场灾难。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "flood",
+    "phonetic": "/flʌd/",
+    "definition": "n. 洪水；水灾",
+    "example": "The village was cut off by floods. (那个村子因洪水而与外界中断了联系。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "drought",
+    "phonetic": "/draʊt/",
+    "definition": "n. 旱灾；干旱",
+    "example": "...a country where drought and famines have killed up to two million people during the last eighteen years. (…过去18年来干旱和饥荒致死达两百万人的一个国家。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "famine",
+    "phonetic": "/'fæmɪn/",
+    "definition": "n. 饥荒",
+    "example": "A million people are facing famine . (一百万人正面临饥荒。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "George Hambley",
+    "phonetic": "",
+    "definition": "乔治•汗布利",
+    "example": "On the other hand, there are those, like George Hambley, who are opposed to this view, believe that we should not worry about high levels of carbon dioxide in the air. (另一方面，还有一些人，像科学家乔治治·汉布利，反对上面的观点，他们认为我们不必担心空气中会有高含量的二氧化碳。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "oppose",
+    "phonetic": "/ə'poz/",
+    "definition": "v. 反对；阻碍",
+    "example": "Congress is continuing to oppose the President’s health care budget. (国会继续反对总统的医疗保健预算。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "opposed",
+    "phonetic": "/ə'pozd/",
+    "definition": "adj. 反对的；对立的",
+    "example": "I am utterly opposed to any form of terrorism. (我坚决反对任何形式的恐怖主义。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "be opposed to",
+    "phonetic": "",
+    "definition": "反对……",
+    "example": "I am utterly opposed to any form of terrorism. (我坚决反对任何形式的恐怖主义。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "mild",
+    "phonetic": "/maɪld/",
+    "definition": "adj. 轻微的；暖和的；温柔的",
+    "example": "a mild case of food poisoning (轻微的食物中毒)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "environmental",
+    "phonetic": "/ɪn,vaɪrən'mɛntl/",
+    "definition": "adj. 环境的",
+    "example": "the environmental damage caused by the chemical industry (化学工业对环境造成的破坏)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "environmentalist",
+    "phonetic": "/ɪn,vaɪrən'mɛntəlɪst/",
+    "definition": "n. 环境保护论者",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "consequence",
+    "phonetic": "/'kɑnsəkwɛns/",
+    "definition": "n. 结果；后果；影响",
+    "example": "Her lawyer said she understood the consequences of her actions and was prepared to go to jail. (她的律师说她明白自己行为的后果并准备去坐牢。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "state",
+    "phonetic": "/stet/",
+    "definition": "v. 陈述；说明",
+    "example": "Please state your name and address. (请说出你的姓名和地址。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "range",
+    "phonetic": "/rendʒ/",
+    "definition": "n. 范围",
+    "example": "a temperature range of 72-85˚ (72 度到85度之间的温度范围)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "even if",
+    "phonetic": "",
+    "definition": "即使",
+    "example": "She’s going to have problems finding a job even if she gets her A levels. (即使通过了高级程度考试，她以后找工作也还是成问题。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "keep on",
+    "phonetic": "/kip ɑn/",
+    "definition": "继续",
+    "example": "Her coach encouraged her throughout the marathon race to keep on running. (她的教练在马拉松赛全程鼓励她继续不断奔跑。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "glance",
+    "phonetic": "/ɡlæns/",
+    "definition": "v. 看一下；扫视；n. 一瞥",
+    "example": "Wyatt glanced around the restaurant. (怀亚特环视了一下餐馆。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "steady",
+    "phonetic": "/'stɛdi/",
+    "definition": "adj. 持续的；稳固的",
+    "example": "Paul is making steady progress. (保罗逐渐在进步。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "steadily",
+    "phonetic": "/'stɛdəli/",
+    "definition": "adv. 平稳地；持续地",
+    "example": "Our production goes steadily up. (我们的生产稳步上升。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "tendency",
+    "phonetic": "/'tɛndənsi/",
+    "definition": "n. 倾向；趋势",
+    "example": "children with aggressive or anti-social tendencies (具有攻击性倾向或反社会倾向的儿童)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "widespread",
+    "phonetic": "/ˈwʌɪdsprɛd/",
+    "definition": "adj. 分布广的；普遍的",
+    "example": "the widespread use of chemicals in agriculture (化学品在农业中的广泛使用)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "on the whole",
+    "phonetic": "",
+    "definition": "大体上；基本上",
+    "example": "Our opinions are on the whole the same. (我们的意见基本上是一样的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "economical",
+    "phonetic": "/,ɛkə'nɑmɪkl/",
+    "definition": "adj. 节约的；经济的",
+    "example": "A small car is more economical to run. (开小型汽车比较省油。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "hectare",
+    "phonetic": "/'hɛktɛr/",
+    "definition": "n. 公顷",
+    "example": "Mist rose from a nearby stand of thriving eucalyptus trees she planted after receiving title to more than a hectare of farmland. (雾气从附近生长繁茂的桉树林中升起，这些树是她在获得对一公顷多农田的所有权后栽种的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "average",
+    "phonetic": "/'ævərɪdʒ/",
+    "definition": "adj. 平均的",
+    "example": "The age of the candidates ranged from 29 to 49 with an average age of 37. (候选人的年龄29岁至49岁不等，平均37岁。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "existence",
+    "phonetic": "/ɪɡ'zɪstəns/",
+    "definition": "n. 生存；存在",
+    "example": "Scientists have many theories about how the universe first came into existence (= started to exist ). (关于宇宙的起源，科学家有多种理论。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "outer",
+    "phonetic": "/'aʊtɚ/",
+    "definition": "adj. 外部的；外面的",
+    "example": "Remove the tough outer leaves before cooking. (烹煮之前先把外面的老叶子去掉。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "on behalf of",
+    "phonetic": "",
+    "definition": "代表……一方；作为……的代言人",
+    "example": "He spoke on behalf of all the members of the faculty and staff. (他代表全体教职员工讲了话。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "individual",
+    "phonetic": "/ˌɪndəˈvɪdʒʊəl/",
+    "definition": "adj. 单独的，个别的；n. 个人,个体",
+    "example": "Each individual leaf on the tree is different. (树上每片叶子都不相同。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "advocate",
+    "phonetic": "/ˈædvəkeɪt；-et/",
+    "definition": "v. 拥护；提倡；主张",
+    "example": "Extremists were openly advocating violence. (极端主义者公开鼓吹使用暴力。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "commitment",
+    "phonetic": "/kə'mɪtmənt/",
+    "definition": "n. 承诺",
+    "example": "Are you ready to make a long-term commitment ? (你是否准备好作出长久的承诺？)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "put up with",
+    "phonetic": "",
+    "definition": "忍受；容忍",
+    "example": "They had put up with behaviour from their son which they would not have tolerated from anyone else. (他们容忍了自己儿子的行为，而换作别的任何人，他们才不会容忍。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "pollution",
+    "phonetic": "/pə'luʃən/",
+    "definition": "n. 污染；弄脏",
+    "example": "California’s tough anti-pollution laws (加利福尼亚州严厉的反污染法)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "growth",
+    "phonetic": "/ɡroθ/",
+    "definition": "n. 增长；生长",
+    "example": "measures to stimulate economic growth (刺激经济增长的措施)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "electrical",
+    "phonetic": "/ɪ'lɛktrɪkl/",
+    "definition": "adj. 电的；与电有关的",
+    "example": "The fire was caused by an electrical fault. (大火是电力故障引起的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "appliance",
+    "phonetic": "/ə'plaɪəns/",
+    "definition": "n. 用具；工具；器具",
+    "example": "There’s plenty of space for all the usual kitchen appliances. (有足够的空间摆放各种日常厨房器具。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "so long as",
+    "phonetic": "",
+    "definition": "只要",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "casual",
+    "phonetic": "/'kæʒʊəl/",
+    "definition": "adj. 随便的；漫不经心的",
+    "example": "a casual manner (漫不经心的态度)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "and so on",
+    "phonetic": "",
+    "definition": "等等",
+    "example": "For the query in this article, the basic statistics of the referenced tables, columns and indexes were collected, such as the table cardinality, column cardinality, and so on. (对于本文中的查询，收集了引用表、列、索引的统计数据，如表基数、列基数等等。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "motor",
+    "phonetic": "/'motɚ/",
+    "definition": "n. 发动机",
+    "example": "an electric motor (电动马达)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "can",
+    "phonetic": "/kæn/",
+    "definition": "n. 金属罐",
+    "example": "a Coke can (可乐罐)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "circumstance",
+    "phonetic": "/ˈsɝ​kəmˌstəns/",
+    "definition": "n. 环境；情况",
+    "example": "The Soviet Union had been forced by circumstances to sign a pact with Nazi Germany. (苏联为形势所迫同纳粹德国签订了一项条约。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "microwave",
+    "phonetic": "/'maɪkrə'wev/",
+    "definition": "n. 微波炉；微波",
+    "example": "I’ll heat it up in the microwave. (我来把它用微波炉热一热。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "refresh",
+    "phonetic": "/ri'frɛʃ/",
+    "definition": "v. 使恢复精力，使提神",
+    "example": "A shower will refresh you. (洗个淋浴你就凉快了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "educator",
+    "phonetic": "/'ɛdʒə'ketɚ/",
+    "definition": "n. 教育工作者；教育家",
+    "example": "What more could an educator hope for than a student's desire to learn. (除了学生的学习兴趣，教育者们别无所求。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "contribution",
+    "phonetic": "/,kɑntrɪ'bjuʃən/",
+    "definition": "n. 贡献",
+    "example": "All the money has been raised by voluntary contribution. (所有这些钱都是靠自愿捐献筹集的。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "imperative",
+    "phonetic": "/ɪm'pɛrətɪv/",
+    "definition": "n. 祈使语气；命令",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "heading",
+    "phonetic": "/'hɛdɪŋ/",
+    "definition": "n. 标题",
+    "example": "chapter headings (章节标题)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "slogan",
+    "phonetic": "/'slogən/",
+    "definition": "n. 标语；口号",
+    "example": "an advertising slogan (一句广告口号)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "presentation",
+    "phonetic": "/,prizɛn'teʃən/",
+    "definition": "n. 报告；陈述，说明",
+    "example": "I’m going to ask each of you to make a short presentation. (我要请你们每一位作一个简短的介绍。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "nuclear",
+    "phonetic": "/'nuklɪɚ/",
+    "definition": "adj. 核的；核能的；原子核的",
+    "example": "France’s reliance on nuclear energy (法国对核能的依赖)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "disagreement",
+    "phonetic": "/,dɪsə'ɡrimənt/",
+    "definition": "n. 分歧；不一致",
+    "example": "We’ve had a few disagreements , but we’re still good friends. (虽然有过一些分歧，但我们仍是好朋友。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "diagram",
+    "phonetic": "/'daɪəɡræm/",
+    "definition": "n. 图解；图表；示意图",
+    "example": "...a circuit diagram. (…电路图。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "volcano",
+    "phonetic": "/vɑl'keno/",
+    "definition": "n. 火山",
+    "example": "Pompeii was destroyed when the volcano erupted in 79 AD. (庞贝城于公元79年在火山爆发中毁灭。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "volcanic",
+    "phonetic": "/vɑl'kænɪk/",
+    "definition": "adj. 火山的",
+    "example": "black volcanic sand (黑色的火山砂)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "volcanology",
+    "phonetic": "/,vɑlkə'nɑlədʒi/",
+    "definition": "n. 火山学",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "volcanologist",
+    "phonetic": "/,vɔlkən'ɔlədʒɪst/",
+    "definition": "n. 火山学家",
+    "example": "For much of the past 15 years, with funding from the European Union, the Italian volcanologist has struggled to focus the scientific community's attention on Nyiragongo. (过去十五年大部分时间里，在欧盟的资助下，这位意大利火山学家一直力争让科学界的注意力集中到尼拉贡戈火山。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "erupt",
+    "phonetic": "/ɪ'rʌpt/",
+    "definition": "v. 突然发生；（指火山）爆发",
+    "example": "Violence erupted after police shot a student during the demonstration. (警察向示威人群中的一名学生开枪，暴乱随之发生。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "eruption",
+    "phonetic": "/ɪ'rʌpʃən/",
+    "definition": "n. 火山爆发；（战争等）爆发",
+    "example": "The last eruption of this volcano lasted over a year, so this cannot be ruled out. (该火山上次爆发持续了一年，所以现在也不能排除这个可能性。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "ash",
+    "phonetic": "/æʃ/",
+    "definition": "n. 灰；灰末",
+    "example": "cigarette ash (香烟灰)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "crater",
+    "phonetic": "/'kretɚ/",
+    "definition": "n. 坑；火山口",
+    "example": "craters on the moon’s surface (月球表面的坑)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "lava",
+    "phonetic": "/'lɑvə/",
+    "definition": "n. (火山喷出的)熔岩；火山岩",
+    "example": "Mexico's Mount Colima began spewing lava and ash last night. (墨西哥科利马山昨晚开始喷发熔岩和火山灰。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "hurricane",
+    "phonetic": "/ˈhʌrɪken/",
+    "definition": "n. 飓风；风暴",
+    "example": "Many buildings were demolished by a hurricane. (许多房屋被飓风摧毁。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "questionnaire",
+    "phonetic": "/ˌkwɛstʃənˈɛr/",
+    "definition": "n. 问卷；调查表",
+    "example": "Teachers will be asked to fill in a questionnaire. (教师们将被要求填写一份调查问卷。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "alongside",
+    "phonetic": "/ə'lɔŋ'saɪd/",
+    "definition": "adv. 在旁边；沿着边；prep. 在……旁边；沿着……的边",
+    "example": "A car drew up alongside . (一辆车在旁边停了下来。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "equipment",
+    "phonetic": "/ɪ'kwɪpmənt/",
+    "definition": "n. 设备；装备",
+    "example": "a shop selling camping equipment (出售露营装备的商店)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "appoint",
+    "phonetic": "/ə'pɔɪnt/",
+    "definition": "v. 任命；委派",
+    "example": "officials appointed by the government (政府任命的官员)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "observatory",
+    "phonetic": "/əb'zɝvətɔri/",
+    "definition": "n. 观象台；天文台；气象台",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "database",
+    "phonetic": "/'detəbes/",
+    "definition": "n. 数据库；资料库",
+    "example": "customer details held on a database (存储在数据库内的客户详细信息)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Mount  Kilauea",
+    "phonetic": "",
+    "definition": "基拉韦厄火山",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "evaluate",
+    "phonetic": "/ɪ'væljʊ'et/",
+    "definition": "v. 评估；评价；估计",
+    "example": "You should be able to evaluate your own work. (你应该能够评估自己的工作。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "burn to the ground",
+    "phonetic": "",
+    "definition": "全部焚毁",
+    "example": "",
+    "source": "高中必修6"
+  },
+  {
+    "word": "wave",
+    "phonetic": "/wev/",
+    "definition": "n. 波浪；波涛；v. 挥手",
+    "example": "Dee watched the waves breaking on the shore. (迪伊凝视着拍岸的波涛。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "molten",
+    "phonetic": "/'moltən/",
+    "definition": "adj. 熔化的；熔融的",
+    "example": "molten iron (熔铁)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "fountain",
+    "phonetic": "/'faʊntn/",
+    "definition": "v. 泉水般地喷出或涌出；n. 喷泉；源泉",
+    "example": "The fountain wells its cold water. (喷泉涌出清凉的泉水。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "absolute",
+    "phonetic": "/'æbsəlut/",
+    "definition": "adj. 绝对的；完全的",
+    "example": "I have absolute confidence in her. (我对她充满信心。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "absolutely",
+    "phonetic": "/'æbsəlutli/",
+    "definition": "adv. 绝对地；完全地",
+    "example": "He made his reasons for resigning absolutely clear. (他把辞职的理由讲得一清二楚。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "spaceman",
+    "phonetic": "/'spesmæn/",
+    "definition": "n. 宇航员；航天专家",
+    "example": "As a gamer, he cares deeply about the difference between character classes—whether a ninja, merchant, or citizen spaceman. (作为一个游戏玩家，他很关心人物的性格分类——是忍者、商人还是平民宇航员。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "suit",
+    "phonetic": "/sut/",
+    "definition": "n. 一套衣服；套装；v. 适合；使适宜",
+    "example": "a grey lightweight suit (轻薄灰色套装)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "helmet",
+    "phonetic": "/'hɛlmɪt/",
+    "definition": "n. 头盔",
+    "example": "The Sword split the Knight's helmet and bit him fatally. (剑劈开了骑士的头盔并致命地刺进他。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "boot",
+    "phonetic": "/but/",
+    "definition": "n. 靴子",
+    "example": "hiking boots (远足靴)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "make one’s way",
+    "phonetic": "",
+    "definition": "前往;行进",
+    "example": "The team slowly made their way back to base. (球队慢慢地返回基地。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "potential",
+    "phonetic": "/pə'tɛnʃl/",
+    "definition": "n. 潜在性；可能性；潜能；adj. 可能的；潜在的",
+    "example": "The company certainly has the potential for growth. (那家公司肯定有发展潜力。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "actual",
+    "phonetic": "/'æktʃuəl/",
+    "definition": "adj. 实际的，真实的",
+    "example": "I’m not joking. Those were his actual words. (我没开玩笑，那都是他的原话。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "geology",
+    "phonetic": "/dʒɪ'ɑlədʒi/",
+    "definition": "n. 地质学",
+    "example": "He was visiting professor of geology at the University of Georgia. (他曾是佐治亚大学的地质学客座教授。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Mount Etna",
+    "phonetic": "",
+    "definition": "埃特纳火山（意大利西西里岛东北部）",
+    "example": "Mount Etna holds a place in Roman mythology as the furnace of the god of fire and blacksmithing. (埃特纳火山在罗马神话中占有一席之地。 它是火与锻冶之神的熔炉。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Sicily",
+    "phonetic": "/'sisili/",
+    "definition": "西西里岛（意大利南部）",
+    "example": "A group of wealthy friends are cruising the sea near Sicily on a yacht. (一群有钱人开着游艇在西西里岛附近的海上游弋。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "sample",
+    "phonetic": "/'sæmpl/",
+    "definition": "n. 样品；样本",
+    "example": "They took a blood sample to test for hepatitis. (他们取了血样做肝炎化验。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "candidate",
+    "phonetic": "/ˈkændɪˌdet, -dɪt/",
+    "definition": "n. 候选人；候补者",
+    "example": "a presidential candidate (总统候选人)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Mount Vesuvius",
+    "phonetic": "",
+    "definition": "维苏威火山",
+    "example": "The protesters were demonstrating against the opening of a new dump on the slopes of Mount Vesuvius. (反对者们抗议在维苏威火山的半坡上启用一处新的垃圾场。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "threat",
+    "phonetic": "/θrɛt/",
+    "definition": "n. 恐吓；威胁",
+    "example": "Your threats don’t scare me. (你的那些威胁吓不倒我。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "bungalow",
+    "phonetic": "/ˈbʌŋɡəˌlo/",
+    "definition": "n. 平房；小屋",
+    "example": "A bungalow is a small house with one or two bedrooms and usually one bathroom. (平房是小房子,有一个或两个卧室,通常有一个浴室。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Pompeii",
+    "phonetic": "/pɔm'peii:; -'pei/",
+    "definition": "庞培（意大利古都）",
+    "example": "Pompeii was a cultural center and vacation destination for Roman high society until it was destroyed in 79 A.D. by the eruption of Mount Vesuvius. (公元79年维苏威火山爆发并摧毁该城市以前，意大利古城庞培一直是罗马帝国上流社会贵族们的度假天堂，也是罗马帝国的文化中心。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "tornado",
+    "phonetic": "/tɔr'nedo/",
+    "definition": "n. 龙卷风；旋风",
+    "example": "The tornado disrupted broadcasting along the entire coast. (龙卷风使整个沿海的广播都中断了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "typhoon",
+    "phonetic": "/taɪ'fʊn/",
+    "definition": "n. 台风",
+    "example": "The typhoon left chaos behind it. (台风后一片混乱。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "thunderstorm",
+    "phonetic": "/'θʌndɚstɔrm/",
+    "definition": "n. 雷暴",
+    "example": "The cloud is a pyrocumulonimbus cloud, a powerful thunderstorm that forms over large fires. (这团云雾是由下方凶猛火势积累形成的强大的雷暴。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "precious",
+    "phonetic": "/'prɛʃəs/",
+    "definition": "adj. 珍贵的；贵重的",
+    "example": "planes delivering precious supplies of medicine and food (运送药品、食品等宝贵物资的飞机)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "novelist",
+    "phonetic": "/'nɑvlɪst/",
+    "definition": "n. 小说家",
+    "example": "The key to success as a romantic novelist is absolute belief in your story. (一个浪漫派小说家成功的关键在于对自己故事的绝对信念。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "fog",
+    "phonetic": "/fɔɡ/",
+    "definition": "n. 雾",
+    "example": "It will be a cold night, and there may be fog patches . (今夜天气寒冷，部分地区可能有雾。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "document",
+    "phonetic": "/dɑkjəmənt/",
+    "definition": "n. 文件；证件",
+    "example": "She produces legal documents for a downtown Seattle law firm. (她为西雅图市区的一家法律事务所撰写法律文件。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "rainbow",
+    "phonetic": "/'renbo/",
+    "definition": "n. 彩虹",
+    "example": "...silk and satin in every shade of the rainbow. (…如彩虹般五颜六色的丝绸与锦缎。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "uncomfortable",
+    "phonetic": "/ʌn'kʌmftəbl/",
+    "definition": "adj. 不舒服的；不舒适的",
+    "example": "This sofa is so uncomfortable. (这张沙发太不舒服了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "balcony",
+    "phonetic": "/'bælkənɪ/",
+    "definition": "n. 阳台",
+    "example": "Has your flat got a balcony? (你的公寓有阳台吗？)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "unconscious",
+    "phonetic": "/ʌn'kɑnʃəs/",
+    "definition": "adj. 失去知觉的；未察觉的",
+    "example": "She was found alive but unconscious. (她被找到时还活着，但已不省人事。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "shoot",
+    "phonetic": "/ʃut/",
+    "definition": "v. 射中；射伤",
+    "example": "Police shot one suspect when he pulled a gun on them. (警方在一名嫌疑人拔枪指着他们时击毙了他。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "shot",
+    "phonetic": "/ʃɑt/",
+    "definition": "n. 开枪",
+    "example": "He pulled out his rifle and fired three shots. (他拽出步枪开了三枪。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "tremble",
+    "phonetic": "/'trɛmbl/",
+    "definition": "v. 摇晃；摇动；颤抖",
+    "example": "His lip started to tremble and then he started to cry. (他的嘴唇开始颤抖，接着就哭了起来。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "sweat",
+    "phonetic": "/swɛt/",
+    "definition": "n. 汗；v. 出汗",
+    "example": "Ian came off the squash court dripping with sweat . (伊恩大汗淋漓地离开壁球场。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "anxious",
+    "phonetic": "/'æŋkʃəs/",
+    "definition": "adj. 忧虑的；不安的",
+    "example": "She gave me an anxious look. (她焦急地看了我一眼。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "anxiety",
+    "phonetic": "/æŋ'zaɪəti/",
+    "definition": "n. 担心；焦虑",
+    "example": "his feelings of anxiety (他焦虑的心情)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "panic",
+    "phonetic": "/'pænɪk/",
+    "definition": "v. 惊慌；n. 惊慌；恐慌",
+    "example": "He started to panic when he saw the gun. (他看见枪就慌了起来。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "tsunami",
+    "phonetic": "/tsʊ'nɑmi/",
+    "definition": "n. 海啸；地震海啸",
+    "example": "You see this in the faces of tsunami and earthquake survivors on television. (你能从电视上海啸和地震的生还者的脸上看到这点。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "glance through",
+    "phonetic": "",
+    "definition": "匆匆看一遍",
+    "example": "You have only three minutes to glance through this article. (你只能用三分钟很快地看一遍这篇文章。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "Manchu",
+    "phonetic": "/'mæntʃu:/",
+    "definition": "adj. 满族的；n. 满人;满语",
+    "example": "A few others in Sanjiazi speak a bit of Manchu. (三家子的只有一些村民会讲少量的满语。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "vary from…to…",
+    "phonetic": "",
+    "definition": "由……到……不等",
+    "example": "The heights of the plants vary from 8 cm to 20 cm. (这些植物的高度从8厘米到20厘米不等。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "diverse",
+    "phonetic": "/daɪ'vɝs/",
+    "definition": "adj. 多种多样的；不同的",
+    "example": "subjects as diverse as pop music and archaeology (像流行音乐和考古学这样各不相同的学科)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "diversity",
+    "phonetic": "/dɪˈvəsɪti/",
+    "definition": "n. 多种多样；多样性",
+    "example": "...the cultural diversity of Latin America. (…拉丁美洲文化的多样性。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "crane",
+    "phonetic": "/kren/",
+    "definition": "n. 鹤；吊车；起重机",
+    "example": "The little prefabricated hut was lifted away by a huge crane. (那间小小的预制棚屋被一台巨大的起重机吊走了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "leopard",
+    "phonetic": "/'lɛpɚd/",
+    "definition": "n. 豹",
+    "example": "The leopard's skin is marked with black spots. (豹皮上有黑色斑点。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "spectacular",
+    "phonetic": "/spɛk'tækjəlɚ/",
+    "definition": "adj. 引人入胜的；壮观的",
+    "example": "a mountainous area with spectacular scenery (景色壮丽的山区)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "bathe",
+    "phonetic": "/beð/",
+    "definition": "v. 洗澡；游泳",
+    "example": "I bathed, washed my hair, and got dressed. (我洗了澡，洗了头，然后穿上衣服。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "arouse",
+    "phonetic": "/ə'raʊz/",
+    "definition": "v. 激发;引起",
+    "example": "His revolutionary work in linguistics has aroused intense scholarly interest. (他在语言学方面的革命性著作引起了强烈的学术兴趣。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "appreciation",
+    "phonetic": "/ə,priʃɪ'eʃən/",
+    "definition": "n. 感激；感谢",
+    "example": "He was presented with a watch in appreciation of his long service. (他获赠一块手表，作为对其长期服务的感谢。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "peak",
+    "phonetic": "/pik/",
+    "definition": "n. 高峰，顶点；山顶；顶峰",
+    "example": "Sales this month have reached a new peak . (本月的销售额创了新高。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "persuasion",
+    "phonetic": "/pɚ'sweʒn/",
+    "definition": "n. 信服；说服",
+    "example": "After a little gentle persuasion , Debbie agreed to let us in. (好言劝说了几句后，黛比就同意让我们进去了。)",
+    "source": "高中必修6"
+  },
+  {
+    "word": "guarantee",
+    "phonetic": "/,ɡærən'ti/",
+    "definition": "v. 担保；保证",
+    "example": "The bank will only lend me money if my parents guarantee the loan. (只有我父母作担保，银行才会给我贷款。)",
+    "source": "高中必修6"
+  }
+]
