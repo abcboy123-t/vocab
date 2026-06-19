@@ -1,0 +1,730 @@
+[
+  {
+    "word": "first floor",
+    "phonetic": "/fɝ​st flɔr/",
+    "definition": "一楼（美）；二楼（英）",
+    "example": "a flat on the first floor (二楼的一套公寓)",
+    "source": "四年级"
+  },
+  {
+    "word": "second floor",
+    "phonetic": "",
+    "definition": "二楼",
+    "example": "My watch still hangs together dropping from the second floor. (我的手表从三楼掉到了楼下，却依然完整无缺。)",
+    "source": "四年级"
+  },
+  {
+    "word": "teacher's office",
+    "phonetic": "",
+    "definition": "教师办公室",
+    "example": "We stood outside the teacher's office, eager to know the result of the examination. (我们站在老师办公室外面，期待着考试的结果。)",
+    "source": "四年级"
+  },
+  {
+    "word": "library",
+    "phonetic": "/laɪˌbrɛrɪ/",
+    "definition": "图书馆",
+    "example": "a public library (公共图书馆)",
+    "source": "四年级"
+  },
+  {
+    "word": "playground",
+    "phonetic": "/'ple'graʊnd/",
+    "definition": "操场",
+    "example": "children shouting and running in the playground (在操场上叫嚷奔跑的孩子们)",
+    "source": "四年级"
+  },
+  {
+    "word": "computer room",
+    "phonetic": "",
+    "definition": "计算机房",
+    "example": "Another classroom is computer room,where we have our computer lessons. (我们还有了计算机房，我们在那里上计算机课。)",
+    "source": "四年级"
+  },
+  {
+    "word": "art room",
+    "phonetic": "/ɑrt rum/",
+    "definition": "美术教室",
+    "example": "Mike: Is that the art room? (迈克：这是美术教室吗?。)",
+    "source": "四年级"
+  },
+  {
+    "word": "music room",
+    "phonetic": "",
+    "definition": "音乐教室",
+    "example": "We also have music room and art rooms in the building. (我们还有音乐教室和美术教室哦。)",
+    "source": "四年级"
+  },
+  {
+    "word": "next to",
+    "phonetic": "",
+    "definition": "紧邻",
+    "example": "There was a little girl sitting next to him. (有个小女孩坐在他旁边。)",
+    "source": "四年级"
+  },
+  {
+    "word": "homework",
+    "phonetic": "/'hom'wɝk/",
+    "definition": "作业",
+    "example": "For homework, finish the exercise on page 14. (家庭作业是完成第14页的练习。)",
+    "source": "四年级"
+  },
+  {
+    "word": "class",
+    "phonetic": "/klæs/",
+    "definition": "班级",
+    "example": "",
+    "source": "四年级"
+  },
+  {
+    "word": "forty",
+    "phonetic": "/'fɔrti/",
+    "definition": "四十",
+    "example": "She can't be more than forty. (她不可能超过四十岁。)",
+    "source": "四年级"
+  },
+  {
+    "word": "way",
+    "phonetic": "/we/",
+    "definition": "方向",
+    "example": "There are several different ways we can tackle this problem. (我们可以用几种不同的方法处理这个问题。)",
+    "source": "四年级"
+  },
+  {
+    "word": "breakfast",
+    "phonetic": "/'brɛkfəst/",
+    "definition": "早餐",
+    "example": "We had bacon and eggs for breakfast . (我们早餐吃了熏肉鸡蛋。)",
+    "source": "四年级"
+  },
+  {
+    "word": "English class",
+    "phonetic": "",
+    "definition": "英语课",
+    "example": "It springs from the idea of a notebook full of doodles, like that of your typical teenager during English class. (这灵感来源于在笔记本上的涂鸦乱画，就像你十几岁时在英文课上所作的那样。)",
+    "source": "四年级"
+  },
+  {
+    "word": "lunch",
+    "phonetic": "/lʌntʃ/",
+    "definition": "午饭",
+    "example": "What’s for lunch? (午饭吃什么？)",
+    "source": "四年级"
+  },
+  {
+    "word": "music class",
+    "phonetic": "",
+    "definition": "音乐课",
+    "example": "Here, prisoners and their instructor get down during a music class. (这儿服刑人员和他们的导师正在一起上音乐课。)",
+    "source": "四年级"
+  },
+  {
+    "word": "PE class",
+    "phonetic": "",
+    "definition": "体育课",
+    "example": "There are only 7 girls in our PE class, so the class is mostly boys. (在我们体育班仅有7个女孩，因此这个班大多数是男生。)",
+    "source": "四年级"
+  },
+  {
+    "word": "dinner",
+    "phonetic": "/'dɪnɚ/",
+    "definition": "正餐",
+    "example": "What time do you usually have dinner? (你通常什么时候吃饭？)",
+    "source": "四年级"
+  },
+  {
+    "word": "get up",
+    "phonetic": "",
+    "definition": "起床",
+    "example": "I got up and walked over to where he was. (我站起来，走到他那里。)",
+    "source": "四年级"
+  },
+  {
+    "word": "go to school",
+    "phonetic": "",
+    "definition": "上学",
+    "example": "“Why would you ever go to school so far from home?” my friends would ask. (我在那边的朋友们会问我：“为什么你回去离家那么远的地方上学？)",
+    "source": "四年级"
+  },
+  {
+    "word": "go home",
+    "phonetic": "",
+    "definition": "回家",
+    "example": "I've got to go home and zonk out. (我只好回家睡大觉了。)",
+    "source": "四年级"
+  },
+  {
+    "word": "go to bed",
+    "phonetic": "",
+    "definition": "去睡觉",
+    "example": "They wash their faces.They go to bed! (他们洗他们的脸.他们上床睡觉！)",
+    "source": "四年级"
+  },
+  {
+    "word": "over",
+    "phonetic": "/'ovɚ/",
+    "definition": "结束",
+    "example": "",
+    "source": "四年级"
+  },
+  {
+    "word": "now",
+    "phonetic": "/naʊ/",
+    "definition": "现在",
+    "example": "She's a widow now. (她现在是一个寡妇。)",
+    "source": "四年级"
+  },
+  {
+    "word": "o'clock",
+    "phonetic": "/ə'klɑk/",
+    "definition": "⋯⋯点钟",
+    "example": "It's already 9 o'clock. (已经9点钟了。)",
+    "source": "四年级"
+  },
+  {
+    "word": "kid",
+    "phonetic": "/kɪd/",
+    "definition": "小孩",
+    "example": "She’d always loved animals since she was a little kid. (她从小就喜爱动物。)",
+    "source": "四年级"
+  },
+  {
+    "word": "thirty",
+    "phonetic": "/'θɝti/",
+    "definition": "三十",
+    "example": "There were thirty students present,reckoning without the girlstudents. (不算女生，有三十个学生出席。)",
+    "source": "四年级"
+  },
+  {
+    "word": "hurry up",
+    "phonetic": "/'hɝrɪ ʌp/",
+    "definition": "快点",
+    "example": "...if you're not a traditionalist and you want to hurry up the process. (…如果你不是传统主义者而是想加快这一进程。)",
+    "source": "四年级"
+  },
+  {
+    "word": "come on",
+    "phonetic": "",
+    "definition": "加油",
+    "example": "",
+    "source": "四年级"
+  },
+  {
+    "word": "just a minute",
+    "phonetic": "",
+    "definition": "稍等一会儿",
+    "example": "",
+    "source": "四年级"
+  },
+  {
+    "word": "cold",
+    "phonetic": "/kold/",
+    "definition": "冷的",
+    "example": "She splashed her face with cold water. (她往脸上泼冷水。)",
+    "source": "四年级"
+  },
+  {
+    "word": "cool",
+    "phonetic": "/kul/",
+    "definition": "凉的",
+    "example": "She swam out into the cool water. (她往外游向清凉的水里。)",
+    "source": "四年级"
+  },
+  {
+    "word": "warm",
+    "phonetic": "/wɔrm/",
+    "definition": "温暖的",
+    "example": "The house was lovely and warm. (那房子漂亮温暖。)",
+    "source": "四年级"
+  },
+  {
+    "word": "hot",
+    "phonetic": "/hɑt/",
+    "definition": "热的",
+    "example": "a hot curry (一种辛辣的咖喱)",
+    "source": "四年级"
+  },
+  {
+    "word": "sunny",
+    "phonetic": "/'sʌni/",
+    "definition": "阳光充足的",
+    "example": "a warm sunny day (温暖晴朗的一天)",
+    "source": "四年级"
+  },
+  {
+    "word": "windy",
+    "phonetic": "/'wɪndi/",
+    "definition": "多风的",
+    "example": "It’s too windy for a picnic. (风太大，不适合野餐。)",
+    "source": "四年级"
+  },
+  {
+    "word": "cloudy",
+    "phonetic": "/'klaʊdi/",
+    "definition": "多云的",
+    "example": "a cloudy night with some light rain (伴有些许小雨的多云的夜晚)",
+    "source": "四年级"
+  },
+  {
+    "word": "snowy",
+    "phonetic": "/'snoɪ/",
+    "definition": "下雪的",
+    "example": "the snowy fields (被雪覆盖的田野)",
+    "source": "四年级"
+  },
+  {
+    "word": "rainy",
+    "phonetic": "/'reni/",
+    "definition": "阴雨的",
+    "example": "a cold rainy day in October (十月里一个寒冷的雨天)",
+    "source": "四年级"
+  },
+  {
+    "word": "outside",
+    "phonetic": "/,aʊt'saɪd/",
+    "definition": "在户外",
+    "example": "It’s outside my experience, I’m afraid. (恐怕我没有这方面的经验。)",
+    "source": "四年级"
+  },
+  {
+    "word": "be careful",
+    "phonetic": "",
+    "definition": "小心",
+    "example": "",
+    "source": "四年级"
+  },
+  {
+    "word": "weather",
+    "phonetic": "/'wɛðɚ/",
+    "definition": "天气",
+    "example": "What’s the weather like today? (今天天气如何？)",
+    "source": "四年级"
+  },
+  {
+    "word": "New York",
+    "phonetic": "/ˈnju: ˈjɔ:k/",
+    "definition": "纽约",
+    "example": "We embarked at Liverpool for New York. (我们在利物浦上船去纽约。)",
+    "source": "四年级"
+  },
+  {
+    "word": "how about...",
+    "phonetic": "",
+    "definition": "怎么样？",
+    "example": "",
+    "source": "四年级"
+  },
+  {
+    "word": "degree",
+    "phonetic": "/dɪ'ɡri/",
+    "definition": "度",
+    "example": "Preheat the oven to 425 degrees. (把烘箱预热至425度。)",
+    "source": "四年级"
+  },
+  {
+    "word": "world",
+    "phonetic": "/wɝld/",
+    "definition": "世界",
+    "example": "Tuberculosis is still common in some parts of the world . (结核病在世界上某些地区仍很常见。)",
+    "source": "四年级"
+  },
+  {
+    "word": "London",
+    "phonetic": "/ˈlʌndən/",
+    "definition": "伦敦",
+    "example": "I trained to London. (我乘火车到伦敦。)",
+    "source": "四年级"
+  },
+  {
+    "word": "Moscow",
+    "phonetic": "/ˈmɑsˌkaʊ/",
+    "definition": "莫斯科",
+    "example": "Must go... to Moscow! (一定要去莫斯科！)",
+    "source": "四年级"
+  },
+  {
+    "word": "Singapore",
+    "phonetic": "/ˌsɪŋgə'pɔ:/",
+    "definition": "新加坡城",
+    "example": "I come from Singapore. (我来自新加坡。)",
+    "source": "四年级"
+  },
+  {
+    "word": "Sydney",
+    "phonetic": "/'sɪdnɪ/",
+    "definition": "悉尼",
+    "example": "My brother is living in Sydney. (我兄弟居住于悉尼。)",
+    "source": "四年级"
+  },
+  {
+    "word": "fly",
+    "phonetic": "/flaɪ/",
+    "definition": "放（风筝）",
+    "example": "In the park people were walking their dogs or flying their kites. (公园里，人们或在遛狗，或在放风筝。)",
+    "source": "四年级"
+  },
+  {
+    "word": "love",
+    "phonetic": "/lʌv/",
+    "definition": "爱你的",
+    "example": "I love you, Tracy. (我爱你，特雷西。)",
+    "source": "四年级"
+  },
+  {
+    "word": "tomato",
+    "phonetic": "/tə'meto/",
+    "definition": "西红柿",
+    "example": "He staked his tomato vines with bamboo. (他用竹竿支撑起西红柿秧。)",
+    "source": "四年级"
+  },
+  {
+    "word": "potato",
+    "phonetic": "/pə'teto/",
+    "definition": "马铃薯",
+    "example": "Marie stood at the sink, peeling potatoes (= cutting off the skin ) . (玛丽站在洗涤槽边削土豆皮。)",
+    "source": "四年级"
+  },
+  {
+    "word": "green beans",
+    "phonetic": "",
+    "definition": "豆角",
+    "example": "You can save up to $23 per plant by building an edible garden with big ticket vegetables like tomatoes, cucumbers, and green beans. (通过建造一个农田你在每颗植物可以省到23美元，你可以种一些高价蔬菜像西红柿，黄瓜，和四季豆。)",
+    "source": "四年级"
+  },
+  {
+    "word": "carrot",
+    "phonetic": "/'kærət/",
+    "definition": "胡萝卜",
+    "example": "grated carrots (磨碎的胡萝卜)",
+    "source": "四年级"
+  },
+  {
+    "word": "horse",
+    "phonetic": "/hɔrs/",
+    "definition": "马",
+    "example": "a horse and cart (一辆马车)",
+    "source": "四年级"
+  },
+  {
+    "word": "cow",
+    "phonetic": "/kaʊ/",
+    "definition": "牛",
+    "example": "Our cow is carrying again. (我家的母牛又怀胎了。)",
+    "source": "四年级"
+  },
+  {
+    "word": "sheep",
+    "phonetic": "/ʃip/",
+    "definition": "绵羊",
+    "example": "Sheep were grazing on the hillside. (羊群在山坡上吃草。)",
+    "source": "四年级"
+  },
+  {
+    "word": "hen",
+    "phonetic": "/hɛn/",
+    "definition": "母鸡",
+    "example": "The chickens gathered under the hen. (小鸡聚集在母鸡翅膀下面。)",
+    "source": "四年级"
+  },
+  {
+    "word": "these",
+    "phonetic": "/ðiz/",
+    "definition": "这些",
+    "example": "A committee has been formed. These people can make decisions in ten minutes which would take us months. (委员会已经成立。这些人能在10分钟内做出决定，换作我们则要花几个月。)",
+    "source": "四年级"
+  },
+  {
+    "word": "yum",
+    "phonetic": "/jʌm/",
+    "definition": "味道好",
+    "example": "",
+    "source": "四年级"
+  },
+  {
+    "word": "animal",
+    "phonetic": "/'ænɪml/",
+    "definition": "动物",
+    "example": "furry little animals (毛茸茸的小动物)",
+    "source": "四年级"
+  },
+  {
+    "word": "those",
+    "phonetic": "/ðoz/",
+    "definition": "那些",
+    "example": "Witnesses said that two people were killed, but those accounts could not be confirmed. (目击者说两人遇害，但那些说法都没法得到证实。)",
+    "source": "四年级"
+  },
+  {
+    "word": "garden",
+    "phonetic": "/'ɡɑrdn/",
+    "definition": "花园",
+    "example": "He’s outside in the garden. (他在外面花园里。)",
+    "source": "四年级"
+  },
+  {
+    "word": "farm",
+    "phonetic": "/fɑrm/",
+    "definition": "农场",
+    "example": "a 300-hectare farm (一座300公顷的农场)",
+    "source": "四年级"
+  },
+  {
+    "word": "goat",
+    "phonetic": "/ɡot/",
+    "definition": "山羊",
+    "example": "The tiger sprang on the goat. (老虎向山羊扑去。)",
+    "source": "四年级"
+  },
+  {
+    "word": "eat",
+    "phonetic": "/it/",
+    "definition": "吃",
+    "example": "Felix chatted cheerfully as he ate. (费利克斯一边吃一边兴奋地聊天。)",
+    "source": "四年级"
+  },
+  {
+    "word": "clothes",
+    "phonetic": "/kloz/",
+    "definition": "服装",
+    "example": "What sort of clothes was he wearing? (他穿着什么样的衣服？)",
+    "source": "四年级"
+  },
+  {
+    "word": "pants",
+    "phonetic": "/pænts/",
+    "definition": "裤子",
+    "example": "She was wearing dark blue pants and a white sweater. (她穿着深蓝色长裤和白色毛衣。)",
+    "source": "四年级"
+  },
+  {
+    "word": "hat",
+    "phonetic": "/hæt/",
+    "definition": "帽子",
+    "example": "Maria was wearing a beautiful new hat. (玛丽亚戴着一顶漂亮的新帽子。)",
+    "source": "四年级"
+  },
+  {
+    "word": "dress",
+    "phonetic": "/drɛs/",
+    "definition": "连衣裙",
+    "example": "Sheila wore a long red dress. (希拉穿了一条红色的连衣长裙。)",
+    "source": "四年级"
+  },
+  {
+    "word": "skirt",
+    "phonetic": "/skɝt/",
+    "definition": "女裙",
+    "example": "She wore a white blouse and a plain black skirt. (她穿着白衬衣和纯黑的裙子。)",
+    "source": "四年级"
+  },
+  {
+    "word": "coat",
+    "phonetic": "/kot/",
+    "definition": "大衣",
+    "example": "Billy! Put your coat on , it’s cold outside! (比利！穿上外套，外面很冷！)",
+    "source": "四年级"
+  },
+  {
+    "word": "sweater",
+    "phonetic": "/'swɛtɚ/",
+    "definition": "毛衣",
+    "example": "The sweater is moth-eaten. (毛衣让蛀虫咬坏了。)",
+    "source": "四年级"
+  },
+  {
+    "word": "sock",
+    "phonetic": "/sɑk/",
+    "definition": "短袜",
+    "example": "a pair of socks (一双短袜)",
+    "source": "四年级"
+  },
+  {
+    "word": "shorts",
+    "phonetic": "/ʃɔrts/",
+    "definition": "短裤",
+    "example": "I pointed to my shorts and trotted on. (于是我指了指我的短裤，继续向前跑去。)",
+    "source": "四年级"
+  },
+  {
+    "word": "jacket",
+    "phonetic": "/'dʒækɪt/",
+    "definition": "夹克衫",
+    "example": "He unzipped his jacket. (他拉开夹克衫的拉链。)",
+    "source": "四年级"
+  },
+  {
+    "word": "shirt",
+    "phonetic": "/ʃɝt/",
+    "definition": "衬衫",
+    "example": "I have to wear a shirt and tie to work. (我上班要穿衬衫打领带。)",
+    "source": "四年级"
+  },
+  {
+    "word": "yours",
+    "phonetic": "/jʊrz/",
+    "definition": "你的",
+    "example": "This is our room, and yours is just across the hall. (这是我们的房间，你们的在走廊那边。)",
+    "source": "四年级"
+  },
+  {
+    "word": "whose",
+    "phonetic": "/huz/",
+    "definition": "谁的",
+    "example": "Whose is this? (这是谁的？)",
+    "source": "四年级"
+  },
+  {
+    "word": "mine",
+    "phonetic": "/maɪn/",
+    "definition": "我的",
+    "example": "It was Glen’s idea, not mine. (这是格伦的主意，不是我的。)",
+    "source": "四年级"
+  },
+  {
+    "word": "pack",
+    "phonetic": "/pæk/",
+    "definition": "收拾",
+    "example": "",
+    "source": "四年级"
+  },
+  {
+    "word": "wait",
+    "phonetic": "/wet/",
+    "definition": "等待",
+    "example": "Hurry up! Everyone’s waiting. (快点！大家在等着呢。)",
+    "source": "四年级"
+  },
+  {
+    "word": "glove",
+    "phonetic": "/ɡlʌv/",
+    "definition": "手套",
+    "example": "a pair of gloves (一副手套)",
+    "source": "四年级"
+  },
+  {
+    "word": "scarf",
+    "phonetic": "/skɑrf/",
+    "definition": "围巾",
+    "example": "Hey, your scarf is slipping off. (喂， 你的围巾快掉了。)",
+    "source": "四年级"
+  },
+  {
+    "word": "umbrella",
+    "phonetic": "/ʌm'brɛlə/",
+    "definition": "伞",
+    "example": "It started to rain, so Tricia stopped to put up her umbrella. (开始下雨了，所以特里西娅停下来撑起雨伞。)",
+    "source": "四年级"
+  },
+  {
+    "word": "sunglasses",
+    "phonetic": "/'sʌnɡlæsɪz/",
+    "definition": "太阳镜",
+    "example": "What do you think of my new sunglasses? (你觉得我的新太阳镜怎么样？)",
+    "source": "四年级"
+  },
+  {
+    "word": "pretty",
+    "phonetic": "/ˈprɪtɪ/",
+    "definition": "美丽的",
+    "example": "",
+    "source": "四年级"
+  },
+  {
+    "word": "expensive",
+    "phonetic": "/ɪk'spɛnsɪv/",
+    "definition": "贵的",
+    "example": "the most expensive restaurant in town (城里最贵的餐馆)",
+    "source": "四年级"
+  },
+  {
+    "word": "cheap",
+    "phonetic": "/tʃip/",
+    "definition": "便宜的",
+    "example": "cheap rail fares (便宜的火车票)",
+    "source": "四年级"
+  },
+  {
+    "word": "nice",
+    "phonetic": "/naɪs/",
+    "definition": "好的",
+    "example": "They’ve got a very nice house. (他们的房子真漂亮。)",
+    "source": "四年级"
+  },
+  {
+    "word": "try on",
+    "phonetic": "",
+    "definition": "试穿",
+    "example": "Try on clothing and shoes to make sure they fit. (衣服和鞋要试穿以确保它们合适。)",
+    "source": "四年级"
+  },
+  {
+    "word": "size",
+    "phonetic": "/saɪz/",
+    "definition": "尺码",
+    "example": "He’s a small boy, about John’s size. (他是个小男孩，个子和约翰差不多。)",
+    "source": "四年级"
+  },
+  {
+    "word": "of course",
+    "phonetic": "",
+    "definition": "当然",
+    "example": "Well, she won, of course. (噢，当然是她赢啦。)",
+    "source": "四年级"
+  },
+  {
+    "word": "too",
+    "phonetic": "/tu/",
+    "definition": "太",
+    "example": "Do you think the music’s too loud? (你觉得音乐太响了吗？)",
+    "source": "四年级"
+  },
+  {
+    "word": "just",
+    "phonetic": "/dʒʌst/",
+    "definition": "正好",
+    "example": "A good strong cup of coffee is just what I need right now. (我现在正需要喝一杯浓浓的咖啡。)",
+    "source": "四年级"
+  },
+  {
+    "word": "how much",
+    "phonetic": "/haʊ mʌtʃ/",
+    "definition": "多少钱",
+    "example": "Work out how much all these things will cost. (算计算计买这么多东西要多少钱。)",
+    "source": "四年级"
+  },
+  {
+    "word": "eighty",
+    "phonetic": "/ˈeti/",
+    "definition": "八十",
+    "example": "I got an eighty something. (我考了八十几分.)",
+    "source": "四年级"
+  },
+  {
+    "word": "dollar",
+    "phonetic": "/'dɑlɚ/",
+    "definition": "元",
+    "example": "It cost three dollars. (它要三美元。)",
+    "source": "四年级"
+  },
+  {
+    "word": "sale",
+    "phonetic": "/sel/",
+    "definition": "特价销售",
+    "example": "Harvey gets a $50 commission every time he makes a sale (= sells something as part of his job ) . (哈维每做成一笔生意可得到50美元的佣金。)",
+    "source": "四年级"
+  },
+  {
+    "word": "more",
+    "phonetic": "/mɔr/",
+    "definition": "更多的",
+    "example": "More and more people are surviving heart attacks. (越来越多的人在心脏病发作后存活下来。)",
+    "source": "四年级"
+  },
+  {
+    "word": "us",
+    "phonetic": "/əs; ʌs/",
+    "definition": "我们",
+    "example": "Please help us. (请帮助我们。)",
+    "source": "四年级"
+  }
+]

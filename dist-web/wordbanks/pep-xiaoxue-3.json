@@ -1,0 +1,940 @@
+[
+  {
+    "word": "UK",
+    "phonetic": "/ju: 'kei/",
+    "definition": "英国",
+    "example": "But we have the same problem in UK. (而在我们英国，也有同样的问题。)",
+    "source": "三年级"
+  },
+  {
+    "word": "Canada",
+    "phonetic": "/'kænədə/",
+    "definition": "加拿大",
+    "example": "She was domiciliated in Canada. (她在加拿大定居。)",
+    "source": "三年级"
+  },
+  {
+    "word": "USA",
+    "phonetic": "/ju: es 'ei/",
+    "definition": "美国",
+    "example": "For example, think about the differences we observe with people from different parts of the USA. (例如，想一想那些来自美国各地的人们，我们可以观察到他们之间的差异。)",
+    "source": "三年级"
+  },
+  {
+    "word": "China",
+    "phonetic": "/ˈtʃaɪnə/",
+    "definition": "中国",
+    "example": "",
+    "source": "三年级"
+  },
+  {
+    "word": "she",
+    "phonetic": "/ʃi/",
+    "definition": "她；（指雌性动物）它",
+    "example": "You could always ask Beth – she’s got plenty of money. (你总是可以去问贝丝——她有很多钱。)",
+    "source": "三年级"
+  },
+  {
+    "word": "student",
+    "phonetic": "/'studnt/",
+    "definition": "学生, 学者",
+    "example": "The student trotted out his knowledge. (这个学生炫耀他的知识。)",
+    "source": "三年级"
+  },
+  {
+    "word": "pupil",
+    "phonetic": "/pjupl/",
+    "definition": "小学生",
+    "example": "About 20 pupils study music here. (大约20名小学生在这里学习音乐。)",
+    "source": "三年级"
+  },
+  {
+    "word": "he",
+    "phonetic": "/hi/",
+    "definition": "他；它（指雄性动物）",
+    "example": "‘Where’s Paul?’ ‘He’s gone to the cinema.’ (“保罗在哪儿？”“他去看电影了。”)",
+    "source": "三年级"
+  },
+  {
+    "word": "teacher",
+    "phonetic": "/'titʃɚ/",
+    "definition": "教师, 老师, 导师",
+    "example": "a primary school teacher (小学教师)",
+    "source": "三年级"
+  },
+  {
+    "word": "boy",
+    "phonetic": "/bɔɪ/",
+    "definition": "男孩, 儿子, 孩子气的人, 男仆",
+    "example": "The boys wanted to play football. (男孩子们想踢足球。)",
+    "source": "三年级"
+  },
+  {
+    "word": "and",
+    "phonetic": "/ənd, ən,ænd/",
+    "definition": "和",
+    "example": "He’s gone to get some fish and chips. (他去买炸鱼薯条了。)",
+    "source": "三年级"
+  },
+  {
+    "word": "girl",
+    "phonetic": "/ɡɝl/",
+    "definition": "女孩, 少女, 女仆, (商店等的)女工作人员",
+    "example": "Both boys and girls can apply to join the choir. (男孩和女孩均可申请加入合唱团。)",
+    "source": "三年级"
+  },
+  {
+    "word": "new",
+    "phonetic": "/nu/",
+    "definition": "新的，新近的；新来的；不熟悉的",
+    "example": "the city’s new hospital (市里新建的医院)",
+    "source": "三年级"
+  },
+  {
+    "word": "friend",
+    "phonetic": "/frɛnd/",
+    "definition": "朋友，友人；支持者，同情者",
+    "example": "Jerry, this is my friend Sue. (杰里，这是我的朋友休。)",
+    "source": "三年级"
+  },
+  {
+    "word": "today",
+    "phonetic": "/tə'de/",
+    "definition": "今天；现在，目前",
+    "example": "I couldn’t go shopping yesterday so I’ll have to go today. (我昨天没能去买东西，所以今天我必须去。)",
+    "source": "三年级"
+  },
+  {
+    "word": "father",
+    "phonetic": "/'fɑðɚ/",
+    "definition": "父亲；爸爸",
+    "example": "Ask your father to help you. (叫你父亲帮你。)",
+    "source": "三年级"
+  },
+  {
+    "word": "dad",
+    "phonetic": "/dæd/",
+    "definition": "（口语）爸爸；爹爹",
+    "example": "She lives with her mom and dad. (她和爸爸妈妈一起住。)",
+    "source": "三年级"
+  },
+  {
+    "word": "man",
+    "phonetic": "/mæn/",
+    "definition": "男人",
+    "example": "There were two men and a woman in the car. (车上有两男一女。)",
+    "source": "三年级"
+  },
+  {
+    "word": "woman",
+    "phonetic": "/'wʊmən/",
+    "definition": "女人",
+    "example": "I was talking to a woman I met on the flight. (我正和一个在飞机上认识的女子交谈。)",
+    "source": "三年级"
+  },
+  {
+    "word": "mother",
+    "phonetic": "/'mʌðɚ/",
+    "definition": "母亲；妈妈",
+    "example": "His mother and father are both doctors. (他的父母都是医生。)",
+    "source": "三年级"
+  },
+  {
+    "word": "sister",
+    "phonetic": "/'sɪstɚ/",
+    "definition": "姐；妹",
+    "example": "Janet and Abby are sisters. (珍妮特和阿比是两姐妹。)",
+    "source": "三年级"
+  },
+  {
+    "word": "brother",
+    "phonetic": "/'brʌðɚ/",
+    "definition": "兄；弟",
+    "example": "I have two brothers, William and Mark. (我有两个兄弟，威廉和马克。)",
+    "source": "三年级"
+  },
+  {
+    "word": "grandmother",
+    "phonetic": "/'ɡrænmʌðɚ/",
+    "definition": "（外）祖母",
+    "example": "Her grandmother lived to 84. (她的祖母活到了84岁。)",
+    "source": "三年级"
+  },
+  {
+    "word": "grandma",
+    "phonetic": "/ɡrænmɑ/",
+    "definition": "（口语）（外）祖母",
+    "example": "",
+    "source": "三年级"
+  },
+  {
+    "word": "grandfather",
+    "phonetic": "/'græn'fɑðɚ/",
+    "definition": "（外）祖父",
+    "example": "His grandfather lies in the churchyard. (他祖父葬于教堂的墓地。)",
+    "source": "三年级"
+  },
+  {
+    "word": "grandpa",
+    "phonetic": "/grandpa/",
+    "definition": "（口语）（外）祖父",
+    "example": "",
+    "source": "三年级"
+  },
+  {
+    "word": "family",
+    "phonetic": "/ˈfæməlɪ/",
+    "definition": "家；家庭",
+    "example": "Do you know the family next door? (你认识隔壁那家人吗？)",
+    "source": "三年级"
+  },
+  {
+    "word": "thin",
+    "phonetic": "/θɪn/",
+    "definition": "瘦的",
+    "example": "a thin gold chain (一条细细的金链)",
+    "source": "三年级"
+  },
+  {
+    "word": "fat",
+    "phonetic": "/fæt/",
+    "definition": "胖的；肥的",
+    "example": "Are you suggesting I’m too fat? (你是不是在说我太胖了？)",
+    "source": "三年级"
+  },
+  {
+    "word": "tall",
+    "phonetic": "/tɔl/",
+    "definition": "高的",
+    "example": "He was young and tall. (他年轻，身材高大。)",
+    "source": "三年级"
+  },
+  {
+    "word": "short",
+    "phonetic": "/ʃɔrt/",
+    "definition": "矮的；短的",
+    "example": "a short meeting (一个短会)",
+    "source": "三年级"
+  },
+  {
+    "word": "long",
+    "phonetic": "/lɔŋ/",
+    "definition": "长的",
+    "example": "a long table (一张长桌子)",
+    "source": "三年级"
+  },
+  {
+    "word": "small",
+    "phonetic": "/smɔl/",
+    "definition": "小的",
+    "example": "a small piece of paper (一小片纸)",
+    "source": "三年级"
+  },
+  {
+    "word": "big",
+    "phonetic": "/bɪɡ/",
+    "definition": "大的",
+    "example": "a big house (大房子)",
+    "source": "三年级"
+  },
+  {
+    "word": "giraffe",
+    "phonetic": "/dʒəˈræf; dʒəˈræf/",
+    "definition": "长颈鹿",
+    "example": "Can I get the mommy giraffe for Christmas? (我在圣诞节能得到一个长颈鹿妈妈吗？)",
+    "source": "三年级"
+  },
+  {
+    "word": "so",
+    "phonetic": "/so/",
+    "definition": "这么；那么",
+    "example": "So, how was school today? (噢，今天上学怎么样？)",
+    "source": "三年级"
+  },
+  {
+    "word": "children",
+    "phonetic": "/'tʃɪldrən/",
+    "definition": "儿童",
+    "example": "",
+    "source": "三年级"
+  },
+  {
+    "word": "child",
+    "phonetic": "/tʃaɪld/",
+    "definition": "儿童",
+    "example": "The hotel is ideal for families with young children. (这家宾馆对带小孩的家庭再合适不过。)",
+    "source": "三年级"
+  },
+  {
+    "word": "tail",
+    "phonetic": "/tel/",
+    "definition": "尾巴",
+    "example": "The dog wagged its tail . (那条狗摇了摇尾巴。)",
+    "source": "三年级"
+  },
+  {
+    "word": "on",
+    "phonetic": "/ɑn/",
+    "definition": "在⋯⋯上",
+    "example": "I wanted to punch him on the nose. (我真想一拳打到他鼻子上。)",
+    "source": "三年级"
+  },
+  {
+    "word": "in",
+    "phonetic": "/ɪn/",
+    "definition": "在⋯⋯里",
+    "example": "There’s some sugar in the cupboard. (碗橱里有一些糖。)",
+    "source": "三年级"
+  },
+  {
+    "word": "under",
+    "phonetic": "/'ʌndɚ/",
+    "definition": "在⋯⋯下面",
+    "example": "Wendy had hidden the box under her bed. (温迪把盒子藏在了自己的床底下。)",
+    "source": "三年级"
+  },
+  {
+    "word": "chair",
+    "phonetic": "/tʃɛr/",
+    "definition": "椅子",
+    "example": "a kitchen chair (厨房椅)",
+    "source": "三年级"
+  },
+  {
+    "word": "desk",
+    "phonetic": "/dɛsk/",
+    "definition": "书桌",
+    "example": "Marie was sitting at her desk. (玛丽正坐在书桌前。)",
+    "source": "三年级"
+  },
+  {
+    "word": "cap",
+    "phonetic": "/kæp/",
+    "definition": "帽子",
+    "example": "He placed his cap and overcoat on a chair. (他把帽子和大衣搁在一张椅子上。)",
+    "source": "三年级"
+  },
+  {
+    "word": "ball",
+    "phonetic": "/bɔl/",
+    "definition": "球",
+    "example": "The ball drifted on the water. (那只皮球在水面上漂荡。)",
+    "source": "三年级"
+  },
+  {
+    "word": "car",
+    "phonetic": "/kɑr/",
+    "definition": "小汽车",
+    "example": "Dan got out of the car and locked the door. (丹下了车，锁上车门。)",
+    "source": "三年级"
+  },
+  {
+    "word": "boat",
+    "phonetic": "/bot/",
+    "definition": "小船",
+    "example": "a fishing boat (渔船)",
+    "source": "三年级"
+  },
+  {
+    "word": "map",
+    "phonetic": "/mæp/",
+    "definition": "地图",
+    "example": "According to the map we should turn left. (从地图上看，我们应该左拐。)",
+    "source": "三年级"
+  },
+  {
+    "word": "toy",
+    "phonetic": "/tɔɪ/",
+    "definition": "玩具",
+    "example": "some toys for the baby (宝宝玩的一些玩具)",
+    "source": "三年级"
+  },
+  {
+    "word": "box",
+    "phonetic": "/bɑks/",
+    "definition": "盒；箱",
+    "example": "You should rip the cover off the box first. (你首先应当把这个盒子的封套扯掉。)",
+    "source": "三年级"
+  },
+  {
+    "word": "pear",
+    "phonetic": "/pɛr/",
+    "definition": "梨　",
+    "example": "I took this apple for a pear until I tasted it. (我误将这个苹果当作梨子，直到我尝了才知道。)",
+    "source": "三年级"
+  },
+  {
+    "word": "apple",
+    "phonetic": "/'æpl/",
+    "definition": "苹果　",
+    "example": "apple pie (苹果馅饼)",
+    "source": "三年级"
+  },
+  {
+    "word": "orange",
+    "phonetic": "/'ɔrɪndʒ/",
+    "definition": "橙子",
+    "example": "orange juice (橙汁)",
+    "source": "三年级"
+  },
+  {
+    "word": "banana",
+    "phonetic": "/bə'nænə/",
+    "definition": "香蕉",
+    "example": "The area is under banana cultivation. (这个地区种植香蕉。)",
+    "source": "三年级"
+  },
+  {
+    "word": "watermelon",
+    "phonetic": "/'wɔtɚmɛlən/",
+    "definition": "西瓜",
+    "example": "Oh, what a big watermelon! (喔唷， 这么大的西瓜!)",
+    "source": "三年级"
+  },
+  {
+    "word": "strawberry",
+    "phonetic": "/'strɔbɛri/",
+    "definition": "草莓　",
+    "example": "Do you have strawberry? (你们有卖草莓吗?)",
+    "source": "三年级"
+  },
+  {
+    "word": "grape",
+    "phonetic": "/ɡrep/",
+    "definition": "葡萄",
+    "example": "a bunch of grapes (一串葡萄)",
+    "source": "三年级"
+  },
+  {
+    "word": "buy",
+    "phonetic": "/baɪ/",
+    "definition": "买",
+    "example": "People say the judge had been bought by the Mafia. (人们都说法官被黑手党收买了。)",
+    "source": "三年级"
+  },
+  {
+    "word": "fruit",
+    "phonetic": "/frut/",
+    "definition": "水果",
+    "example": "Try to eat plenty of fresh fruit . (尽量多吃新鲜水果。)",
+    "source": "三年级"
+  },
+  {
+    "word": "eleven",
+    "phonetic": "/ɪ'lɛvn/",
+    "definition": "十一",
+    "example": "She was sent to jail for eleven months. (她被判入狱11个月。)",
+    "source": "三年级"
+  },
+  {
+    "word": "twelve",
+    "phonetic": "/twɛlv/",
+    "definition": "十二",
+    "example": "He received a twelve-month jail sentence. (他获刑12个月。)",
+    "source": "三年级"
+  },
+  {
+    "word": "thirteen",
+    "phonetic": "/'θɝ'tin/",
+    "definition": "十三",
+    "example": "They’ve only sold thirteen tickets so far. (到目前为止他们仅仅售出13张票。)",
+    "source": "三年级"
+  },
+  {
+    "word": "fourteen",
+    "phonetic": "/,fɔr'tin/",
+    "definition": "十四",
+    "example": "He used to work fourteen hours a day. (他过去一天工作14个小时。)",
+    "source": "三年级"
+  },
+  {
+    "word": "fifteen",
+    "phonetic": "/,fɪf'tin/",
+    "definition": "十五",
+    "example": "a coastal village fifteen miles south of Tourane (土伦以南15英里的一个滨海村落)",
+    "source": "三年级"
+  },
+  {
+    "word": "sixteen",
+    "phonetic": "/,sɪks'tin/",
+    "definition": "十六　",
+    "example": "sixteen years later (16年后)",
+    "source": "三年级"
+  },
+  {
+    "word": "seventeen",
+    "phonetic": "/,sɛvn'tin/",
+    "definition": "十七",
+    "example": "a group of seventeen American military officers (由17名美国军官组成的团体)",
+    "source": "三年级"
+  },
+  {
+    "word": "eighteen",
+    "phonetic": "/,e'tin/",
+    "definition": "十八",
+    "example": "At least eighteen bullets were fired. (至少射出了18颗子弹。)",
+    "source": "三年级"
+  },
+  {
+    "word": "nineteen",
+    "phonetic": "/,naɪn'tin/",
+    "definition": "十九",
+    "example": "It was nineteen minutes past seven. (当时是7点19分。)",
+    "source": "三年级"
+  },
+  {
+    "word": "twenty",
+    "phonetic": "/'twɛnti/",
+    "definition": "二十",
+    "example": "a small village twenty miles from Nairobi (距内罗毕20英里的一个小村庄)",
+    "source": "三年级"
+  },
+  {
+    "word": "kite",
+    "phonetic": "/kaɪt/",
+    "definition": "风筝",
+    "example": "She has a blue and green kite. (她有一只蓝色和绿色的风筝。)",
+    "source": "三年级"
+  },
+  {
+    "word": "beautiful",
+    "phonetic": "/'bjʊtəfəl/",
+    "definition": "美丽的",
+    "example": "She was even more beautiful than I had remembered. (她比我记忆中更美。)",
+    "source": "三年级"
+  },
+  {
+    "word": "ruler",
+    "phonetic": "/'rulɚ/",
+    "definition": "尺子",
+    "example": "a 12-inch ruler (一把12英寸的尺子)",
+    "source": "三年级"
+  },
+  {
+    "word": "pencil",
+    "phonetic": "/'pɛnsl/",
+    "definition": "铅笔",
+    "example": "a sharp pencil (尖尖的铅笔)",
+    "source": "三年级"
+  },
+  {
+    "word": "eraser",
+    "phonetic": "/ɪ'resɚ/",
+    "definition": "橡皮",
+    "example": "Press to bring up the eraser tool, orfind it in your Toolbox. (按调出橡皮擦工具，或在你的工具栏里找到它。)",
+    "source": "三年级"
+  },
+  {
+    "word": "crayon",
+    "phonetic": "/kreən/",
+    "definition": "蜡笔",
+    "example": "He coloured the picture with crayon. (他用蜡笔给画上色。)",
+    "source": "三年级"
+  },
+  {
+    "word": "bag",
+    "phonetic": "/bæɡ/",
+    "definition": "包",
+    "example": "I took the gift out of my bag. (我把礼物从我的包里拿出来。)",
+    "source": "三年级"
+  },
+  {
+    "word": "pen",
+    "phonetic": "/pɛn/",
+    "definition": "钢笔",
+    "example": "a ballpoint pen (圆珠笔)",
+    "source": "三年级"
+  },
+  {
+    "word": "pencil box",
+    "phonetic": "/'pɛnsl bɑks/",
+    "definition": "铅笔盒",
+    "example": "Put the pen and pencil in the pencil box. (把钢笔和铅笔放在文具盒里。)",
+    "source": "三年级"
+  },
+  {
+    "word": "book",
+    "phonetic": "/bʊk/",
+    "definition": "书",
+    "example": "I’ve just started reading a book by Graham Greene. (我刚开始看格雷厄姆·格林写的一本书。)",
+    "source": "三年级"
+  },
+  {
+    "word": "no",
+    "phonetic": "/no/",
+    "definition": "不",
+    "example": "‘Are you Italian?’ ‘No, I’m Spanish.’ (“你是意大利人吗？”“不，我是西班牙人。”)",
+    "source": "三年级"
+  },
+  {
+    "word": "your",
+    "phonetic": "/jʊər; jʊr/",
+    "definition": "你（们）的",
+    "example": "Could you move your car? (你能把你的车挪一下吗？)",
+    "source": "三年级"
+  },
+  {
+    "word": "red",
+    "phonetic": "/rɛd/",
+    "definition": "红色；红色的",
+    "example": "We painted the door bright red . (我们把门漆成鲜红色。)",
+    "source": "三年级"
+  },
+  {
+    "word": "green",
+    "phonetic": "/ɡrin/",
+    "definition": "绿色；绿色的",
+    "example": "beautiful green eyes (漂亮的碧眼)",
+    "source": "三年级"
+  },
+  {
+    "word": "yellow",
+    "phonetic": "/ˈjɛlo/",
+    "definition": "黄色；黄色的",
+    "example": "yellow flowers (黄花)",
+    "source": "三年级"
+  },
+  {
+    "word": "blue",
+    "phonetic": "/blu/",
+    "definition": "蓝色；蓝色的",
+    "example": "the blue waters of the lake (蓝蓝的湖水)",
+    "source": "三年级"
+  },
+  {
+    "word": "black",
+    "phonetic": "/blæk/",
+    "definition": "黑色；黑色的",
+    "example": "a black evening dress (黑色晚礼服)",
+    "source": "三年级"
+  },
+  {
+    "word": "brown",
+    "phonetic": "/braʊn/",
+    "definition": "棕色；棕色的",
+    "example": "dark brown hair (深褐色的头发)",
+    "source": "三年级"
+  },
+  {
+    "word": "white",
+    "phonetic": "/hwaɪt/",
+    "definition": "白色；白色的",
+    "example": "a white dress (白色连衣裙)",
+    "source": "三年级"
+  },
+  {
+    "word": "OK",
+    "phonetic": "/'əu'kei, ,əu'kei, 'əukei/",
+    "definition": "好；行",
+    "example": "‘Can I take the car today?’ ‘Okay.’ (“今天我能用这辆车吗？”“行啊。”)",
+    "source": "三年级"
+  },
+  {
+    "word": "mum",
+    "phonetic": "/mʌm/",
+    "definition": "妈妈",
+    "example": "I have understood my mum. She has done all the things for the sake of me. (现在我对未来充满了信心，我理解了妈妈，她所做的一切都是为了我。)",
+    "source": "三年级"
+  },
+  {
+    "word": "face",
+    "phonetic": "/fes/",
+    "definition": "脸",
+    "example": "She had a beautiful face. (她面容秀美。)",
+    "source": "三年级"
+  },
+  {
+    "word": "ear",
+    "phonetic": "/ɪr/",
+    "definition": "耳朵",
+    "example": "She tucked her hair behind her ears. (她把头发拢到耳朵背后。)",
+    "source": "三年级"
+  },
+  {
+    "word": "eye",
+    "phonetic": "/aɪ/",
+    "definition": "眼睛",
+    "example": "He’s got beautiful eyes. (他有一双漂亮的眼睛。)",
+    "source": "三年级"
+  },
+  {
+    "word": "nose",
+    "phonetic": "/noz/",
+    "definition": "鼻子",
+    "example": "Someone punched him on the nose. (有人一拳打在他的鼻子上。)",
+    "source": "三年级"
+  },
+  {
+    "word": "mouth",
+    "phonetic": "/maʊθ/",
+    "definition": "嘴",
+    "example": "He lifted his glass to his mouth. (他把玻璃杯举到嘴边。)",
+    "source": "三年级"
+  },
+  {
+    "word": "arm",
+    "phonetic": "/ɑrm/",
+    "definition": "胳膊",
+    "example": "",
+    "source": "三年级"
+  },
+  {
+    "word": "hand",
+    "phonetic": "/hænd/",
+    "definition": "手",
+    "example": "Steve gripped the steering wheel tightly with both hands. (史蒂夫双手紧握方向盘。)",
+    "source": "三年级"
+  },
+  {
+    "word": "head",
+    "phonetic": "/hɛd/",
+    "definition": "头",
+    "example": "He kissed the top of her head. (他吻了一下她的头顶。)",
+    "source": "三年级"
+  },
+  {
+    "word": "body",
+    "phonetic": "/'bɑdi/",
+    "definition": "身体",
+    "example": "the human body (人体)",
+    "source": "三年级"
+  },
+  {
+    "word": "leg",
+    "phonetic": "/lɛɡ/",
+    "definition": "腿",
+    "example": "a young boy with skinny legs (双腿干瘦的小男孩)",
+    "source": "三年级"
+  },
+  {
+    "word": "foot",
+    "phonetic": "/fʊt/",
+    "definition": "脚",
+    "example": "My foot hurts. (我脚痛。)",
+    "source": "三年级"
+  },
+  {
+    "word": "school",
+    "phonetic": "/skul/",
+    "definition": "学校",
+    "example": "His mother always used to pick him up from school. (他母亲以前一直去学校接他。)",
+    "source": "三年级"
+  },
+  {
+    "word": "duck",
+    "phonetic": "/dʌk/",
+    "definition": "鸭子",
+    "example": "I bought her a toy duck that ran upon little wheels. (我给她买了一个靠小轮子行走的玩具鸭子。)",
+    "source": "三年级"
+  },
+  {
+    "word": "pig",
+    "phonetic": "/pɪɡ/",
+    "definition": "猪",
+    "example": "He kept pigs and poultry. (他养过猪和家禽。)",
+    "source": "三年级"
+  },
+  {
+    "word": "cat",
+    "phonetic": "/kæt/",
+    "definition": "猫",
+    "example": "The police played an elaborate game of cat and mouse to trap him. (警方跟他玩了一场精心布局的猫捉老鼠游戏，诱他落网。)",
+    "source": "三年级"
+  },
+  {
+    "word": "bear",
+    "phonetic": "/bɛr/",
+    "definition": "熊",
+    "example": "",
+    "source": "三年级"
+  },
+  {
+    "word": "dog",
+    "phonetic": "/dɔɡ/",
+    "definition": "狗",
+    "example": "I could hear a dog barking . (我听到了狗吠声。)",
+    "source": "三年级"
+  },
+  {
+    "word": "elephant",
+    "phonetic": "/ˈɛləfənt/",
+    "definition": "大象",
+    "example": "The hunter destroyed the elephant. (猎手射杀了那头大象。)",
+    "source": "三年级"
+  },
+  {
+    "word": "monkey",
+    "phonetic": "/'mʌŋki/",
+    "definition": "猴子",
+    "example": "The monkey engulfed the food whole. (这只猴子囫囵吞下食物。)",
+    "source": "三年级"
+  },
+  {
+    "word": "bird",
+    "phonetic": "/bɝd/",
+    "definition": "鸟",
+    "example": "wild birds (野鸟)",
+    "source": "三年级"
+  },
+  {
+    "word": "tiger",
+    "phonetic": "/'taɪɡɚ/",
+    "definition": "老虎",
+    "example": "A tiger lives off some small animals. (老虎靠吃一些小动物为生。)",
+    "source": "三年级"
+  },
+  {
+    "word": "panda",
+    "phonetic": "/'pændə/",
+    "definition": "大熊猫",
+    "example": "The caged panda chafed against the bars. (笼子里的大熊猫贴在栅栏上蹭它的身体。)",
+    "source": "三年级"
+  },
+  {
+    "word": "zoo",
+    "phonetic": "/zu/",
+    "definition": "动物园",
+    "example": "They taxied to the zoo. (他们乘出租车去动物园。)",
+    "source": "三年级"
+  },
+  {
+    "word": "funny",
+    "phonetic": "/'fʌni/",
+    "definition": "滑稽的；好笑的",
+    "example": "the funniest man in Britain (英国最滑稽的男人)",
+    "source": "三年级"
+  },
+  {
+    "word": "bread",
+    "phonetic": "/brɛd/",
+    "definition": "面包",
+    "example": "Would you like some bread with your soup? (你喝汤时要吃点面包吗？)",
+    "source": "三年级"
+  },
+  {
+    "word": "juice",
+    "phonetic": "/dʒus/",
+    "definition": "果汁",
+    "example": "a carton of orange juice (一纸盒橙汁)",
+    "source": "三年级"
+  },
+  {
+    "word": "egg",
+    "phonetic": "/ɛɡ/",
+    "definition": "蛋",
+    "example": "Blackbirds lay their eggs in March. (乌鸫在3月产蛋。)",
+    "source": "三年级"
+  },
+  {
+    "word": "milk",
+    "phonetic": "/mɪlk/",
+    "definition": "牛奶",
+    "example": "a bottle of milk (一瓶奶)",
+    "source": "三年级"
+  },
+  {
+    "word": "water",
+    "phonetic": "/ˈwɔtɚ/",
+    "definition": "水",
+    "example": "There’s water all over the bathroom floor. (浴室地面上都是水。)",
+    "source": "三年级"
+  },
+  {
+    "word": "cake",
+    "phonetic": "/kek/",
+    "definition": "蛋糕",
+    "example": "We had cake and ice cream. (我们吃了蛋糕和冰激凌。)",
+    "source": "三年级"
+  },
+  {
+    "word": "fish",
+    "phonetic": "/fɪʃ/",
+    "definition": "鱼",
+    "example": "Over 1,500 different species of fish inhabit the waters around the reef. (那片礁石周围的水域生活着1,500多种不同的鱼类。)",
+    "source": "三年级"
+  },
+  {
+    "word": "rice",
+    "phonetic": "/raɪs/",
+    "definition": "米饭",
+    "example": "a tasty sauce served with rice or pasta (配米饭或意面的美味酱汁)",
+    "source": "三年级"
+  },
+  {
+    "word": "one",
+    "phonetic": "/wʌn/",
+    "definition": "一",
+    "example": "They had one daughter. (他们有一个女儿。)",
+    "source": "三年级"
+  },
+  {
+    "word": "two",
+    "phonetic": "/tu/",
+    "definition": "二",
+    "example": "I’ll be away for almost two weeks. (我要离开差不多两周时间。)",
+    "source": "三年级"
+  },
+  {
+    "word": "three",
+    "phonetic": "/θri/",
+    "definition": "三",
+    "example": "They’ve won their last three games. (他们赢了最近三场比赛。)",
+    "source": "三年级"
+  },
+  {
+    "word": "four",
+    "phonetic": "/fɔr/",
+    "definition": "四",
+    "example": "She is married with four children. (她已婚，有四个孩子。)",
+    "source": "三年级"
+  },
+  {
+    "word": "five",
+    "phonetic": "/faɪv/",
+    "definition": "五",
+    "example": "There is also a golf course five miles away. (五英里外还有个高尔夫球场。)",
+    "source": "三年级"
+  },
+  {
+    "word": "six",
+    "phonetic": "/sɪks/",
+    "definition": "六",
+    "example": "six months ago (六个月前)",
+    "source": "三年级"
+  },
+  {
+    "word": "seven",
+    "phonetic": "/'sɛvn/",
+    "definition": "七",
+    "example": "The women visited cities in seven states. (这些女性访问了七个州的城市。)",
+    "source": "三年级"
+  },
+  {
+    "word": "eight",
+    "phonetic": "/et/",
+    "definition": "八",
+    "example": "It’s only eight days till Christmas. (还有8天就到圣诞节了。)",
+    "source": "三年级"
+  },
+  {
+    "word": "nine",
+    "phonetic": "/naɪn/",
+    "definition": "九",
+    "example": "He’s only been in this job for nine months. (他干这份工作才九个月。)",
+    "source": "三年级"
+  },
+  {
+    "word": "ten",
+    "phonetic": "/tɛn/",
+    "definition": "十",
+    "example": "Snow had been falling steadily for ten days. (雪已经连续下了10天了。)",
+    "source": "三年级"
+  },
+  {
+    "word": "plate",
+    "phonetic": "/pleɪt/",
+    "definition": "盘子",
+    "example": "The plates were piled high with rice. (盘子里都堆满了米饭。)",
+    "source": "三年级"
+  }
+]

@@ -1,0 +1,2179 @@
+[
+  {
+    "word": "survey",
+    "phonetic": "/ˈsɝˌve; (for v.) sɝˈve/",
+    "definition": "n. 调查；测验",
+    "example": "The council conducted a survey of the uses to which farm buildings are put. (该委员会对农场建筑的用途进行了一个调查。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "add up",
+    "phonetic": "",
+    "definition": "合计",
+    "example": "Add up the total of those six games. (把那６场比赛的总分加起来。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "upset",
+    "phonetic": "/ʌp'sɛt/",
+    "definition": "adj. 心烦意乱的；不安的；不适的；v. (过去式 upset, 过去分词 upset) 使不安；使心烦",
+    "example": "She was deeply upset about the way her father treated her. (父亲那样对她，她非常难过。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "ignore",
+    "phonetic": "/ɪɡ'nɔr/",
+    "definition": "v. 不理睬；忽视",
+    "example": "You can’t ignore the fact that many criminals never go to prison. (你不能无视很多罪犯从未获刑的事实。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "calm",
+    "phonetic": "/kɑm/",
+    "definition": "v. （使）平静；（使）镇定；adj. 平静的；镇静的；沉着的",
+    "example": "He tried to calm the frightened children. (他试图让受惊的孩子们平静下来。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "calm(…)down",
+    "phonetic": "",
+    "definition": "（使）平静下来；（使）镇定下来",
+    "example": "Calm down for a minute and listen to me. (冷静一下，听我说。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "have got to",
+    "phonetic": "",
+    "definition": "不得不；必须",
+    "example": "We would like to save them, but they have got to save themselves, and I do not believe they are willing to save themselves. They could be restructured the right way, and they do not want to do that. (我们想要拯救他们，但他们必须自己拯救自己，然而，我认为他们并不愿意自己求自己，他们能够按照正确的方式进行整改，但他们并不想这么做。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "concern",
+    "phonetic": "/kən'sɝn/",
+    "definition": "v. （使）担忧；涉及；关系到；n. 担心；关注 ；（利害）关系",
+    "example": "The growing number of people seeking refuge in Thailand is beginning to concern Western aid agencies. (日益增多的到泰国寻求避难的人数开始让西方援助机构感到担忧。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "be concerned about",
+    "phonetic": "",
+    "definition": "关心；挂念",
+    "example": "Does any of this matter? Why should we be concerned about the effort to shift the blame for bad policies onto the general public? (这些事情又有何关系？为什么我们应该关心将错误政策的责任转移到公众这种做法？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "walk the dog",
+    "phonetic": "",
+    "definition": "遛狗",
+    "example": "Malia and Sasha may live in the White Housethese days, but Michelle and I still make sure they finish their schoolwork, dotheir chores, and walk the dog. (我的两个女儿这些日子住在白宫，但是米歇尔和我仍然要督促她们完成家庭作业和做一些力所能及的家务，同时还要负责遛狗。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "loose",
+    "phonetic": "/lus/",
+    "definition": "adj. 松的；松开的",
+    "example": "a loose floorboard (松动的地板)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "vet",
+    "phonetic": "/vɛt/",
+    "definition": "n. 兽医",
+    "example": "I do not want your job, I want to be a vet and help animals. (将来我并不想像您一样做首相，我想当个兽医，帮助动物。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "go through",
+    "phonetic": "",
+    "definition": "经历；经受",
+    "example": "He was going through a very difficult time. (他在经历一段非常艰难的时期。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Amsterdam",
+    "phonetic": "/,æmstɚ'dæm/",
+    "definition": "n. 阿姆斯特丹（荷兰首都）",
+    "example": "We can store in Amsterdam. (我们可以在阿姆斯特丹给船补给。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Netherlands",
+    "phonetic": "/'neðələndz/",
+    "definition": "n. 荷兰（西欧国家）",
+    "example": "Now that we're in Europe we ought to visit the Netherlands. (既然我们到了欧洲，就应当去荷兰。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Jewish",
+    "phonetic": "/'dʒʊɪʃ/",
+    "definition": "adj. 犹太人的；犹太族的",
+    "example": "the Jewish religion (犹太教)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "German",
+    "phonetic": "/'dʒɜːmən/",
+    "definition": "adj. 德国的；德国人的；德语的；n. 德国人；德语",
+    "example": "German history (德国历史)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Nazi",
+    "phonetic": "/'nɑ:tsi, 'næ-/",
+    "definition": "n. 纳粹党人；adj. 纳粹党的",
+    "example": "What percentage of the audiences is Nazi? (观众中纳粹的百分率是多少？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "set down",
+    "phonetic": "",
+    "definition": "记下；放下；制定",
+    "example": "Old Walter is setting down his memories of village life. (老瓦尔特正在写他的乡村生活回忆录。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "series",
+    "phonetic": "/'sɪriz/",
+    "definition": "n. 连续；系列",
+    "example": "the series of events that led to the outbreak of war (导致战争爆发的一系列事件)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "a series of",
+    "phonetic": "",
+    "definition": "一连串的；一系列；一套",
+    "example": "There is a series of science and technology on the desk. (案头放着一套科技丛书。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Kitty",
+    "phonetic": "/'kɪti/",
+    "definition": "n. 基蒂（女名）",
+    "example": "Kitty was down on the junior typist. (基蒂仇视那个年轻的打字员。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "outdoors",
+    "phonetic": "/'aʊt'dɔrz/",
+    "definition": "adv. 在户外；在野外",
+    "example": "It’s warm enough to eat outdoors tonight. (今晚很暖和，可以在户外用餐。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "spellbind",
+    "phonetic": "/'spɛl,baɪnd/",
+    "definition": "v. (过去式 spellbound, 过去分词 spellbound)迷住；迷惑",
+    "example": "Many people are spellbound by football. (许多人为足球而着迷。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "on purpose",
+    "phonetic": "",
+    "definition": "故意",
+    "example": "Every bit of content advertises something, whether on purpose or not. (每一丁点的内容都在替什么做宣传，不管是有意还是无意。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "in order to",
+    "phonetic": "",
+    "definition": "为了……",
+    "example": "Jack and Helen had dropped behind in order to be alone. (为了单独呆在一起，杰克和海伦故意让别人走在前面。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "dusk",
+    "phonetic": "/dʌsk/",
+    "definition": "n. 黄昏；傍晚",
+    "example": "The street lights go on at dusk. (街灯在黄昏时亮起来。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "at dusk",
+    "phonetic": "",
+    "definition": "在黄昏时刻",
+    "example": "I think they went out the gate at dusk when it closes. (我想他们在黄昏时分，大门关上时就混出去了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "thunder",
+    "phonetic": "/'θʌndɚ/",
+    "definition": "v. 打雷；雷鸣；n. 雷；雷声",
+    "example": "The day was heavy and still. It would probably thunder later. (天阴沉沉的，一丝风也没有。等会儿可能会打雷。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "entire",
+    "phonetic": "/ɪn'taɪɚ/",
+    "definition": "adj. 整个的；完全的；全部的",
+    "example": "It was the worst day in my entire life. (那是我一生中最糟糕的一天。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "entirely",
+    "phonetic": "/ɪn'taɪɚli/",
+    "definition": "adv. 完全地；全然地；整个地",
+    "example": "Our situation is entirely different. (我们的处境完全不同。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "power",
+    "phonetic": "/'paʊɚ/",
+    "definition": "n. 能力；力量；权力",
+    "example": "After the accident she lost the power of speech (= ability to speak ) . (那次事故之后，她丧失了语言能力。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "face to face",
+    "phonetic": "",
+    "definition": "面对面地",
+    "example": "Perhaps on the other side of eternity, when I see God face to face. (到那时可能我已经在天堂了，也已经面对面地见到了上帝。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "curtain",
+    "phonetic": "/'kɝtn/",
+    "definition": "n. 窗帘；门帘；幕布",
+    "example": "red velvet curtains (红色的丝绒窗帘)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "dusty",
+    "phonetic": "/'dʌsti/",
+    "definition": "adj. 积满灰尘的",
+    "example": "Adrian cycled along the dusty road. (阿德里安沿着满是尘土的路骑自行车。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "no longer",
+    "phonetic": "",
+    "definition": "不再……",
+    "example": "The order was no longer effective. (这项命令已不再生效。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "not…any longer",
+    "phonetic": "",
+    "definition": "不再……",
+    "example": "I can't wait any longer. (我不能再等了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "partner",
+    "phonetic": "/'pɑrtnɚ/",
+    "definition": "n. 合作者；合伙人；伙伴",
+    "example": "She’s a partner in a law firm. (她是一家律师事务所的合伙人。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "settle",
+    "phonetic": "/'sɛtl/",
+    "definition": "v. 安家；定居；停留；解决",
+    "example": "Many Jewish people settled in the Lower East Side. (许多犹太人在（纽约曼哈顿）下东区定居。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "suffer",
+    "phonetic": "/'sʌfɚ/",
+    "definition": "v. 遭受；忍受；经历",
+    "example": "At least he died suddenly and didn’t suffer. (至少他死得突然，没有遭罪。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "suffer from",
+    "phonetic": "",
+    "definition": "遭受；患病",
+    "example": "Why do people suffer from phobias? (人们为什么会遭受恐惧？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "loneliness",
+    "phonetic": "/'lonlɪnɪs/",
+    "definition": "n. 孤单；寂寞",
+    "example": "I have so many friends, but deep down, underneath, I have a fear of loneliness. (我有这么多朋友，但是内心深处我还是有一种对孤独的恐惧。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "highway",
+    "phonetic": "/'haɪwe/",
+    "definition": "n. 公路；大路",
+    "example": "Interstate Highway 75 (75号州际公路)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "recover",
+    "phonetic": "/rɪ'kʌvɚ/",
+    "definition": "v. 痊愈；恢复；重新获得",
+    "example": "After a few days of fever, she began to recover. (发烧几天之后，她开始恢复。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "get tired of",
+    "phonetic": "",
+    "definition": "对……厌烦",
+    "example": "She answered like: “ Never. I just enjoy acting for it brings me so much fun, it’s always so cool that I would never get tired of it. (她说：“从来没觉得，我非常喜欢演戏，对于我来说，演戏给我很多快乐，而且永远这样做也是很酷的，一点也不觉得厌烦。”)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "be tired of",
+    "phonetic": "",
+    "definition": "对……厌烦",
+    "example": "",
+    "source": "高中必修1"
+  },
+  {
+    "word": "pack",
+    "phonetic": "/pæk/",
+    "definition": "v. 捆扎；包装；打行李；n. 小包；包裹",
+    "example": "I forgot to pack my razor. (我忘记把剃须刀放入行李包了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "pack (sth) up",
+    "phonetic": "",
+    "definition": "将（东西）装箱打包",
+    "example": "Please bring me some wrapping paper regarding as you go to the mall so that I can pack up the gift for Bill's birthday. 6. Always wear your seat belt. (如果你去商店的话，请帮我带一些包装纸来，以便我可以把给Bill的生日礼物包起来。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "suitcase",
+    "phonetic": "/'sutkes/",
+    "definition": "n. 手提箱；衣箱",
+    "example": "It did not take Andrew long to pack a suitcase. (安德鲁没有用多长时间就整理好了手提箱。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Margot",
+    "phonetic": "/'mɑɡo/",
+    "definition": "n. 玛戈（女名）",
+    "example": "My sister Margot was born in Frankfurt am Main in Germany in 1926. (我姐姐玛戈特1926年出生在德国美因河畔的法兰克福。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Overcoat",
+    "phonetic": "/'ovɚkot/",
+    "definition": "n. 大衣；外套",
+    "example": "",
+    "source": "高中必修1"
+  },
+  {
+    "word": "teenager",
+    "phonetic": "/'tinedʒɚ/",
+    "definition": "n. 十几岁的青少年",
+    "example": "a TV sex education series aimed at teenagers (一部针对青少年的性教育电视系列片)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "get along with",
+    "phonetic": "",
+    "definition": "与……相处；进展",
+    "example": "How do you get along with others? (你和别人相处得怎样？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "gossip",
+    "phonetic": "/'ɡɑsɪp/",
+    "definition": "n. 闲话；闲谈；v. 说闲话，说长道短",
+    "example": "Phil’s in there, having a gossip with Maggie. (菲尔在那里面跟玛吉闲聊。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "fall in love",
+    "phonetic": "",
+    "definition": "相爱；爱上",
+    "example": "My dream, like that of my mother and her mother, was to fall in love, get married and live happily ever after. (我的梦想，像我妈妈和她妈妈一样，曾经是坠入爱河、结婚、然后从此过上幸福快乐的日子。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "exactly",
+    "phonetic": "/ɪɡ'zæktli/",
+    "definition": "adv. 确实如此；正是；确切地",
+    "example": "It’s exactly half past five. (一分不差，正好5点半。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "disagree",
+    "phonetic": "/,dɪsə'ɡri/",
+    "definition": "v. 不同意",
+    "example": "Barr strongly disagreed with Kronfeld’s statement. (巴尔强烈反对克龙费尔德的说法。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "grateful",
+    "phonetic": "/'ɡretfl/",
+    "definition": "adj. 感激的；表示谢意的",
+    "example": "Our grateful thanks go to all who participated. (我们衷心感谢所有参与者。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "dislike",
+    "phonetic": "/dɪs'laɪk/",
+    "definition": "v. 不喜欢；厌恶；n. 不喜欢；厌恶",
+    "example": "Why do you dislike her so much? (你为什么那么讨厌她？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "join in",
+    "phonetic": "",
+    "definition": "参加；加入",
+    "example": "I hope everyone will join in the fun. (我希望每个人都能参与这个娱乐活动。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "tip",
+    "phonetic": "/tɪp/",
+    "definition": "n. 尖；尖端；提示；技巧；小费；v. 倾斜；翻倒",
+    "example": "He kissed the tip of her nose. (他吻了一下她的鼻尖。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "secondly",
+    "phonetic": "/'sɛkəndli/",
+    "definition": "adv. 第二；其次",
+    "example": "Firstly, they are not efficient, and secondly, they are expensive to make. (首先，它们效率不高，其次，它们的制作成本很高。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "swap",
+    "phonetic": "/swɑp/",
+    "definition": "v. 交换",
+    "example": "Do you want to swap umbrellas? (你想交换雨伞吗？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "item",
+    "phonetic": "/'aɪtəm/",
+    "definition": "n. 项目；条款",
+    "example": "He opened the cardboard box and took out each item. (他打开纸板箱把里面的物品一一拿出来。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "subway",
+    "phonetic": "/'sʌbwe/",
+    "definition": "n. <美>地铁；地下人行道",
+    "example": "the New York City subway (纽约市的地铁)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "elevator",
+    "phonetic": "/'ɛlɪvetɚ/",
+    "definition": "n. 电梯；升降机",
+    "example": "We’ll have to take the elevator. (我们只好坐电梯了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "petrol",
+    "phonetic": "/'pɛtrəl/",
+    "definition": "n. <英>汽油（<美>gasoline）",
+    "example": "unleaded petrol (无铅汽油)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "gas",
+    "phonetic": "/ɡæs/",
+    "definition": "n. 气体；汽油；煤气；毒气",
+    "example": "hydrogen gas (氢气)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "official",
+    "phonetic": "/əˈfɪʃəl; oʊˈfɪʃəl/",
+    "definition": "adj. 官方的；正式的；公务的",
+    "example": "an official investigation into the causes of the explosion (对此次爆炸事件原因的官方调查)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "voyage",
+    "phonetic": "/'vɔɪɪdʒ/",
+    "definition": "n. 航行；航海",
+    "example": "The voyage from England to India used to take six months. (过去从英格兰到印度要航行六个月。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "conquer",
+    "phonetic": "/'kɑŋkɚ/",
+    "definition": "v. 征服；占领",
+    "example": "The Normans conquered England in 1066. (诺曼人于 1066 年征服英格兰。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "because of",
+    "phonetic": "",
+    "definition": "因为；由于",
+    "example": "His business went under because of competition from the large corporations. (由于大公司的竞争，他的生意陷入了困境。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "native",
+    "phonetic": "/'netɪv/",
+    "definition": "adj. 本国的；本地的；n. 本地人；本国人",
+    "example": "They never saw their native land again. (他们再也没见到故土。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Amy",
+    "phonetic": "/'emɪ/",
+    "definition": "n. 艾米（女名）",
+    "example": "Amy, do you like mouse? (艾米，你喜欢老鼠吗？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "come up",
+    "phonetic": "",
+    "definition": "走近；上来；提出",
+    "example": "Her cat came up and rubbed itself against their legs. (她的猫上前来蹭了他们的腿。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "apartment",
+    "phonetic": "/ə'pɑrtmənt/",
+    "definition": "n. <美> 公寓住宅；单元住宅",
+    "example": "Christina has her own apartment, with her own car. (克里斯蒂娜有她自己的公寓，有自己的车。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "actually",
+    "phonetic": "/'æktʃuəli/",
+    "definition": "adv. 实际上；事实上",
+    "example": "I’ve known Barbara for years. Since we were babies, actually. (我认识芭芭拉很多年了，实际上我们从小就认识。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "AD",
+    "phonetic": "/'e 'di/",
+    "definition": "公元",
+    "example": "the first century AD (公元1世纪)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "base",
+    "phonetic": "/bes/",
+    "definition": "v. 以……为根据；n. 基部；基础；基地",
+    "example": "The paper had intended to base itself in London. (这家报社原来打算把总部设在伦敦。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "at present",
+    "phonetic": "",
+    "definition": "现在；目前",
+    "example": "He is at present in Shanghai. (目前他正在上海。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "gradual",
+    "phonetic": "/'ɡrædʒuəl/",
+    "definition": "adj. 逐渐的；逐步的",
+    "example": "There has been a gradual change in climate. (气候渐渐发生了变化。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "gradually",
+    "phonetic": "/'grædʒʊəli/",
+    "definition": "adv. 逐渐地；逐步地",
+    "example": "Jill gradually became aware of an awful smell. (吉尔渐渐地闻到了一股难闻的气味。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Danish",
+    "phonetic": "/'denɪʃ/",
+    "definition": "n. 丹麦语；adj. 丹麦的；丹麦人的；丹麦语的",
+    "example": "There is no inherent right to some particular quantity of any commodity whether it’s oil, gold, coffee, or Danish pastry. (任何一种商品的具体数量本身是没有正确性的，不论它是石油，黄金，咖啡或者丹麦点心。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "enrich",
+    "phonetic": "/ɪn'rɪtʃ/",
+    "definition": "v. 充实；改善；使富裕",
+    "example": "Add fertilizer to enrich the soil. (施上肥料使土壤肥沃。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "vocabulary",
+    "phonetic": "/və'kæbjəlɛri/",
+    "definition": "n. 词汇；词汇量；词表",
+    "example": "Teachers were impressed by his vocabulary. (他的词汇量给老师们留下了深刻的印象。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Shakespeare",
+    "phonetic": "/'ʃekspɪr/",
+    "definition": "莎士比亚（英国剧作家，诗人）",
+    "example": "He turned to the study of Shakespeare. (他致力于莎士比亚的研究。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "make use of",
+    "phonetic": "/meɪk juːz əv/",
+    "definition": "利用；使用",
+    "example": "You can make use of the building materials that have been lying by. (你们可以利用那些被搁置不用的建筑材料。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "spelling",
+    "phonetic": "/'spɛlɪŋ/",
+    "definition": "n. 拼写；拼法",
+    "example": "Her spelling has improved. (她的拼写进步了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Samuel Johnson",
+    "phonetic": "",
+    "definition": "塞缪尔•约翰逊（英国作家，批评家）",
+    "example": "One side of today’s political spectrum looks upon it with suspicion and distrust, echoing Samuel Johnson’s witticism that “patriotism is the last refuge of the scoundrel. (今天政治光谱的一个侧面带着猜疑和不信任的眼光看它，呼应了塞缪尔·约翰逊的俏皮话：“爱国主义是歹徒最后的避难所。”)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Noah Webster",
+    "phonetic": "",
+    "definition": "诺厄•韦伯斯特（美国词典编纂家）",
+    "example": "Fifty years later across the pond Noah Webster produced his first dictionary. (五十年后，诺亚·韦伯斯特在海洋之外的另一片大陆上编成了他的第一本词典。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "latter",
+    "phonetic": "/'lætɚ/",
+    "definition": "adj. 较后的；后半的；（两者中）后者的",
+    "example": "In the latter case, buyers pay a 15% commission. (在后一种情况下，买家付15%的佣金。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "identity",
+    "phonetic": "/aɪ'dɛntəti/",
+    "definition": "n. 本身；本体；身份",
+    "example": "The identity of the killer is still unknown. (凶手的身份仍未查明。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "fluent",
+    "phonetic": "/'fluənt/",
+    "definition": "adj. 流利的；流畅的",
+    "example": "He spoke in fluent Italian. (他用流利的意大利语讲话。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "fluently",
+    "phonetic": "/'flu:əntlɪ/",
+    "definition": "adv. 流利地；流畅地",
+    "example": "I can't speak English fluently as I am out of practice. (我不能流利地说英语， 因为我已荒疏了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Singapore",
+    "phonetic": "/ˌsɪŋgə'pɔ:/",
+    "definition": "n. 新加坡（东南亚国家）",
+    "example": "I come from Singapore. (我来自新加坡。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Malaysia",
+    "phonetic": "/mə'leʒə/",
+    "definition": "n. 马来西亚（东南亚国家）；马来群岛",
+    "example": "He settled in Malaysia. (他定居马来西亚。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "such as",
+    "phonetic": "",
+    "definition": "例如……；像这种的",
+    "example": "But what if you have a lot of audio material to listen to, such as audio books or podcasts? (但是如果你有很多像有声书或播客这样的音频材料要听，那该怎么办呢？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "frequent",
+    "phonetic": "/'frikwənt/",
+    "definition": "adj. 频繁的；常见的",
+    "example": "Trains rushed past at frequent intervals . (火车频频驶过。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "frequently",
+    "phonetic": "/'frikwəntli/",
+    "definition": "adv. 常常；频繁地",
+    "example": "He was frequently drunk. (他经常喝醉。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "usage",
+    "phonetic": "/'jusɪdʒ/",
+    "definition": "n. 词语惯用法；使用；用法",
+    "example": "a book on modern English usage (关于现代英语用法的书)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "command",
+    "phonetic": "/kə'mænd/",
+    "definition": "n. 命令；指令；掌握〔尤指语言〕；v. 命令；指令；掌握",
+    "example": "Shoot when I give the command . (我一下命令就开枪。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "request",
+    "phonetic": "/rɪ'kwɛst/",
+    "definition": "n. 请求；要求；v. 请求；要求",
+    "example": "They have made an urgent request for international aid. (他们紧急请求国际援助。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "dialect",
+    "phonetic": "/'daɪə'lɛkt/",
+    "definition": "n. 方言",
+    "example": "the local dialect (当地方言)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "expression",
+    "phonetic": "/ɪk'sprɛʃən/",
+    "definition": "n. 表示；表达；词语",
+    "example": "Student leaders are demanding greater freedom of expression (= the right to say what you think without being punished ). (学生领袖要求得到更多的言论自由。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "midwestern",
+    "phonetic": "/ˌmɪd'wɛstən/",
+    "definition": "adj. 中西部的；有中西部特性的",
+    "example": "...the Midwestern plains. (...这些中西部的平原。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "African",
+    "phonetic": "/'æfrɪkən/",
+    "definition": "adj. 非洲的；非洲人的；非洲语言的",
+    "example": "...the African continent. (…非洲大陆。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Spanish",
+    "phonetic": "/'spænɪʃ/",
+    "definition": "adj. 西班牙的；西班牙人的；西班牙语的；n. 西班牙人；西班牙语",
+    "example": "...a Spanish sherry. (...一瓶西班牙雪利酒。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "play a part (in)",
+    "phonetic": "",
+    "definition": "扮演一个角色；参与",
+    "example": "He also told the students that they play a part in eliminating discrimination, although it takes a long time. (他还告诉学生，他们在消除歧视方面发挥了一己作用，虽然这需要漫长的时间。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "eastern",
+    "phonetic": "/'istɚn/",
+    "definition": "adj. 东方的；东部的",
+    "example": "the eastern shore of the island (岛的东岸)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "southeastern",
+    "phonetic": "/,saʊθ'istɚn/",
+    "definition": "adj. 东南方的；来自东南的",
+    "example": "southeastern Europe (东南欧)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "northwestern",
+    "phonetic": "",
+    "definition": "adj. 西北方的；来自西北的",
+    "example": "a town in northwestern Canada (加拿大西北部的一座城镇)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "recognize",
+    "phonetic": "/ˈrɛkəɡˌnaɪz/",
+    "definition": "v. 辨认出；承认，公认",
+    "example": "I didn’t recognize you in your uniform. (你穿上制服我认不出你了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "lorry",
+    "phonetic": "/'lɔri/",
+    "definition": "n. <英>卡车（<美>truck）",
+    "example": "Now and then they heard the roar of a heavy lorry. (他们不时听见一辆重型卡车的轰响声。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Lori",
+    "phonetic": "/lɔri/",
+    "definition": "n. 罗丽（女名）",
+    "example": "There are a few dolphin studies out there, but they don't add up to much, says Lori Marino, a neuroscience and behavioral biology researcher at Emory University in Atlanta. (现在已有少数关于海豚的研究，但是总计并不多，亚特兰大埃默里大学的神经科学和行为生物学研究者--罗莉马里诺说道。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Houston",
+    "phonetic": "/'hju:stən/",
+    "definition": "n. 休斯顿（美国城市）",
+    "example": "\"I do think if you can do this work in Houston, then you can do it anywhere, \" Spanjian says. (斯潘健说：“我认为，如果能在休斯顿开展环保项目，那么在其他任何地方都可以做到。”)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Texas",
+    "phonetic": "/'teksəs/",
+    "definition": "n. 德克萨斯州（美国州名）",
+    "example": "They've homesteaded in Texas. (他们在得克萨斯州定居下来了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "accent",
+    "phonetic": "/'æksɛnt/",
+    "definition": "n. 口音；腔调；重音",
+    "example": "He had a strong Irish accent (他有浓重的爱尔兰口音。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Buford",
+    "phonetic": "",
+    "definition": "n. 布福德（姓氏；男名）",
+    "example": "The battle began at 5.30 a.m., when shots were exchanged over Marsh Creek. In the face of Buford's resistance, Heth pushed on cautiously until he reached a point about two miles west of Gettysburg. (上午5点30分，双方在沼泽溪一带交火，面对巴福德的顽强抵御，海斯步步为营，谨慎前进，一直推进到葛底士堡大约2英里之处，随后他以两个旅的兵力列队进攻。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Lester",
+    "phonetic": "/'lestə/",
+    "definition": "n. 莱斯特（姓错；男名）",
+    "example": "Lester： I already have a job. (莱斯特：我已经有工作了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "catfish",
+    "phonetic": "/'kætfɪʃ/",
+    "definition": "n. 鲶鱼",
+    "example": "Why should we care about catfish? (我们为什么要关注鲶鱼？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "lightning",
+    "phonetic": "/'laɪtnɪŋ/",
+    "definition": "n. 闪电",
+    "example": "Two farmworkers were struck by lightning (= hit by lightning ). (两个农民遭闪电击中。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "straight",
+    "phonetic": "/stret/",
+    "definition": "adv. 挺直；直接；adj. 直的；笔直的；正直的；正直的",
+    "example": "She was looking straight at me. (她直直地看着我。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "block",
+    "phonetic": "/blɑk/",
+    "definition": "n. 块；木块；石块；街区",
+    "example": "a wall made of concrete blocks (由混凝土块砌成的墙)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "cab",
+    "phonetic": "/kæb/",
+    "definition": "n. 出租车",
+    "example": "New York’s yellow cabs (纽约的黄色出租车)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "journal",
+    "phonetic": "/'dʒɝnl/",
+    "definition": "n. 杂志；定期刊物；日记",
+    "example": "the British Medical Journal (《英国医学杂志》)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "transport",
+    "phonetic": "/'trænspɔrt/",
+    "definition": "n. 运送；运输；v. 运输；运送",
+    "example": "Canals were used for the transport of goods. (利用运河来运输货物。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "prefer",
+    "phonetic": "/prɪ'fɝ/",
+    "definition": "v. 更喜欢；选择某事物（而不选择其他事物）",
+    "example": "This type of owl prefers a desert habitat. (这种猫头鹰更喜欢沙漠的生活环境。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "disadvantage",
+    "phonetic": "/,dɪsəd'væntɪdʒ/",
+    "definition": "n. 不利条件；不便之处",
+    "example": "Criminal behaviour can be linked to economic disadvantage. (犯罪行为可能会与经济困难有关。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "fare",
+    "phonetic": "/fɛr/",
+    "definition": "n. 费用",
+    "example": "Air fares have shot up by 20%. (飞机票价已猛涨20%。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "route",
+    "phonetic": "/raʊt/",
+    "definition": "n. 路线；路途",
+    "example": "the most direct route home (最直接的回家路线)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Mekong",
+    "phonetic": "/'me'kɔŋ/",
+    "definition": "n. 湄公河",
+    "example": "I would not, for example, let her swim in the Mekong. (我不会让她在比如湄公河这样的河里游泳。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "flow",
+    "phonetic": "/flo/",
+    "definition": "v. 流动；流出；n. 流动；流量",
+    "example": "Money has been flowing into the country from Western aid agencies. (资金源源不断地从西方援助机构流入该国。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "ever since",
+    "phonetic": "",
+    "definition": "从那以后",
+    "example": "I have distrusted her ever since she cheated me. (自从她骗我以后，我就不信任她了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "persuade",
+    "phonetic": "/pɚ'swed/",
+    "definition": "v. 说服；劝说",
+    "example": "He was fairly easily persuaded . (他很轻易就被说服了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "cycle",
+    "phonetic": "/'saɪkl/",
+    "definition": "v. 骑自行车",
+    "example": "He cycled to Ingwold. (他骑车去了英格沃尔德。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "graduate",
+    "phonetic": "/ˈɡrædʒuˌet/",
+    "definition": "v. 毕业；n. 大学毕业生",
+    "example": "When the boys graduated from high school, Ann moved to a small town in Vermont. (男孩们中学毕业后安迁到了佛蒙特州的一座小镇。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "finally",
+    "phonetic": "/'faɪnlɪ/",
+    "definition": "adv. 最后；终于",
+    "example": "After several delays we finally took off at six o’clock. (几经耽搁后，我们终于在六点起飞了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "schedule",
+    "phonetic": "/ˈskedʒʊl; skɛdʒʊl/",
+    "definition": "n. 进度表；时间表；v. 为某事安排时间",
+    "example": "How can he fit everything into his busy schedule ? (他是怎么把所有的事情都排进自己忙碌的时间表的？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "fond",
+    "phonetic": "/fɑnd/",
+    "definition": "adj. 喜爱的；慈爱的；宠爱的",
+    "example": "I am very fond of Michael. (我很喜欢迈克尔。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "be fond of",
+    "phonetic": "",
+    "definition": "喜爱；喜欢",
+    "example": "President Bush used to be fond of saying that American troops would stay in Iraq as long as needed and not a day longer. (布什总统以往喜欢说只要有需要美军会驻留在伊拉克，但也不会多留一天。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "shortcoming",
+    "phonetic": "/'ʃɔrtkʌmɪŋ/",
+    "definition": "n. 缺点",
+    "example": "Peter was painfully aware of his own shortcomings. (彼得痛苦地认识到了自己的短处。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "stubborn",
+    "phonetic": "/'stʌbɚn/",
+    "definition": "adj. 顽固的；固执的",
+    "example": "Why are you so stubborn? (你怎么这么固执？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "organize",
+    "phonetic": "/ɔrɡənˌaɪz/",
+    "definition": "v. 组织；成立",
+    "example": "The course was organized by a training company. (这一课程是由一家培训公司组织的。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "care about",
+    "phonetic": "",
+    "definition": "关心；忧虑；惦念",
+    "example": "I don't care about his opinion. (我才不管他是什么意见呢。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "detail",
+    "phonetic": "/dɪˈtel/",
+    "definition": "n. 细节；详情",
+    "example": "She told me every detail of her trip. (她把旅行的所有细节都告诉了我。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "source",
+    "phonetic": "/sɔrs/",
+    "definition": "n. 来源；水源",
+    "example": "They get their money from various sources. (他们从各种途径弄到钱。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "determine",
+    "phonetic": "/dɪ'tɝmɪn/",
+    "definition": "v. 确定；决定；下定决心",
+    "example": "Investigators are still trying to determine the cause of the fire. (调查人员仍在设法弄清失火的原因。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "determined",
+    "phonetic": "/dɪ'tɝmɪnd/",
+    "definition": "adj. 坚决的；有决心的",
+    "example": "Gwen is a very determined woman. (格温是个意志很坚定的女性。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "change one’s mind",
+    "phonetic": "",
+    "definition": "改变主意",
+    "example": "",
+    "source": "高中必修1"
+  },
+  {
+    "word": "journey",
+    "phonetic": "/ˈdʒɝ​nɪ/",
+    "definition": "n. 旅行；旅程",
+    "example": "the friends they made on the journey (他们在旅途中交下的朋友)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "altitude",
+    "phonetic": "/'æltɪtud/",
+    "definition": "n. 海拔高度；高处",
+    "example": "The aircraft had reached its cruising altitude of about 39,000 feet. (那架飞机已经达到了大约三万九千英尺的巡航高度。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "make up one’s mind",
+    "phonetic": "",
+    "definition": "下决心；决定",
+    "example": "",
+    "source": "高中必修1"
+  },
+  {
+    "word": "give in",
+    "phonetic": "",
+    "definition": "投降；屈服；让步",
+    "example": "\"I wasn't going to give in. I wasn't going to fall. I was going to fight like hell.\" (“我不会投降。我不会倒下。我将拼命战斗。”)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "atlas",
+    "phonetic": "/'ætləs/",
+    "definition": "n. 地图；地图集",
+    "example": "It hopes to publish a global foodborne disease burden report and atlas in 2011–12. (它希望在2011-12年发布一份全球食品传播疾病负担报告和地图集。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "glacier",
+    "phonetic": "/'ɡleʃɚ/",
+    "definition": "n. 冰河；冰川",
+    "example": "The glacier dislocated great stones. (冰川使许多大石块移位了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Tibetan",
+    "phonetic": "/ti'betən/",
+    "definition": "adj. 西藏的；藏族的；藏族人的；n. 西藏人；藏族人；（西）藏语",
+    "example": "",
+    "source": "高中必修1"
+  },
+  {
+    "word": "rapids",
+    "phonetic": "/'ræpɪdz/",
+    "definition": "n. 急流",
+    "example": "His canoe was there, on the river below the rapids. (他的独木舟就在那儿，在河中急流下面的地方。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "valley",
+    "phonetic": "/'væli/",
+    "definition": "n. （山）谷；流域",
+    "example": "the San Fernando Valley (圣费尔南多山谷)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "waterfall",
+    "phonetic": "/'wɔtɚfɔl/",
+    "definition": "n. 瀑布",
+    "example": "...Angel Falls, the world's highest waterfall. (…安赫尔瀑布，世界上最高的瀑布。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "pace",
+    "phonetic": "/pes/",
+    "definition": "v. 缓慢而行；踱步；n. 速度；步调；一步",
+    "example": "I found Mark at the hospital, pacing restlessly up and down . (我看见马克在医院里焦躁不安地踱来踱去。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "bend",
+    "phonetic": "/bɛnd/",
+    "definition": "n. 弯；拐角；v. (过去式 bent, 过去分词 bent) 使弯曲；弯身；弯腰",
+    "example": "The car came round the bend at a terrifying speed. (那辆汽车以惊人的速度拐过弯道。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "meander",
+    "phonetic": "/mɪ'ændɚ/",
+    "definition": "n. （指河流等）蜿蜒缓慢流动",
+    "example": "The river meandered gently along the valley floor. (那条河沿着谷底缓缓地蜿蜒而行。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "delta",
+    "phonetic": "/'dɛltə/",
+    "definition": "n. 三角洲",
+    "example": "the Nile delta (尼罗河三角洲)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "attitude",
+    "phonetic": "/'ætɪtʊd/",
+    "definition": "n. 态度；看法",
+    "example": "As soon as they found out I was a doctor, their whole attitude changed. (他们一听说我是医生，态度就完全改变了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Qomolangma",
+    "phonetic": "/ˈtʃəʊməʊˌlɑːŋmə/",
+    "definition": "n. 珠穆朗玛峰",
+    "example": "The flag of China was raised on the summit of Mount Qomolangma. (五星红旗插上了珠穆朗玛峰的顶峰。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "boil",
+    "phonetic": "/bɔɪl/",
+    "definition": "v. （指液体）沸腾；（水）开",
+    "example": "Put the spaghetti into plenty of boiling salted water. (把意大利面放入大量煮沸的盐水中。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "forecast",
+    "phonetic": "/'fɔrkæst/",
+    "definition": "n. 预测；预报；v. 预测；预报",
+    "example": "The weather forecast is good for tomorrow. (天气预报说明天是晴天。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "parcel",
+    "phonetic": "/'pɑrsl/",
+    "definition": "n. 小包；包裹",
+    "example": "The parcel was delivered last week. (那个邮包上周送到了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "insurance",
+    "phonetic": "/ɪn'ʃʊrəns/",
+    "definition": "n. 保险",
+    "example": "Your father took out insurance to cover the mortgage. (你父亲购买了抵押借款保险。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "wool",
+    "phonetic": "/wʊl/",
+    "definition": "n. 羊毛；毛织品",
+    "example": "a pure wool skirt (纯羊毛裙子)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "as usual",
+    "phonetic": "",
+    "definition": "照常",
+    "example": "I found her on the seashore,dreaming away as usual. (我在海滨找到了她，像往常一样她又在那儿发呆。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "reliable",
+    "phonetic": "/rɪ'laɪəbl/",
+    "definition": "adj. 可信赖的；可靠的",
+    "example": "The witness is unbiased and so reliable. (那个证人没有偏见，因而是可靠的。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "view",
+    "phonetic": "/vju/",
+    "definition": "n. 观点；见解；风景；视野；v. 观看；注视；考虑",
+    "example": "In my view, the country needs a change of government. (依我看，这个国家需要换个政府。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "yak",
+    "phonetic": "/jæk/",
+    "definition": "n. 牦牛",
+    "example": "We can sell the yak skins and the meat and hair. (我们把牦牛皮、牦牛肉和牦牛的毛卖出去。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "pillow",
+    "phonetic": "/'pɪlo/",
+    "definition": "n. 枕头；枕垫",
+    "example": "I’ll be asleep as soon as my head hits the pillow. (我头一碰到枕头就会睡着。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "midnight",
+    "phonetic": "/'mɪdnaɪt/",
+    "definition": "n. 午夜；子夜",
+    "example": "You can’t phone her now – it’s gone midnight (= after midnight ) ! (你现在不能打电话给她，都过午夜了！)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "at midnight",
+    "phonetic": "",
+    "definition": "在午夜",
+    "example": "She stole out of the house at midnight. (她在半夜悄悄离开了家。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "flame",
+    "phonetic": "/flem/",
+    "definition": "n. 火焰；光芒",
+    "example": "Flames poured out of the windows of the building. (火焰从大楼窗口冒出来。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "beneath",
+    "phonetic": "/bɪˈniːθ/",
+    "definition": "prep. 在……下面",
+    "example": "The top layer should now point down to the layer beneath. (现在，顶部图层应当有小箭头指向下面的图层。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Laos",
+    "phonetic": "/laʊz/",
+    "definition": "n. 老挝（东南亚国家）",
+    "example": "Today, Tony from the Vientiane International School in Laos asks the scientists about how long we - or our descendants - might live. (今天，来自老挝万象国际学校的托尼向科学家提出了关于我们或我们的后代可以活多久的问题。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Laotian",
+    "phonetic": "/lei'əuʃən/",
+    "definition": "n. 老挝人；adj. 老挝（人）的",
+    "example": "Laotian villages, without electricity, rent solar energy panels for a weekend. (老挝没有电力的村庄周末租用太阳能电池板。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "temple",
+    "phonetic": "/'tɛmpl/",
+    "definition": "n. 庙宇；寺庙",
+    "example": "The entire valley reverberated with the sound of the temple bells. (整个山谷回荡着庙宇的钟声。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "cave",
+    "phonetic": "/kev/",
+    "definition": "n. 洞穴；地窖",
+    "example": "the entrance to a cave (洞穴的入口)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "earthquake",
+    "phonetic": "/'ɝθ'kwek/",
+    "definition": "n. 地震",
+    "example": "An earthquake measuring 6.1 on the Richter scale struck southern California on June 28. (6月28日加州南部地区发生了里氏6.1级地震。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "quake",
+    "phonetic": "/kwek/",
+    "definition": "n. 地震",
+    "example": "The quake destroyed mud buildings in many remote villages. (地震摧毁了许多偏远村庄的泥土房屋。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "right away",
+    "phonetic": "",
+    "definition": "立刻；马上",
+    "example": "If he looked away, I could find the answer right away. (只要他的眼睛往窗外看一看，我就立刻能找到答案。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "well",
+    "phonetic": "/wɛl/",
+    "definition": "n. 井",
+    "example": "She lowered her bucket into the well. (她把水桶放到井里。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "crack",
+    "phonetic": "/kræk/",
+    "definition": "n. 裂缝；噼啪声；v. （使）开裂；破裂",
+    "example": "She opened the door a crack and peeped into the room. (她把门打开一条缝，往房间里偷看。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "smelly",
+    "phonetic": "/'smɛli/",
+    "definition": "adj. 发臭的；有臭味的",
+    "example": "smelly feet (臭脚)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "farmyard",
+    "phonetic": "/'fɑrmjɑrd/",
+    "definition": "n. 农场；农家",
+    "example": "...farmyard animals including chickens, geese and rabbits. (…包括鸡、鹅和兔子在内的农家场院里的动物。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "pipe",
+    "phonetic": "/paɪp/",
+    "definition": "n. 管；导管",
+    "example": "a water pipe (水管)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "burst",
+    "phonetic": "/bɝst/",
+    "definition": "v. (过去式 burst, 过去分词 burst) 爆裂；爆发；n. 突然破裂；爆发",
+    "example": "The pipes had burst and the house was under two feet of water. (水管爆裂，房子被水淹了两英尺。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "million",
+    "phonetic": "/'mɪljən/",
+    "definition": "n. 百万",
+    "example": "The book sold more than a million copies. (这本书售出了一百多万册。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "event",
+    "phonetic": "/ɪ'vɛnt/",
+    "definition": "n. 事件；大事",
+    "example": "one of the most important events in the history of mankind (人类历史上最重大的事件之一)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "as if",
+    "phonetic": "",
+    "definition": "仿佛；好像",
+    "example": "She works hard as if she never knew fatigue. (她工作努力，仿佛从不知疲倦似的。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "at an end",
+    "phonetic": "",
+    "definition": "结束；终结",
+    "example": "When our day's work was at an end we hastened there. (当天工作一结束， 我们就急忙赶到那里。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "nation",
+    "phonetic": "/'neʃən/",
+    "definition": "n. 民族；国民；国家",
+    "example": "the Cherokee nation (切罗基族)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "canal",
+    "phonetic": "/kə'næl/",
+    "definition": "n. 运河；水道",
+    "example": "We walked along by the side of the canal. (我们沿着运河边往前走。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "steam",
+    "phonetic": "/stim/",
+    "definition": "n. 蒸汽；水汽",
+    "example": "Steam rose from the hot tub. (水蒸气从热腾腾的浴缸里升起。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "dirt",
+    "phonetic": "/dɝt/",
+    "definition": "n. 污垢；泥土",
+    "example": "You should have seen the dirt on that car! (你没看见那车上沾了多少泥！)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "ruin",
+    "phonetic": "/'ruɪn/",
+    "definition": "n. 废墟；v. 使破产；毁灭",
+    "example": "an interesting old ruin (一处有意思的古老废墟)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "in ruins",
+    "phonetic": "",
+    "definition": "严重受损；破败不堪",
+    "example": "But it is a very different world from the one left in ruins in 1945. (不过，比起那在1945年剩下的废墟，当今的世界已经大有不同。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "suffering",
+    "phonetic": "/'sʌfərɪŋ/",
+    "definition": "n. 苦难；痛苦",
+    "example": "the suffering of the refugees after the war (战后难民所遭受的苦难)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "extreme",
+    "phonetic": "/ɪk'strim/",
+    "definition": "adj. 极度的",
+    "example": "Extreme poverty still exists in many rural areas. (许多农村地区仍处于赤贫状态。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "injure",
+    "phonetic": "/'ɪndʒɚ/",
+    "definition": "v. 损害；伤害",
+    "example": "Angus injured his leg playing rugby. (安格斯在打橄榄球时弄伤了腿。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "survivor",
+    "phonetic": "/sɚ'vaɪvɚ/",
+    "definition": "n. 幸存者；生还者；残存物",
+    "example": "Don’t worry about Kurt; he’s a survivor. (地震的幸存者需要紧急援助。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "destroy",
+    "phonetic": "/dɪ'strɔɪ/",
+    "definition": "v. 破坏；毁坏；消灭",
+    "example": "companies that are polluting and destroying the environment (污染和破坏环境的公司)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "brick",
+    "phonetic": "/brɪk/",
+    "definition": "n. 砖；砖块",
+    "example": "a brick wall (砖墙)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "dam",
+    "phonetic": "/dæm/",
+    "definition": "n. 水坝；堰堤",
+    "example": "Before the dam was built, Campbell River used to flood in the spring. (大坝建好之前，坎贝尔河常在春季发大水。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "track",
+    "phonetic": "/træk/",
+    "definition": "n. 足迹；痕迹；轨道，铁轨",
+    "example": "We followed the tyre tracks across a muddy field. (我们顺着车辙穿过一块泥泞的田地。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "useless",
+    "phonetic": "/'jusləs/",
+    "definition": "adj. 无用的；无效的；无益的",
+    "example": "The doctor concluded that further treatment would be useless. (医生下了结论，进一步治疗是无益的。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "shock",
+    "phonetic": "/ʃɑk/",
+    "definition": "v. （使）震惊；震动；n. 打击；震惊；休克",
+    "example": "The hatred in her voice shocked him. (她语气中的仇恨让他震惊。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "rescue",
+    "phonetic": "/'rɛskju/",
+    "definition": "v. 援救；营救；n. 援救；营救",
+    "example": "Survivors of the crash were rescued by helicopter. (空难的生还者被直升机救了出来。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "trap",
+    "phonetic": "/træp/",
+    "definition": "v. 使陷入困境；n. 陷阱；困境",
+    "example": "Twenty miners were trapped underground. (20名矿工被困在地下。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "electricity",
+    "phonetic": "/ɪ'lɛk'trɪsəti/",
+    "definition": "n. 电",
+    "example": "The farm was very isolated, but it had electricity. (那个农场非常偏远，但有电力供应。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "disaster",
+    "phonetic": "/dɪ'zæstɚ/",
+    "definition": "n. 灾难；灾祸",
+    "example": "One hundred and twenty people died in China’s worst air disaster . (有120人在中国这起最惨烈的空难事故中丧生。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "dig out",
+    "phonetic": "",
+    "definition": "掘出；发现",
+    "example": "...digging minerals out of the Earth. (…开采地球上的矿物。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "bury",
+    "phonetic": "/'bɛri/",
+    "definition": "v. 埋葬；掩埋；隐藏",
+    "example": "He was buried in the churchyard of St Mary’s. (他被安葬在圣玛丽教堂的墓地里。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "mine",
+    "phonetic": "/maɪn/",
+    "definition": "n. 矿；矿山；矿井",
+    "example": "one of the largest coal mines in the country (该国最大的煤矿之一)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "miner",
+    "phonetic": "/'maɪnɚ/",
+    "definition": "n. 矿工",
+    "example": "Therefore, we should be more like a miner to stand in reality, excavate off wastes, and get gold mines. (所以我们更应该像一个矿工一样为执著于现实，挖开渣滓，淘出金矿。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "shelter",
+    "phonetic": "/'ʃɛltɚ/",
+    "definition": "n. 掩蔽；掩蔽处；避身处",
+    "example": "The men took shelter in a bombed-out farmhouse. (那些男人躲在一间被炸毁的农舍里。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "a (great) number of",
+    "phonetic": "",
+    "definition": "许多；大量的",
+    "example": "",
+    "source": "高中必修1"
+  },
+  {
+    "word": "title",
+    "phonetic": "/'taɪtl/",
+    "definition": "n. 标题；头衔",
+    "example": "\"Patience and Sarah\" was first published in 1969 under the title \"A Place for Us.\" (《耐心与萨拉》于1969年以《我们的地方》为书名首次出版。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "reporter",
+    "phonetic": "/rɪ'pɔrtɚ/",
+    "definition": "n. 记者",
+    "example": "a news reporter (新闻记者)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "bar",
+    "phonetic": "/bɑr/",
+    "definition": "n. 条；棒；条状物",
+    "example": "a chocolate bar (一条巧克力)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "damage",
+    "phonetic": "/'dæmɪdʒ/",
+    "definition": "n. 损失；损害；v. 损失；损害",
+    "example": "These chemicals have been found to cause serious environmental damage. (经发现，这些化学物质会造成严重的环境破坏。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "frighten",
+    "phonetic": "/'fraɪtn/",
+    "definition": "v. 使惊吓；吓唬",
+    "example": "Don’t stand so near the edge! You’re frightening me. (别站得那么靠边！你要把我吓坏了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "frightened",
+    "phonetic": "/'fraɪtnd/",
+    "definition": "adj. 受惊的；受恐吓的",
+    "example": "Don’t be frightened. We’re not going to hurt you. (别害怕，我们不会伤害你的。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "frightening",
+    "phonetic": "/'fraɪtnɪŋ/",
+    "definition": "adj. 令人恐惧的",
+    "example": "Going into hospital can be very frightening for a child. (去医院对小孩子来说可能是很可怕的。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "congratulation",
+    "phonetic": "/kən,ɡrætʃu'leʃən/",
+    "definition": "n. 祝贺；（复数）贺词",
+    "example": "letters of congratulation (祝贺信)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "judge",
+    "phonetic": "/dʒʌdʒ/",
+    "definition": "n. 裁判员；法官；v. 断定；判断；判决",
+    "example": "The trial judge specifies the number of years to be spent in prison. (由主审法官确定刑期。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "sincerely",
+    "phonetic": "/sɪn'sɪrli/",
+    "definition": "adv. 真诚地；真挚地",
+    "example": "I sincerely hope I’ll see her again. (我衷心希望再见到她。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "express",
+    "phonetic": "/ɪk'sprɛs/",
+    "definition": "v. 表示；表达；n. 快车；速递",
+    "example": "Parents have expressed their concerns about their children’s safety. (父母对自己孩子的安全表示忧虑。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "outline",
+    "phonetic": "/'aʊtlaɪn/",
+    "definition": "n. 要点；大纲；轮廓",
+    "example": "a research proposal outline (研究计划梗概)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "headline",
+    "phonetic": "/'hɛdlaɪn/",
+    "definition": "n. 报刊的大字标题",
+    "example": "a paper carrying the front-page headline: ‘Space Aliens meet with President’ (头版报道题为“天外来客会见总统”的报纸)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "cyclist",
+    "phonetic": "/'saɪklɪst/",
+    "definition": "n. 骑自行车的人",
+    "example": "...better protection for pedestrians and cyclists. (…对行人和骑自行车的人的更好保护。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Nelson Mandela",
+    "phonetic": "",
+    "definition": "纳尔逊•曼德拉（前南非共和国总统）",
+    "example": "Nelson Mandela had received tens of thousands of votes more than anyone else in the initial poll. (调查一开始，纳尔逊·曼德拉就收到了数以万计的选票，远超过其他任何人。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "quality",
+    "phonetic": "/'kwɑləti/",
+    "definition": "n. 质量；品质；性质",
+    "example": "Much of the land was of poor quality. (很多地的土质很差。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "warm-hearted",
+    "phonetic": "/,wɔ:m 'ha:tid/",
+    "definition": "adj. 热心肠的",
+    "example": "a warm-hearted landlady (热心的女房东)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "mean",
+    "phonetic": "/min/",
+    "definition": "adj. 吝啬的；自私的；卑鄙的",
+    "example": "He’s too mean to buy a present for his wife. (他很吝啬，给他妻子买件礼物都不肯。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "active",
+    "phonetic": "/'æktɪv/",
+    "definition": "adj. 活跃的；积极的",
+    "example": "games for active youngsters (活跃好动的年轻人玩的游戏)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "generous",
+    "phonetic": "/'dʒɛnərəs/",
+    "definition": "adj. 慷慨的；大方的",
+    "example": "She’s always very generous to the kids. (她对小孩总是很大方。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "easy-going",
+    "phonetic": "/,i:zi:'gəuiŋ/",
+    "definition": "adj. 随和的，温和宽容的",
+    "example": "Her easy-going nature made her popular. (她生性随和，人缘很好。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "self",
+    "phonetic": "/sɛlf/",
+    "definition": "n. 自我；自身",
+    "example": "a child’s developing sense of self (儿童逐渐形成的自我意识)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "selfish",
+    "phonetic": "/'sɛlfɪʃ/",
+    "definition": "adj. 自私的",
+    "example": "How can you be so selfish? (你怎能这样自私？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "selfless",
+    "phonetic": "/sɛlflɪs/",
+    "definition": "adj. 无私的；忘我的",
+    "example": "selfless devotion to their work (他们对工作的无私奉献)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "selflessly",
+    "phonetic": "/'selflisli/",
+    "definition": "adv. 无私地；忘我地",
+    "example": "She often does everything for me selflessly. (她也是这样无私地对我的。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "devote",
+    "phonetic": "/dɪ'vot/",
+    "definition": "v. （与to连用）献身；专心于",
+    "example": "He devoted a major section of his massive report to an analysis of U.S. aircraft design. (他在那份厚重的报告中用一个主要章节分析了美国的飞机设计。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "devoted",
+    "phonetic": "/dɪ'votɪd/",
+    "definition": "adj. 深爱的；忠实的",
+    "example": "a devoted father (尽职的父亲)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "William Tyndale",
+    "phonetic": "",
+    "definition": "威廉•廷代尔（英国早期新教改革者）",
+    "example": "",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Bible",
+    "phonetic": "/'baɪbl/",
+    "definition": "n. 《圣经》",
+    "example": "...a publisher of bibles and hymn books. (…一家《圣经》册本和圣歌集出版商。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Norman Bethune",
+    "phonetic": "",
+    "definition": "诺曼•白求恩（加拿大胸外科医师）",
+    "example": "Norman Bethune was a well-known international human itarian. (诺尔曼·白求恩是众所周知的国际友人。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "invader",
+    "phonetic": "/ɪn'vedɚ/",
+    "definition": "n. 侵略者",
+    "example": "Invaders ransacked the town. (侵略军洗劫了小镇。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "found",
+    "phonetic": "/faʊnd/",
+    "definition": "v. 建立；建设",
+    "example": "Founded in 1935 in Ohio, Alcoholics Anonymous is now a world-wide organization. (嗜酒者互诫协会1935年创立于俄亥俄州，现在是一个世界性的组织。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "republic",
+    "phonetic": "/rɪ'pʌblɪk/",
+    "definition": "n. 共和国；共和政体",
+    "example": "the former Federal Republic of Germany (前德意志联邦共和国)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "principle",
+    "phonetic": "/'prɪnsəpl/",
+    "definition": "n. 法则；原则；原理",
+    "example": "The general principle is that education should be available to all children up to the age of 16. (总的原则是，16 岁以下儿童都应该能接受教育。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "nationalism",
+    "phonetic": "/'næʃnəlɪzəm/",
+    "definition": "n. 民族主义；国家主义",
+    "example": "Scottish nationalism (苏格兰民族主义)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "livelihood",
+    "phonetic": "/'laɪvlɪhʊd/",
+    "definition": "n. 生计；谋生",
+    "example": "It’s difficult to earn a livelihood as an artist. (搞艺术很难谋生。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Mohandas Gandhi",
+    "phonetic": "",
+    "definition": "莫罕达斯•甘地（印度国民大会党领袖）",
+    "example": "In India, a Hindu extremist assassinates Mohandas Gandhi, the spiritual and political leader. (在印度，一名印度教极端分子刺杀了精神及政治领袖莫汉达斯·甘地。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "peaceful",
+    "phonetic": "/'pisfəl/",
+    "definition": "adj. 平静的；安宁的；和平的",
+    "example": "We had a peaceful afternoon without the children. (孩子们不在，我们度过了一个宁静的下午。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "giant",
+    "phonetic": "/'dʒaɪənt/",
+    "definition": "adj. 巨大的；庞大的",
+    "example": "a giant electronics company (一家电子产品巨头)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "leap",
+    "phonetic": "/lip/",
+    "definition": "n. 飞跃；跳跃",
+    "example": "He threw a stick into the river and the dog went after it in a flying leap. (他把一根枝条扔到河里，那条狗一个飞跃就追了过去。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "mankind",
+    "phonetic": "/mæn'kaɪnd/",
+    "definition": "n. 人类",
+    "example": "Since earliest times, mankind has been fascinated by fire. (人类自远古以来就对火很感兴趣。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Elias",
+    "phonetic": "/ɪ'laɪəs/",
+    "definition": "n. 伊莱亚斯（男名）",
+    "example": "There are those who say he is Elias. (还有人说他就是伊莱亚斯呢。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "lawyer",
+    "phonetic": "/'lɔjɚ/",
+    "definition": "n. 律师",
+    "example": "Prosecution and defence lawyers are expected to deliver closing arguments next week. (原告律师和被告律师下周将要作终结辩论。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "guidance",
+    "phonetic": "/'gaɪdns/",
+    "definition": "n. 指导；领导",
+    "example": "a missile with a sophisticated electronic guidance system (有精密电子制导系统的导弹)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "legal",
+    "phonetic": "/'ligl/",
+    "definition": "adj. 法律的；依照法律的",
+    "example": "What the company has done is perfectly legal. (公司所做的这一切完全合法。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "fee",
+    "phonetic": "/fi/",
+    "definition": "n. 费（会费、学费等）；酬金",
+    "example": "You can use the gym and pool for a fee of £35 a month. (月付35英镑，即可使用健身房和游泳池。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "passbook",
+    "phonetic": "/'pæs'bʊk/",
+    "definition": "n. 银行存折",
+    "example": "What if he can't find the passbook? (要是他不能找到存折，该怎么办？)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Johannesburg",
+    "phonetic": "/dʒəu'hænisbə:ɡ/",
+    "definition": "n. 约翰内斯堡（南非城市）",
+    "example": "She was also one of the first lesbians to live openly in her township near Johannesburg. (她还是约翰内斯堡附近她所在的镇区第一个公开同性恋身份的人。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "out of work",
+    "phonetic": "",
+    "definition": "失业",
+    "example": "out-of-work actors (待业的演员)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "hopeful",
+    "phonetic": "/'hopfl/",
+    "definition": "adj. 怀有希望的；有希望的",
+    "example": "The vote is a hopeful sign that attitudes in the church are changing. (投票结果是个好兆头，表明教会的态度正在转变。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "ANC",
+    "phonetic": "",
+    "definition": "非国大；非洲人国民大会；非洲民族会议（African National Congress）",
+    "example": "You will choose to defend the constitution because that is all we have to protect all of our people from the ANC's power abuse. (你们将会选择捍卫宪法，因为只有那样我们才能保护人民，不让非国大滥用权力的行为殃及国民。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "youth",
+    "phonetic": "/jʊθ/",
+    "definition": "n. 青年时期；青年",
+    "example": "Despite his youth, he had travelled alone. (他虽然年纪还小，却已独自旅行过了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "league",
+    "phonetic": "/lig/",
+    "definition": "n. 同盟；联盟；联合会",
+    "example": "the National Socialist League (国家社会主义联盟。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Youth League",
+    "phonetic": "",
+    "definition": "青年团",
+    "example": "The Party must strengthen its leadership over trade unions, the Communist Youth League, women’s federations and other mass organizations, and give full scope to their roles. (党必须加强对工会、共产主义青年团、妇女联合会等群众组织的领导，充分发挥它们的作用。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "stage",
+    "phonetic": "/stedʒ/",
+    "definition": "n. 阶段；时期；舞台",
+    "example": "We’re getting to the stage where we hardly ever go out together. (我们快要到几乎不一起外出的地步了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "vote",
+    "phonetic": "/vot; voʊt/",
+    "definition": "v. 投票；选举；n. 投票；选票；表决",
+    "example": "In 1918 British women got the right to vote. (1918年，英国妇女获得了选举权。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "attack",
+    "phonetic": "/ə'tæk/",
+    "definition": "v. 进攻；攻击；抨击；抨击",
+    "example": "Army tanks attacked a village near the capital on Sunday. (周日，军方的坦克袭击了首都附近的一个村庄。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "violence",
+    "phonetic": "/'vaɪələns/",
+    "definition": "n. 暴力；暴行",
+    "example": "violence against women (对妇女的暴力)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "as a matter of fact",
+    "phonetic": "",
+    "definition": "事实上",
+    "example": "It's a nice place. We've stayed there ourselves, as a matter of fact. (那个地方不错。其实，我们自己在那儿待过。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "blow up",
+    "phonetic": "",
+    "definition": "爆炸；使充气",
+    "example": "He was jailed for 45 years for trying to blow up a plane. (他因图谋炸飞机而被监禁了45年。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "equal",
+    "phonetic": "/'ikwəl/",
+    "definition": "adj. 相等的；平等的",
+    "example": "Both candidates received an equal number of votes. (两位候选人的得票数相等。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "in trouble",
+    "phonetic": "",
+    "definition": "在危险、受罚、痛苦、忧虑等的处境中",
+    "example": "Now he is in trouble, we should go all out to help him. (现在他正遇到了麻烦，我们应该全力以赴去帮助他。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "willing",
+    "phonetic": "/'wɪlɪŋ/",
+    "definition": "adj. 乐意的；自愿的",
+    "example": "I soon had an army of willing helpers. (我很快就拥有了一批热心的帮手。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "unfair",
+    "phonetic": "/'ʌn'fɛr/",
+    "definition": "adj. 不公正的；不公平的",
+    "example": "an unfair advantage (不公平的优势)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "turn to",
+    "phonetic": "",
+    "definition": "求助于；致力于",
+    "example": "She turned to me for advice. (她求教于我。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "quote",
+    "phonetic": "/kwot/",
+    "definition": "n. 引用语；语录",
+    "example": "The paper starts its editorial comment with a quote from an unnamed member of the House. (该报社论以一位匿名议员的引语展开。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "release",
+    "phonetic": "/rɪ'lis/",
+    "definition": "v. 释放；发行",
+    "example": "Police arrested several men, who were later released. (警察逮捕了几个人，后来都释放了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "lose heart",
+    "phonetic": "",
+    "definition": "丧失勇气或信心",
+    "example": "When you fail, you should never lose heart. (当你失败时，你不应丧失信心。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Robben Island",
+    "phonetic": "",
+    "definition": "罗本岛",
+    "example": "Strangely, I miss the bus, a mobile Hogwarts on a good day with moments of magic; on a bad day like a prisoner transport heading for Robben Island. (奇怪的是我很想念那辆巴士。 它是一座移动的魔法学校，在好日子里充满神奇的时光，在坏日子里车上的人们却像被押送到罗宾岛的囚犯。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "escape",
+    "phonetic": "/ɪˈskep/",
+    "definition": "v. 逃脱；逃走；泄露",
+    "example": "He broke down the locked door and escaped. (他砸开上锁的门，逃走了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "blanket",
+    "phonetic": "/'blæŋkɪt/",
+    "definition": "n. 毛毯；毯子",
+    "example": "She huddled herself in the blanket. (她用毯子紧紧裹住自己。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "educate",
+    "phonetic": "/'ɛdʒuket/",
+    "definition": "vt. 教育；训练",
+    "example": "The Ormerod School educates handicapped children. (奥默罗德学校的教育对象为残疾儿童。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "educated",
+    "phonetic": "/'ɛdʒə'ketɪd/",
+    "definition": "adj. 有教养的；受过教育的",
+    "example": "a highly educated woman (很有修养的女子)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "come to power",
+    "phonetic": "",
+    "definition": "当权；上台",
+    "example": "On the other hand, a dismal leader could come to power in China and cause considerable damage to the economy. (而另一方面，假如一个昏庸的领导人上台执政，就会给贵国经济带来严重损害。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "beg",
+    "phonetic": "/bɛɡ/",
+    "definition": "v. 请求；乞求",
+    "example": "She begged and pleaded with them until they finally agreed. (她一再恳求，后来他们终于同意了。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "relative",
+    "phonetic": "/'rɛlətɪv/",
+    "definition": "n. 亲戚；亲属",
+    "example": "a gathering of friends and relatives (亲朋好友的聚会)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "terror",
+    "phonetic": "/'tɛrɚ/",
+    "definition": "n. 恐怖；恐怖时期；恐怖活动",
+    "example": "There was a look of sheer terror (= complete terror ) on his face. (他脸上的表情异常惊恐。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "cruelty",
+    "phonetic": "/'krʊəlti/",
+    "definition": "n. 残忍；残酷",
+    "example": "The children had suffered cruelty and neglect. (这些孩子遭受虐待，无人照管。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "reward",
+    "phonetic": "/rɪ'wɔrd/",
+    "definition": "n. 报酬；奖金；v. 酬劳；奖赏",
+    "example": "The school has a system of rewards and punishments to encourage good behaviour. (学校有奖惩制度以鼓励良好行为。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Transkei",
+    "phonetic": "/træns'kei; -'kai/",
+    "definition": "n. 特兰斯凯（南非东南部一地区）",
+    "example": "Nelson Mandela was born in a small village in the Transkei region of South Africa. He eas born on 18th July, 1918. (纳尔森·曼德拉1918年七月18日出生在南非特兰斯凯地区的一个小村庄。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "set up",
+    "phonetic": "",
+    "definition": "设立;建立",
+    "example": "The two sides agreed to set up a commission to investigate claims. (双方同意成立一个委员会，调查索赔问题。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "sentence",
+    "phonetic": "/'sɛntəns/",
+    "definition": "v. 判决；宣判",
+    "example": "The judge has passed a sentence on the prisoner. (法官已对犯人做出判决。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "be sentenced to",
+    "phonetic": "",
+    "definition": "被判处……（徒刑）",
+    "example": "In Kenya, which is considered one of the more Westernized nations in Africa, gay people can be sentenced to years in prison. (肯尼亚被认为是在非洲西化得较多的一个国家，那里的同性恋依然会被判处数年的监禁。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "anti-",
+    "phonetic": "/'æntaɪ/",
+    "definition": "[前缀]反；抗；阻",
+    "example": "...antiaircraft guns. (...防空炮。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "anti-black",
+    "phonetic": "/,ænti'blæk/",
+    "definition": "adj. 反黑人的",
+    "example": "Later, believing all mankind to be equal, he devoted himself to stopping the unfair anti-black laws. (后来，因为相信所有人类都是生来平等，他全身心投入到废除不平等的反黑人法律工作中。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Cape Town",
+    "phonetic": "",
+    "definition": "开普敦（南非立法首都）",
+    "example": "I travelled from Cairo to Cape Town in 2002. (2002年，我从开罗一路旅行到了开普敦。)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "president",
+    "phonetic": "/'prɛzɪdənt/",
+    "definition": "n. 总统；会长；校长；行长",
+    "example": "President Bush (布什总统)",
+    "source": "高中必修1"
+  },
+  {
+    "word": "Nobel Peace Prize",
+    "phonetic": "",
+    "definition": "诺贝尔和平奖",
+    "example": "",
+    "source": "高中必修1"
+  },
+  {
+    "word": "opinion",
+    "phonetic": "/ə'pɪnjən/",
+    "definition": "n. 意见；看法；主张",
+    "example": "He asked his wife’s opinion on every important decision. (凡是重要的决定他都会征求妻子的意见。)",
+    "source": "高中必修1"
+  }
+]
